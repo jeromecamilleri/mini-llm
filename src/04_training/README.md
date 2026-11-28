@@ -1,10 +1,12 @@
 # 04 — Entraîner notre mini-GPT
 
+**État : 3 leçons réalisées, mini-GPT entraîné et checkpoints enregistrés lors des expériences documentées.** [Bilan : acquis, résultats et limites](bilan.md).
+
 ## Objectif global
 
 Entraîner localement un modèle de langage qui **prédit le token suivant**, avec une boucle d'entraînement écrite explicitement.
 
-## À la fin de ce chapitre, on saura
+## À la fin de ce chapitre, on sait
 
 - découper des textes en séquences, avec des cibles décalées d'un token ;
 - calculer la perte (Cross Entropy) et mettre à jour les paramètres (AdamW) ;
@@ -28,7 +30,7 @@ Lancement : `.venv/bin/python src/04_training/scripts/01_gpt_pytorch.py`
 
 ## Prérequis
 
-Chapitres `01_fundamentals` (boucle d'entraînement, validation, arrêt anticipé), `02_tokenizer` et `03_transformer`. Pour l'instant le corpus est `02_tokenizer/corpus_animaux.txt` (67 mots) ; les vrais corpus viendront du dossier `datasets/`.
+Chapitres `01_fundamentals` (boucle d'entraînement, validation, arrêt anticipé), `02_tokenizer` et `03_transformer`. Ce chapitre utilise volontairement `02_tokenizer/corpus_animaux.txt` (67 tokens). Le passage aux livres et aux expériences est réalisé dans [`06_corpus`](../06_corpus/README.md).
 
 ## Pour illustrer : la boucle d'entraînement
 

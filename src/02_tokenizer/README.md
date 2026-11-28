@@ -1,5 +1,7 @@
 # 02 — Représentation du langage
 
+**État : 5 leçons réalisées et expériences documentées.** [Bilan : acquis, résultats et limites](bilan.md).
+
 ## Objectif global
 
 Comprendre comment du **texte devient une suite de nombres** utilisable par un réseau de neurones, et comment ce choix influence la taille des données et du modèle.
@@ -8,7 +10,7 @@ Le fil rouge change : ce n'est plus le XOR, mais un **mini-texte écrit à la ma
 
 ## À la fin de ce chapitre, on sait
 
-- encoder un texte en identifiants, et le décoder sans rien perdre ;
+- encoder et décoder un texte, en identifiant ce que chaque découpage conserve ou perd ;
 - comparer trois découpages : caractères, mots, sous-mots ;
 - construire à la main un tokenizer **BPE**, comme celui des vrais GPT ;
 - choisir la taille du vocabulaire en connaissance de cause ;
@@ -30,7 +32,7 @@ Le fil rouge change : ce n'est plus le XOR, mais un **mini-texte écrit à la ma
 - `scripts/` : les leçons, des scripts Python à lire de haut en bas ;
 - `fiches/` : une fiche `.md` par leçon (même nom), avec « Ce qu'on en déduit » ;
 - `tools/` : `vocabulary.py`, `tokenizer_basic.py`, `bpe.py` ;
-- `corpus_animaux.txt` : le mini-texte (15 phrases, 67 mots) partagé par les leçons 04 et 05, puis par les chapitres suivants.
+- `corpus_animaux.txt` : le mini-texte (15 phrases, 67 tokens avec le tokenizer de mots) partagé par les leçons 04 et 05, puis par les chapitres suivants.
 
 Lancement, depuis la racine du dépôt :
 

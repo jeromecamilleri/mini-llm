@@ -1,6 +1,8 @@
-# How-to : un GPT entraîné sur mes 353 livres Kindle
+# Guide pratique : des livres au GPT entraîné
 
-Pas à pas, de la Kindle au modèle. Chaque étape dit ce qu'elle fait, la commande, et ce qu'on obtient. Les étapes 1 à 8 sont faites, la 9 est écrite (à lancer), la 10 reste à écrire.
+**État au 28 novembre 2026 :** les étapes 1 à 11 ci-dessous ont été réalisées. Le chapitre comporte désormais 17 leçons, avec filtrage, embeddings, évaluations et ajout de théâtre : voir le [parcours complet](README.md) et le [bilan](bilan.md).
+
+Ce guide conserve les commandes et observations du parcours initial : 353 livres importés, puis 346 retenus. Les exemples de réglages et de sorties décrivent les expériences indiquées, pas nécessairement les valeurs actuelles des scripts. Avant de relancer, vérifier les données, les réglages et les noms de sortie pour ne pas écraser une expérience.
 
 Les livres sont protégés par le droit d'auteur : tout reste en local, rien n'est commité (`.gitignore`), usage personnel seulement.
 
@@ -22,8 +24,9 @@ Kindle ─1─> datasets/originals ─2─> extracted ─3─> cleaned ─4─> 
 | 6 | Écarter les mauvais livres | `datasets/exclusions.txt` | fait (7 écartés) |
 | 7 | Entraîner un tokenizer BPE sur le corpus | `05_bpe_corpus.py` | fait |
 | 8 | Découper le corpus en tokens | `06_tokenisation.py` | fait |
-| 9 | Entraîner un GPT sur les livres | `07_entrainement_corpus.py` | écrit, à lancer |
-| 10 | Évaluer et générer | à écrire | à faire |
+| 9 | Entraîner un GPT sur les livres | `07_entrainement_corpus.py` | réalisé : référence, variantes et P4 + théâtre |
+| 10 | Générer et mesurer | `08_generation_corpus.py`, `09_courbe_perte.py`, `14_validation_filtree.py`, `15_validation_complete.py` | réalisé |
+| 11 | Utiliser le chat simplifié | `10_chat.py` | réalisé ; ne constitue pas un assistant fiable |
 
 ## Prérequis
 
@@ -149,6 +152,8 @@ Résultat obtenu :
 
 ## 9. Entraîner un GPT sur les livres (leçon 7)
 
+**Attention : le tableau ci-dessous décrit le premier entraînement, pas la configuration actuelle.** Le script est maintenant réglé pour P4 + théâtre (`train_theatre`, d = 384, 8 blocs, T = 256). Reproduire une ancienne expérience demande de reprendre ses réglages dans le [suivi](suivi_experiences.md), avec un nom de sortie distinct. L'existence du script n'est pas une consigne de relancer un entraînement.
+
 ```bash
 .venv/bin/python src/06_corpus/scripts/07_entrainement_corpus.py
 ```
@@ -253,11 +258,11 @@ Sortie complète du script, sans modification : `logs/entrainement_livres_sortie
 - Textes de la fin : dialogues et récit plausibles phrase par phrase (« Il a baissé les yeux vers eux. - Ne m'avez pas fallu. »), mais sans fil ; encore quelques mots inventés (« humestrée », « Helitticus », « la mercie »). Un échantillon (étape 8000) recopie un fragment de table des matières (« 2273-Oastronomie........ ») : les mentions de mise en page restent dans le corpus.
 - Les caractères étranges venaient surtout de ces mots inventés et de caractères rares du vocabulaire (611 caractères) ; à tester seul : réduire les caractères rares ou nettoyer plus.
 
-## Où j'en suis (11 novembre 2026) et pour reprendre
+## État des réalisations (actualisé le 28 novembre 2026)
 
-Fait : étapes 1 à 11 (346 livres, BPE de 4 612 tokens, `train.bin` de 66 M de tokens, validation sur 17 livres), leçons 1 à 13.
+Réalisé : étapes 1 à 11 (346 livres, BPE de 4 612 tokens, `train.bin` de 66 M de tokens, validation sur 17 livres), puis les leçons 11 à 17 : filtrage, embeddings, comparaison sur validation filtrée, mesure complète et préparation du théâtre.
 
-Résultats (détail dans [`suivi_experiences_corpus.md`](suivi_experiences_corpus.md)) :
+Premières expériences (mesures rapides ; détail et résultats ultérieurs dans le [suivi](suivi_experiences.md)) :
 
 | Essai | Validation | Perplexité | Durée |
 |---|---|---|---|
@@ -266,14 +271,14 @@ Résultats (détail dans [`suivi_experiences_corpus.md`](suivi_experiences_corpu
 | A : d 384, 6 blocs | **3,068** | **21** | 74 min |
 | D : texte filtré (`train_v2`) | 3,106 (3,078 sur validation filtrée, égal à A) | 22 | 74 min |
 
-- Chapitre `06_corpus` : leçons 11 (filtrage), 12 (tokenisation filtrée), 13 (embeddings). Les dossiers `cours/` et `exercices/` s'appellent maintenant `scripts/` et `fiches/`.
-- Chat (`10_chat.py`) : sur le modèle A. Il recopie ses propres réponses : `/nouveau` ou `/memoire 0` pour l'éviter (mesures dans la fiche 10).
+- Leçons 11 à 17 réalisées ; essais P1 et P2 arrêtés volontairement avant leur durée prévue, P4 et P4 + théâtre menés à 20 000 étapes et évalués. Les estimations des premiers essais ne sont pas des résultats finaux.
+- Chat (`10_chat.py`) essayé avec plusieurs checkpoints, dont P4 + théâtre : les réponses restent peu liées aux questions. Les essais manuels ne constituent pas une évaluation systématique de conversation.
 - Images d'illustration : dossier `img/`.
 - Sécurité : le dossier `datasets/cleaned_v2/` (livres) avait été publié par erreur ; historique nettoyé et dépôt recréé. Tout dossier de données va dans `.gitignore` **avant** d'être créé.
 
-D n'apporte pas de gain mesurable (leçon 14 : le bruit de la validation expliquait l'écart). Base retenue : A. Pour reprendre : essais P1 à P3 (profondeur, largeur, têtes, séparément, voir le suivi), puis C (plus d'étapes) et E (réglages), **une seule variable à la fois**. Pour refaire A : remettre `DONNEES_TRAIN = "train"` dans `07_entrainement_corpus.py` (il est resté sur `train_v2`).
+D n'apporte pas de gain mesurable sur la validation filtrée (leçon 14). Les expériences ont ensuite poursuivi avec P1, P2, P4 et P4 + théâtre. P3 (nombre de têtes), C (durée) et E (réglages) restent des pistes non réalisées dans ce journal, pas des lancements prévus. Pour reprendre, choisir une hypothèse et **une seule variable à la fois** ; pour refaire A, restaurer l'ensemble de ses réglages, pas seulement `DONNEES_TRAIN`.
 
-Suivi des expériences (fiche technique, analyse, tableau) : [`suivi_experiences_corpus.md`](suivi_experiences_corpus.md).
+Suivi des expériences (fiche technique, analyse, tableau) : [`suivi_experiences.md`](suivi_experiences.md).
 
 Pour retrouver cette conversation : `copilot --resume`, ou la commande `/resume` dans le CLI.
 

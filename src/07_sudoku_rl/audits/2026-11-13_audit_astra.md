@@ -1,7 +1,9 @@
 # Audit technique — Phase 0
 
+> **Rapport du 13 novembre 2026.** Les constats portent sur l'état examiné à cette date. Pour les décisions applicables et l'avancement ultérieur, lire les [règles](../regles_et_decisions.md) et la [conclusion](../conclusion.md).
+
 > **Auteur : GPT-6 Astra (identifiant de modèle : `gpt-6-astra`)**, via GitHub Copilot CLI, le 13 novembre 2026.
-> Une contre-expertise indépendante existe : `docs/contre_expertise_phase0_sudoku_rl_2026-11-13_sonnet.md`.
+> Une contre-expertise indépendante existe : `src/07_sudoku_rl/audits/2026-11-13_contre_expertise_sonnet.md`.
 
 **La politique factorisée est une expérience pertinente, mais rien ne démontre encore que les 729 actions sont la cause du plateau.** Deux limites sont plus solidement établies : l’environnement protège le joueur grâce à la solution, et la référence actuelle apprend uniquement à partir de la récompense immédiate (`GAMMA = 0`).
 
@@ -173,7 +175,7 @@ Le masque vide des parties déjà terminées ne pollue pas actuellement la perte
 - **« Entropie saine entre 0,9 et 1,2 » : repère historique, pas critère universel.** Une politique parfaite déterministe aurait une entropie nulle. Une entropie élevée ne prouve pas non plus une bonne stratégie.
 - **« Le hasard résout toujours » : seulement un constat empirique ou une propriété asymptotique sous certaines conditions.** Sous horizon fini, des échecs restent possibles. Le journal des baselines affiche déjà 99,8 % sur facile ; le total arrondi à 100,0 % masque cette nuance.
 
-Sources : `docs/suivi_sudoku_rl.md`, `fiches/03_mesures.md`, `scripts/06c_diagnostic.py`, `06d_divergence.py`, journaux de référence.
+Sources : `src/07_sudoku_rl/suivi_experiences.md`, `fiches/03_mesures.md`, `scripts/06c_diagnostic.py`, `06d_divergence.py`, journaux de référence.
 
 ## 5. Politique factorisée : pertinence et pièges
 
@@ -362,9 +364,9 @@ Les douze tests prévus dans le plan sont pertinents. J’ajouterais les contrô
 | [Avra98/sudoku-latent-backtracking](https://huggingface.co/Avra98/sudoku-latent-backtracking) | Même problème de supervision. Le « backtracking » décrit concerne notamment la révision d’étapes antérieures du curriculum, pas simplement l’annulation d’un mauvais placement Sudoku. L’analyse locale entretient une ambiguïté. |
 | [AdaC-GRPO, arXiv:2610.13184](https://arxiv.org/html/2610.13184v1) | Article vérifié. Les chiffres 0,405/0,586 et 0,237/0,586 figurent bien dans les ablations. Mais il s’agit de modèles multimodaux, avec initialisation supervisée sur 300 traces et récompense de solution complète. **Ni preuve pour la factorisation, ni justification directe de nos récompenses par coup.** |
 
-Le document `docs/analyse_complete_sudoku_rl_2026-11-13_1401.md` recommande encore supervision de candidats, solutions et mémoire des refus. **Il est en conflit avec la trajectoire actuelle** et doit être lu comme une analyse historique dépassée, pas comme une spécification.
+Le document `src/07_sudoku_rl/audits/2026-11-13_analyse_initiale.md` recommande encore supervision de candidats, solutions et mémoire des refus. **Il est en conflit avec la trajectoire actuelle** et doit être lu comme une analyse historique dépassée, pas comme une spécification.
 
-Le plan `docs/plan_agent_sudoku_generique_sans_labels.md` est globalement cohérent avec tes contraintes. En revanche, l’affirmation selon laquelle la représentation de l’action serait le blocage principal reste une **hypothèse**, pas un diagnostic établi.
+Le plan `src/07_sudoku_rl/archives/plan_reprise_initial.md` est globalement cohérent avec tes contraintes. En revanche, l’affirmation selon laquelle la représentation de l’action serait le blocage principal reste une **hypothèse**, pas un diagnostic établi.
 
 ## 8. Recommandation
 

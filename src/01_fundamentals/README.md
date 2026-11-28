@@ -1,5 +1,7 @@
 # 01 — Fondamentaux du deep learning
 
+**État : 11 leçons réalisées et expériences documentées.** [Bilan : acquis, résultats et limites](bilan.md).
+
 ## Objectif global
 
 Comprendre comment un réseau de neurones **apprend**, en le construisant soi-même, sans framework qui cache la mécanique : d'abord à la main avec NumPy, puis avec PyTorch.

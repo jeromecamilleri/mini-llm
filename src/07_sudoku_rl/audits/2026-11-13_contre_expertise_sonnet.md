@@ -1,7 +1,9 @@
 # Contre-expertise de l'audit d'Astra
 
+> **Rapport du 13 novembre 2026.** Les observations et propositions sont datées, pas un état d'avancement actuel. Voir les [règles et décisions](../regles_et_decisions.md) et la [conclusion](../conclusion.md).
+
 > **Auteur : Claude Sonnet 5.5 (identifiant de modèle : `claude-sonnet-5.5`)**, via GitHub Copilot CLI, le 13 novembre 2026.
-> Contre-expertise de l'audit de GPT-6 Astra (`gpt-6-astra`) : `docs/audit_phase0_sudoku_rl_2026-11-13_astra.md`.
+> Contre-expertise de l'audit de GPT-6 Astra (`gpt-6-astra`) : `src/07_sudoku_rl/audits/2026-11-13_audit_astra.md`.
 > Aucun fichier modifié, aucun entraînement lancé. Tout ce qui suit est mesuré sur CPU par des scripts lancés depuis le terminal, sans rien écrire sur le disque.
 
 Pour dépasser le rapport, j'ai vérifié trois choses : l'unicité des solutions, la tête de valeur, et la partie jouée sans oracle. J'ai aussi remplacé le calcul d'Astra sur le premier coup par une simulation de partie complète.

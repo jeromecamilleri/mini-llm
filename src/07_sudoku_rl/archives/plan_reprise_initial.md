@@ -1,5 +1,7 @@
 # Plan de reprise — entraîner un agent Sudoku générique, sans labels ajoutés
 
+> **Plan historique, pas une consigne de lancement.** Les arbitrages ultérieurs sont dans les [règles et décisions](../regles_et_decisions.md) ; la [conclusion](../conclusion.md) indique l'arrêt des essais à ce stade. La factorisation envisagée ici n'est pas une expérience réalisée.
+
 > Spécification destinée à une IA qui reprend le développement du projet.  
 > Dépôt : `jeromecamilleri/mini-llm`  
 > Périmètre : `src/07_sudoku_rl/`  

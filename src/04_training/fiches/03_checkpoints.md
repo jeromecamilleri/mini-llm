@@ -23,7 +23,7 @@ Le modèle de l'étape 100 comprenait mieux ce qu'il n'a jamais vu que celui de 
 | **meilleur modèle** | on mesure la validation souvent ; chaque **record** déclenche une sauvegarde |
 | **métriques** | les pertes sont écrites dans un fichier (`logs/`) pour tracer la courbe après coup |
 
-C'est l'**arrêt anticipé** de `01_fundamentals` (leçon 11), appliqué au GPT.
+C'est le principe de sélection du meilleur état vu dans `01_fundamentals` (leçon 11). Ici, le script sauvegarde cet état mais poursuit les 600 étapes : il ne déclenche pas un arrêt automatique.
 
 ## Ce que contient un checkpoint
 
@@ -77,9 +77,9 @@ L'entraînement **cherche** dans le paysage des poids. Le checkpoint **choisit**
 - Le dernier modèle est **rarement le meilleur** : l'entraînement continue de baisser, la validation remonte.
 - Le meilleur est moins bon sur l'entraînement mais **meilleur sur ce qu'il n'a jamais vu** : c'est ce qu'on veut.
 - La courbe de validation est **en dents de scie** : elle ne compte que 7 mots, donc elle est bruitée. Un vrai corpus la lissera.
-- Un fichier de métriques permet de comparer des expériences **sans les relancer** (essentiel pour le plan d'expériences A à D de `docs/Readme.md`).
+- Un fichier de métriques permet de comparer des expériences **sans les relancer** (essentiel pour le plan d'expériences A à D de `docs/programme_initial.md`).
 - Chaque `.pt` pèse environ 350 Ko ; ce sont des fichiers binaires, à ne pas commiter sans réfléchir (voir `.gitignore`).
 
 ## Et ensuite ?
 
-Le chapitre est bouclé sur un mini-corpus. Reste `05_inference` (génération réglable : température, `top_p`…) et, plus tard, un **vrai corpus** (`datasets/`) pour un modèle plus grand.
+Le chapitre est bouclé sur un mini-corpus. Les suites sont réalisées : [`05_inference`](../../05_inference/README.md) pour la génération réglable et [`06_corpus`](../../06_corpus/README.md) pour les livres et les modèles plus grands. Le [bilan du chapitre](../bilan.md) distingue les acquis et les limites de cette sauvegarde.

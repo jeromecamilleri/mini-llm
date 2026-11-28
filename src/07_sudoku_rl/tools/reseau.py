@@ -53,11 +53,18 @@ class BlocResiduel(nn.Module):
 
 
 class ReseauSudoku(nn.Module):
-    def __init__(self, canaux=64, n_blocs=4, voit_refus=False):
+    def __init__(self, canaux=64, n_blocs=4, voit_refus=False, correction_k=False):
         """voit_refus=True : 9 canaux d'entrée en plus (19 au total) montrent les coups déjà refusés
-        sur cette grille : canal 10 + d = « le chiffre d+1 a déjà été refusé dans cette case »."""
+        sur cette grille : canal 10 + d = « le chiffre d+1 a déjà été refusé dans cette case ».
+
+        correction_k=True (variante D) : on soustrait log k_c au score de chaque action légale de la
+        case c, où k_c = nombre de chiffres légaux de cette case (calculé depuis le masque, donc
+        depuis les règles seules). Avec des scores nuls, le tirage devient « case uniforme, puis chiffre
+        légal uniforme » au lieu de « action légale uniforme ». Aucun paramètre ajouté."""
         super().__init__()
         self.voit_refus = voit_refus
+        # tampon : sauvegardé dans le checkpoint pour que charger_modele retrouve la variante
+        self.register_buffer("correction_k", torch.tensor(bool(correction_k)))
         self.entree = nn.Conv2d(19 if voit_refus else 10, canaux, 3, padding=1)
         self.blocs = nn.Sequential(*[BlocResiduel(canaux) for _ in range(n_blocs)])
         self.tete_politique = nn.Conv2d(canaux, 9, 1)  # un score par chiffre et par case
@@ -77,6 +84,10 @@ class ReseauSudoku(nn.Module):
         logits = self.tete_politique(h).permute(0, 2, 3, 1).reshape(-1, 729)
         valeur = self.tete_valeur(h.mean(dim=(2, 3))).squeeze(-1)
         if masques is not None:
+            if bool(self.correction_k):
+                # variante D : −log k_c sur les 9 chiffres de la case c (k_c ≥ 1 pour toute case jouable)
+                k = masques.reshape(-1, 81, 9).sum(dim=2).clamp(min=1).to(logits.dtype)
+                logits = logits - torch.log(k).repeat_interleave(9, dim=1)
             logits = logits.masked_fill(~masques, -1e9)
         return logits, valeur
 
@@ -85,9 +96,12 @@ class ReseauSudoku(nn.Module):
 
 
 def charger_modele(chemin, appareil="cpu") -> "ReseauSudoku":
-    """Recrée un réseau à partir d'un checkpoint : 19 canaux d'entrée = le réseau voit les refus."""
+    """Recrée un réseau à partir d'un checkpoint : 19 canaux d'entrée = le réseau voit les refus ;
+    tampon correction_k vrai = variante D (les anciens checkpoints n'ont pas ce tampon : variante plate)."""
     etat = torch.load(chemin, map_location=appareil)
-    modele = ReseauSudoku(voit_refus=etat["entree.weight"].shape[1] == 19).to(appareil)
+    etat.setdefault("correction_k", torch.tensor(False))
+    modele = ReseauSudoku(voit_refus=etat["entree.weight"].shape[1] == 19,
+                          correction_k=bool(etat["correction_k"])).to(appareil)
     modele.load_state_dict(etat)
     return modele
 

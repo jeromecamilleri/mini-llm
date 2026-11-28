@@ -1,6 +1,6 @@
 """Protocole d'évaluation de référence — protocole.py
 
-Phase 1 du plan (docs/plan_agent_sudoku_generique_sans_labels.md) : mesurer tous les agents
+Phase 1 du plan (src/07_sudoku_rl/archives/plan_reprise_initial.md) : mesurer tous les agents
 de la même façon, sur des grilles que l'entraînement n'a JAMAIS vues.
 
 Jeu de test indépendant
@@ -25,7 +25,7 @@ Trois façons de jouer
 Quatrième agent sans apprentissage (évaluation A détaillée, guide de décision Phase 1)
     hasard factorisé : une case tirée uniformément parmi celles qui ont un chiffre légal, puis un
              chiffre légal uniforme. Mêmes règles que `hasard`, mais autre distribution (voir
-             docs/audits/contre_expertise_phase0_sudoku_rl_2026-11-13_sonnet.md, §4).
+             src/07_sudoku_rl/audits/2026-11-13_contre_expertise_sonnet.md, §4).
 """
 import csv
 from pathlib import Path

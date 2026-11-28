@@ -48,9 +48,9 @@ Prompt `l ' oiseau`, tirage :
 - **Surprise** : le dernier modèle a la **pire** validation des deux entraînés, mais écrit le **meilleur** texte. Ce n'est pas un bug.
 - Les deux mesures ne répondent pas à la même question. La validation mesure la surprise sur du texte **neuf** (7 mots ici : très bruitée). La grammaire notée ici est celle du corpus d'**entraînement**, que le dernier modèle a mémorisé : il la recrache avec peu de fautes.
 - Mesurer, c'est aussi **découvrir que sa mesure ne dit pas ce qu'on croyait**. Il faut savoir ce que chaque mesure voit.
-- Avec un vrai corpus (`datasets/`), validation et qualité du texte évolueront bien plus ensemble, et la grammaire ne pourra plus s'écrire : on lira les textes, on regardera la perplexité.
-- C'est exactement le plan de `docs/Readme.md` : comparer des modèles qui ne diffèrent que par le **corpus**, avec les mêmes prompts.
+- Sur un corpus plus grand, une validation bien séparée peut être plus représentative. Elle ne garantit pas pour autant la qualité du texte : il faut aussi lire les générations et choisir des critères adaptés à l'usage.
+- C'est exactement le plan de `docs/programme_initial.md` : comparer des modèles qui ne diffèrent que par le **corpus**, avec les mêmes prompts.
 
 ## Et ensuite ?
 
-Un **vrai corpus** (`datasets/`) pour les expériences A à D du plan global.
+Le passage à un corpus plus important est réalisé dans [`06_corpus`](../../06_corpus/README.md). Son [bilan](../../06_corpus/bilan.md) présente les acquis ; son [suivi](../../06_corpus/suivi_experiences.md) distingue les expériences réalisées des pistes non engagées. Les lettres A–D de ce suivi ne correspondent pas à celles du programme initial.

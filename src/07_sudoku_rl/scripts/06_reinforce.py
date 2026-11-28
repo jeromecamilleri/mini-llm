@@ -66,6 +66,7 @@ p.add_argument("--complet", action="store_true", help="dataset de 200 000 grille
 p.add_argument("--nom", default="sudoku_reinforce")
 p.add_argument("--refus", action="store_true", help="le réseau voit les coups déjà refusés (9 canaux d'entrée en plus)")
 p.add_argument("--entropie", type=float, default=0.0, help="poids du bonus d'entropie (0 = aucun)")
+p.add_argument("--correction-k", action="store_true", help="variante D : −log k_c sur les scores de la case c (cases uniformes au départ)")
 args = p.parse_args()
 
 horizon = args.horizon or (args.vides + 20 if args.vides else 150)
@@ -88,7 +89,7 @@ def tirer(n):
 
 # grilles de test fixes, pour comparer avant et après
 g_test, s_test = tirer(256)
-modele = ReseauSudoku(voit_refus=args.refus).to(app)
+modele = ReseauSudoku(voit_refus=args.refus, correction_k=args.correction_k).to(app)
 optim = torch.optim.Adam(modele.parameters(), lr=args.lr)
 print(f"appareil : {app} | vides : {args.vides or 'complètes'} | horizon : {horizon} | lot : {args.lot}")
 

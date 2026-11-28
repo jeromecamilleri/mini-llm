@@ -1,12 +1,14 @@
-# Guide de décision et feuille de route expérimentale --- Agent Sudoku RL
+# Règles et décisions — Agent Sudoku RL
 
 **Projet :** `mini-llm`\
 **Périmètre :** `src/07_sudoku_rl/`\
 **Date :** 13 novembre 2026\
-**Statut :** document de référence pour les prochaines étapes ---
-décisions validées et travaux à réaliser\
+**Statut au 28 novembre 2026 :** règles de référence pour toute reprise ;
+essais arrêtés à ce stade\
 **Origine :** synthèse des audits GPT-6 Astra et Claude Sonnet 5.5,
 arbitrage ChatGPT GPT-6 et décision du porteur du projet.
+
+Les contraintes de ce document restent applicables. Sa feuille de route décrit le plan du 13 novembre, pas des travaux engagés : les références et évaluations A/B sont réalisées ; D est spécifiée et implémentée, mais non entraînée ; la comparaison factorisée reste non réalisée. La [conclusion](conclusion.md) explique l'arrêt des essais et le [journal](suivi_experiences.md) conserve les mesures.
 
 ------------------------------------------------------------------------
 

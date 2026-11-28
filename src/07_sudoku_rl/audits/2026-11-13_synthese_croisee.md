@@ -1,5 +1,7 @@
 # Synthèse croisée des audits Sudoku RL --- Astra GPT-6 et Claude Sonnet 5.5
 
+> **Synthèse historique du 13 novembre 2026.** Les recommandations ci-dessous expliquent les arbitrages de l'époque. Les [règles et décisions](../regles_et_decisions.md) restent la référence ; la [conclusion](../conclusion.md) décrit l'arrêt actuel des essais.
+
 **Date : 13 novembre 2026**\
 ChatGPT GPT-6
 

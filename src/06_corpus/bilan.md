@@ -1,6 +1,8 @@
-# Synthèse du projet mini-llm
+# Bilan du parcours GPT et des expériences de `06_corpus`
 
-Projet de découverte : construire un petit GPT à la main, du neurone au chat, et mesurer comment le corpus d'entraînement change le modèle. Le détail des essais est dans `suivi_experiences_corpus.md`.
+> **Statut au 28 novembre 2026 :** parcours implémenté et expériences ci-dessous réalisées. Ce bilan couvre le GPT et le corpus ; le Sudoku dispose de sa [conclusion séparée](../07_sudoku_rl/conclusion.md). Les pistes de fin de page ne sont pas des travaux engagés.
+
+Projet de découverte : construire un petit GPT à la main, du neurone au chat, et mesurer comment le corpus d'entraînement change le modèle. Le détail des essais est dans le [suivi des expériences](suivi_experiences.md).
 
 ## Ce qui a été fait
 
@@ -74,7 +76,9 @@ Nous sommes donc environ **dix millions de fois en dessous du calcul de GPT-3**,
 - Corpus Claire sous licence CC BY-NC-SA : ne pas republier. Les livres sont sous droit d'auteur : jamais dans le dépôt.
 - Image `img/FB_IMG_…jpg` : droits à vérifier. Pas de `LICENSE` pour l'instant.
 
-## Ce qu'il reste à explorer
+## Pistes non engagées
+
+Ces possibilités ne constituent pas un programme de travail validé. Les essais déjà réalisés (dont P1, P2 et P4) sont distingués des pistes dans le [suivi](suivi_experiences.md).
 1. Affinage (fine-tuning) sur des paires question-réponse, avec jeu de questions fixe.
 2. P3 : 8 têtes d'attention (non lancé).
 3. Conversations libres de Claire (ESLO, OFROM, PFC, LINAGORA) avant l'affinage.
@@ -82,7 +86,7 @@ Nous sommes donc environ **dix millions de fois en dessous du calcul de GPT-3**,
 5. Précision mixte (fp16) pour accélérer sur la GTX 1070.
 6. Nouveau projet : radar Arduino (profil de 150 distances par balayage), avec un MLP ou une convolution 1D, après enregistrement de données.
 
-## Pour reprendre
+## Repères pour une éventuelle reprise
 - Avant tout entraînement : `REPRENDRE = False` et un nouveau `NOM` dans `07_entrainement_corpus.py`.
 - Nouveau dossier de données : l'ajouter à `.gitignore` avant de le créer.
 - Une seule variable à la fois, et mêmes mesures pour comparer.

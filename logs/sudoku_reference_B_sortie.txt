@@ -1,0 +1,100 @@
+CONFIGURATION
+  commit 5f2cd60 | fichiers modifiés non commités : 7
+  appareil cpu | n_coups_max 81 | 4 tirages | torch 2.14.1+cu126
+  sha256 dataset complet : dcbfdda742f8e7dd
+  sha256 mini-pool       : 1947ba3728900c40
+  sha256 ids de test     : 34199d503c54db40
+  jeu de test : 512 grilles, 512 à solution unique
+  sha256 checkpoint sudoku_reference_g0: 22da0aa3c3236dce
+  sha256 checkpoint sudoku_reference_g1: abc3273b8816f06f
+  sha256 checkpoint sudoku_reference_g2: 64d3a94805972b76
+  sha256 checkpoint sudoku_reference_g3: 7688b7bd6f20e043
+
+résultats par grille : /dataSSD/travailJerome/mini-llm/logs/sudoku_reference_B_par_grille.csv
+
+====================================================================================================
+B. RÉSULTATS (tirage : moyenne de 4 tirages ; argmax : 1 passage ; solution unique pour toutes les grilles : True)
+====================================================================================================
+  agent                  mode    niveau        succès  contrad.  limite  actions  correctes  fausses  travail  1re err.  latence
+  hasard                 tirage  tous            0.0%    100.0%    0.0%      6.8        2.1      4.8     3.9%       1.4      5.4
+                                 facile          0.0%    100.0%    0.0%      5.6        1.8      3.8     3.6%       1.5      4.1
+                                 moyen           0.0%    100.0%    0.0%      7.1        2.2      4.9     4.2%       1.4      5.8
+                                 difficile       0.0%    100.0%    0.0%      7.1        2.1      5.0     3.9%       1.4      5.7
+                                 diabolique      0.0%    100.0%    0.0%      7.5        2.2      5.3     4.1%       1.4      6.1
+  hasard_facto           tirage  tous            0.0%    100.0%    0.0%      6.9        2.4      4.5     4.5%       1.5      5.4
+                                 facile          0.0%    100.0%    0.0%      5.8        2.2      3.6     4.3%       1.6      4.2
+                                 moyen           0.0%    100.0%    0.0%      7.1        2.5      4.6     4.6%       1.5      5.6
+                                 difficile       0.0%    100.0%    0.0%      7.2        2.4      4.8     4.5%       1.5      5.8
+                                 diabolique      0.0%    100.0%    0.0%      7.5        2.4      5.1     4.6%       1.5      6.0
+  mrv                    tirage  tous           29.0%     71.0%    0.0%     29.2       23.7      5.4    45.9%       6.8     13.5
+                                 facile         66.4%     33.6%    0.0%     39.2       37.5      1.7    75.4%       8.8     10.4
+                                 moyen          27.7%     72.3%    0.0%     28.0       23.3      4.7    44.1%       6.6     11.8
+                                 difficile      11.1%     88.9%    0.0%     25.2       18.0      7.2    34.0%       7.8     14.0
+                                 diabolique     10.7%     89.3%    0.0%     24.3       16.1      8.2    30.4%       5.4     15.5
+  sudoku_reference_g0    tirage  tous            0.0%    100.0%    0.0%     14.1        5.8      8.3    11.1%       2.1     12.0
+                                 facile          0.0%    100.0%    0.0%     12.2        5.7      6.5    11.3%       2.5      9.7
+                                 moyen           0.0%    100.0%    0.0%     14.1        5.7      8.4    10.7%       2.0     12.1
+                                 difficile       0.0%    100.0%    0.0%     14.6        5.9      8.7    11.1%       2.1     12.5
+                                 diabolique      0.0%    100.0%    0.0%     15.7        6.0      9.7    11.3%       1.9     13.8
+  sudoku_reference_g0    argmax  tous            0.0%    100.0%    0.0%     15.2        6.5      8.7    12.5%       2.3     12.9
+                                 facile          0.0%    100.0%    0.0%     13.2        6.7      6.5    13.2%       3.0     10.2
+                                 moyen           0.0%    100.0%    0.0%     15.6        6.5      9.1    12.2%       2.2     13.4
+                                 difficile       0.0%    100.0%    0.0%     15.5        6.4      9.0    12.0%       2.1     13.4
+                                 diabolique      0.0%    100.0%    0.0%     16.7        6.6     10.2    12.3%       2.0     14.8
+  sudoku_reference_g1    tirage  tous            0.0%    100.0%    0.0%     14.1        5.8      8.3    11.1%       2.1     12.1
+                                 facile          0.0%    100.0%    0.0%     11.7        5.2      6.5    10.3%       2.2      9.5
+                                 moyen           0.0%    100.0%    0.0%     14.6        6.0      8.6    11.4%       2.0     12.6
+                                 difficile       0.0%    100.0%    0.0%     15.1        6.2      9.0    11.6%       1.9     13.2
+                                 diabolique      0.0%    100.0%    0.0%     15.2        6.0      9.2    11.3%       2.1     13.1
+  sudoku_reference_g1    argmax  tous            0.0%    100.0%    0.0%     14.9        6.5      8.4    12.3%       2.3     12.6
+                                 facile          0.0%    100.0%    0.0%     12.6        6.3      6.4    12.6%       2.6     10.1
+                                 moyen           0.0%    100.0%    0.0%     15.3        6.6      8.8    12.4%       2.1     13.2
+                                 difficile       0.0%    100.0%    0.0%     15.4        6.3      9.2    11.7%       2.0     13.4
+                                 diabolique      0.0%    100.0%    0.0%     16.1        6.8      9.3    12.7%       2.3     13.8
+  sudoku_reference_g2    tirage  tous            0.0%    100.0%    0.0%     14.1        5.9      8.2    11.3%       2.0     12.1
+                                 facile          0.2%     99.8%    0.0%     12.3        5.8      6.5    11.6%       2.3     10.0
+                                 moyen           0.0%    100.0%    0.0%     14.0        5.9      8.2    11.1%       2.0     12.1
+                                 difficile       0.0%    100.0%    0.0%     14.9        6.1      8.9    11.4%       1.9     13.1
+                                 diabolique      0.0%    100.0%    0.0%     15.1        5.9      9.2    11.1%       1.9     13.2
+  sudoku_reference_g2    argmax  tous            0.0%    100.0%    0.0%     15.1        6.7      8.4    12.8%       2.2     12.8
+                                 facile          0.0%    100.0%    0.0%     13.5        7.0      6.5    13.9%       2.5     11.0
+                                 moyen           0.0%    100.0%    0.0%     15.3        6.5      8.8    12.3%       2.1     13.2
+                                 difficile       0.0%    100.0%    0.0%     15.4        6.6      8.7    12.5%       2.0     13.3
+                                 diabolique      0.0%    100.0%    0.0%     16.1        6.7      9.4    12.5%       2.3     13.7
+  sudoku_reference_g3    tirage  tous            0.0%    100.0%    0.0%     13.7        5.7      8.0    10.9%       2.0     11.7
+                                 facile          0.0%    100.0%    0.0%     12.2        5.8      6.5    11.4%       2.2     10.0
+                                 moyen           0.0%    100.0%    0.0%     13.1        5.3      7.8    10.0%       2.0     11.2
+                                 difficile       0.0%    100.0%    0.0%     14.7        5.9      8.7    11.1%       2.0     12.6
+                                 diabolique      0.0%    100.0%    0.0%     14.9        5.8      9.1    10.9%       1.8     13.1
+  sudoku_reference_g3    argmax  tous            0.0%    100.0%    0.0%     14.9        6.6      8.3    12.6%       2.3     12.5
+                                 facile          0.0%    100.0%    0.0%     13.0        6.3      6.6    12.6%       2.5     10.4
+                                 moyen           0.0%    100.0%    0.0%     14.5        5.9      8.6    11.1%       2.2     12.3
+                                 difficile       0.0%    100.0%    0.0%     15.9        7.1      8.8    13.3%       2.6     13.4
+                                 diabolique      0.0%    100.0%    0.0%     16.1        7.1      9.1    13.2%       2.1     14.0
+
+====================================================================================================
+ENTRE ENTRAÎNEMENTS (4 checkpoints) : moyenne ± écart-type (n-1), toutes difficultés
+====================================================================================================
+  mode tirage
+    succès          : 0.0% ± 0.0%   (0.0%, 0.0%, 0.0%, 0.0%)
+    contradiction   : 100.0% ± 0.0%   (100.0%, 100.0%, 100.0%, 100.0%)
+    limite          : 0.0% ± 0.0%   (0.0%, 0.0%, 0.0%, 0.0%)
+    actions         : 14.0 ± 0.2   (14.1, 14.1, 14.1, 13.7)
+    cases correctes : 5.8 ± 0.1   (5.8, 5.8, 5.9, 5.7)
+    cases fausses   : 8.2 ± 0.1   (8.3, 8.3, 8.2, 8.0)
+    part du travail : 11.1% ± 0.2%   (11.1%, 11.1%, 11.3%, 10.9%)
+    première erreur : 2.1 ± 0.1   (2.1, 2.1, 2.0, 2.0)
+    latence         : 12.0 ± 0.2   (12.0, 12.1, 12.1, 11.7)
+  mode argmax
+    succès          : 0.0% ± 0.0%   (0.0%, 0.0%, 0.0%, 0.0%)
+    contradiction   : 100.0% ± 0.0%   (100.0%, 100.0%, 100.0%, 100.0%)
+    limite          : 0.0% ± 0.0%   (0.0%, 0.0%, 0.0%, 0.0%)
+    actions         : 15.0 ± 0.2   (15.2, 14.9, 15.1, 14.9)
+    cases correctes : 6.6 ± 0.1   (6.5, 6.5, 6.7, 6.6)
+    cases fausses   : 8.4 ± 0.2   (8.7, 8.4, 8.4, 8.3)
+    part du travail : 12.5% ± 0.2%   (12.5%, 12.3%, 12.8%, 12.6%)
+    première erreur : 2.3 ± 0.0   (2.3, 2.3, 2.2, 2.3)
+    latence         : 12.7 ± 0.2   (12.9, 12.6, 12.8, 12.5)
+
+Lecture : un succès exige zéro erreur (une erreur finit en contradiction, jamais en grille complète fausse).
+Les nombres de A (coups faux, répétitions) n'existent pas dans B : ne pas les comparer.

@@ -55,7 +55,7 @@ L'environnement est **indulgent** : un coup faux est puni (−1) mais la grille 
 Conséquence pour les décisions à venir (à trancher à la leçon 06) :
 - **Masque** : il fait presque tout le travail. Sans lui, on ne peut pas entraîner en 30 à 60 min.
 - **Réseau** : il n'a rien d'autre à apprendre que « quel chiffre dans quelle case parmi les autorisées ». L'agent « case contrainte » (91-97 %) montre le plafond d'une méthode simple.
-- **`PEUT_ETRE`** : reste à tester, sans raison de le préférer pour l'instant (voir `docs/suivi_sudoku_rl.md`).
+- **`PEUT_ETRE`** : reste à tester, sans raison de le préférer pour l'instant (voir `src/07_sudoku_rl/suivi_experiences.md`).
 
 ## Ce qu'on en déduit
 

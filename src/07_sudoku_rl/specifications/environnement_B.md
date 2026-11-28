@@ -1,8 +1,8 @@
 # Spécification — Environnement B (sans oracle)
 
 > **Auteur : Claude Sonnet 5.5 (identifiant de modèle : `claude-sonnet-5.5`)**, via GitHub Copilot CLI, le 13 novembre 2026.
-> **Statut : spécification. Aucun code n'est écrit, aucun fichier d'implémentation n'est créé.**
-> Origine : guide de décision `docs/audits/guide_decisions_experiences_agent_sudoku_rl_2026-11-13.md` (§3.2, §3.3, §8 Phase 1), et sept consignes du porteur du projet, reprises ci-dessous (R1 à R6 et §7).
+> **Statut actualisé le 28 novembre 2026 : implémentation et évaluation réalisées.** L'environnement est dans `src/07_sudoku_rl/tools/env_sans_oracle.py`, ses vérifications dans `src/07_sudoku_rl/scripts/07b_tests_env_sans_oracle.py` (les 16 tests du §9, plus la monotonie et le bilan évaluateur). Les checkpoints ont été évalués avec `src/07_sudoku_rl/scripts/07_evaluation_B.py` ; voir le [journal](../suivi_experiences.md) et la [conclusion](../conclusion.md). Aucun entraînement dans B n'est engagé.
+> Origine : guide de décision `src/07_sudoku_rl/regles_et_decisions.md` (§3.2, §3.3, §8 Phase 1), et sept consignes du porteur du projet, reprises ci-dessous (R1 à R6 et §7).
 
 L'environnement **A** (avec oracle) reste l'environnement d'entraînement actuel et n'est pas modifié. L'environnement **B** décrit ici sert à **mesurer l'autonomie** : l'agent joue sans que personne ne lui dise si un chiffre légal est le bon. Les résultats de A et de B ne sont **jamais agrégés** dans un score unique.
 
@@ -14,7 +14,18 @@ L'environnement **A** (avec oracle) reste l'environnement d'entraînement actuel
 | Une copie des règles de A : mêmes actions, même masque, même observation | Une modification de A : `SudokuEnvLots` et `SudokuEnv` restent intacts |
 | Un jeu où une erreur a des conséquences réelles | Un jeu où l'on peut réessayer sans coût |
 
-## 2. Règles de l'environnement (R1 à R6)
+## 2. Règles de l'environnement (P0, puis R1 à R6)
+
+### P0. Précondition : la grille initiale doit être valide
+
+Le constructeur de B **rejette** (exception) toute grille initiale qui n'est pas valide :
+- forme différente de 9 × 9, ou valeurs hors de 0 à 9 ;
+- doublon dans une ligne, une colonne ou un bloc 3 × 3 parmi les chiffres déjà présents ;
+- case vide sans aucun chiffre légal (contradiction dès le départ).
+
+Pourquoi : la propriété « une grille complète construite par B est toujours valide » (R3, §5) n'est **pas universelle**. Elle est démontrée **sous cette précondition**. Sans elle, une grille de départ avec un doublon pourrait aboutir à une grille complète invalide.
+
+P0 n'exige **pas** l'unicité de la solution : elle ne conditionne que les diagnostics comparés à la solution (§6.2). Pour les 512 grilles de test et les 1 000 du mini-pool, P0 est vérifiée : `dataset.py:valider_paire` impose que la solution soit valide et cohérente avec le puzzle, donc les chiffres donnés, qui en sont un sous-ensemble, n'ont aucun doublon.
 
 ### R1. Une action localement légale est toujours inscrite
 
@@ -47,7 +58,7 @@ Quand plus aucune case n'est vide, l'environnement évalue la grille. Il y a **s
 
 Ce test **n'utilise pas la solution stockée** : il ne dépend que de la grille initiale et des règles. Il reste correct même si une grille de départ avait plusieurs solutions. Les 512 grilles de test et les 1 000 du mini-pool ont chacune exactement une solution (vérifié avec un compteur de solutions ; il en trouve ≥ 2 sur 20 grilles appauvries de contrôle). Pour ces grilles, une solution valide du Sudoku initial **est** la solution stockée.
 
-Conséquence à vérifier par test (§9) : comme toute inscription est légale (R1) et que les chiffres donnés ne sont jamais touchés, **une grille complète construite par B est toujours valide**. L'agent ne peut donc pas terminer sur une grille complète fausse : une erreur se paie par une contradiction (R2) ou, au pire, par la limite de coups (R5).
+Conséquence à vérifier par test (§9) : **sous P0**, et comme toute inscription est légale (R1) et que les chiffres donnés ne sont jamais touchés, une grille complète construite par B est toujours valide. L'agent ne peut donc pas terminer sur une grille complète fausse : une erreur se paie par une contradiction (R2) ou, au pire, par la limite de coups (R5).
 
 ### R4. Aucun retour arrière, aucune correction automatique
 
@@ -58,8 +69,9 @@ Conséquence à vérifier par test (§9) : comme toute inscription est légale (
 
 ### R5. Une limite de coups évite les épisodes sans fin
 
-- **Limite : 81 actions** (nombre de cases de la grille), paramètre explicite `n_coups_max`.
+- **Limite : 81 actions** (nombre de cases de la grille), paramètre explicite `n_coups_max` (valeur validée par le porteur du projet).
 - Au-delà, la partie se termine en échec (raison : `limite`).
+- **Priorité** : si l'action qui atteint la limite remplit aussi la grille, la partie se termine en `succes`. La limite ne s'applique que si la partie n'est pas déjà terminée par succès ou contradiction (voir §4).
 
 Chaque action inscrit un chiffre dans une case vide (R1), donc une partie comporte **au plus autant d'actions que de cases vides au départ** (≈ 50 à 54 sur nos grilles). La limite est **un filet de sécurité qui ne devrait jamais être atteint**. Tout épisode terminé par `limite` doit être compté séparément et traité comme un **signal d'alerte** (défaut d'implémentation ou de la spécification).
 
@@ -67,7 +79,7 @@ Chaque action inscrit un chiffre dans une case vide (R1), donc une partie compor
 
 L'oracle (la solution connue) n'intervient qu'à deux endroits :
 1. **Constitution des données** : le solveur local calcule la solution des grilles du dataset (`dataset.py:construire_dataset`, `sudoku_utils.py:resoudre`).
-2. **Évaluation a posteriori** : après la fin de la partie, l'évaluateur compare la grille finale à la solution pour produire des diagnostics (§6).
+2. **Évaluation a posteriori** : après la fin de la partie, l'évaluateur compare la grille finale à la solution pour produire des diagnostics (§6). Ces diagnostics **supposent une solution unique** (§6.2) ; le **succès**, lui, n'en dépend pas (R3).
 
 Il **ne guide jamais l'agent pendant la partie**. La règle est imposée par la structure : l'environnement B est construit **avec le seul puzzle**, sans la solution. Il ne peut donc pas en fuir.
 
@@ -82,7 +94,7 @@ Il **ne guide jamais l'agent pendant la partie**. La règle est imposée par la 
 
 | Élément | Contenu |
 |---|---|
-| Construction | le **puzzle** (9 × 9, 0 = vide) ; `n_coups_max` (81 par défaut) ; **jamais la solution** |
+| Construction | le **puzzle** (9 × 9, 0 = vide) ; `n_coups_max` (81 par défaut) ; **jamais la solution** ; **rejette un puzzle invalide (P0)** |
 | Observation | la grille courante, encodée comme dans A (10 canaux : vide, 1 à 9), rien d'autre |
 | Masque | actions localement légales, calculé depuis la grille (même fonction que A) |
 | Étape | une action légale → nouvelle observation + indicateur « terminé » ; aucune récompense dérivée de la solution |
@@ -98,15 +110,18 @@ Aucune fonction de l'environnement B ne renvoie à l'agent un champ dérivé de 
 |---|---|---|
 | `succes` | grille complète, valide, compatible avec le puzzle initial (R3) | **oui** |
 | `contradiction` | après une inscription, une case vide n'a aucun chiffre légal (R2) | non |
-| `limite` | 81 actions atteintes sans autre fin (R5) | non, et signal d'alerte |
+| `limite` | `n_coups_max` actions atteintes (81 par défaut) sans autre fin (R5) | non, et signal d'alerte |
 
-Chaque partie se termine par **exactement une** raison. La vérification de R2 précède celle de R3 : une grille complète n'a aucune case vide, donc ne peut pas contenir de contradiction.
+Chaque partie se termine par **exactement une** raison, selon cette **priorité** : `succes`, puis `contradiction`, puis `limite`.
+- Une grille complète n'a aucune case vide, donc ne peut pas contenir de contradiction : succès et contradiction s'excluent.
+- Si l'action qui atteint la limite **remplit la grille**, la raison est `succes` : la limite ne peut pas masquer une victoire.
+- Si cette action crée une contradiction, la raison est `contradiction` (plus informative que `limite`).
 
 ## 5. Propriétés déduites (à vérifier par tests avant tout usage)
 
 1. **Monotonie** : les chiffres légaux d'une case vide ne peuvent que diminuer au cours de la partie.
 2. **Contradiction irrécupérable** : une fois R2 vérifiée, aucune suite d'actions ne peut mener au succès.
-3. **Complet ⇒ valide** : toute grille complète produite par B est valide et compatible avec le puzzle.
+3. **Complet ⇒ valide, sous P0** : toute grille complète produite par B à partir d'une grille initiale valide est valide et compatible avec le puzzle. Sans P0, cette propriété est fausse.
 4. **Fin garantie** : une partie dure au plus `nombre de cases vides` actions ; `limite` n'est jamais atteinte avec le masque actuel.
 5. **L'argmax est bien défini** : chaque action modifie la grille, donc il n'y a pas de répétition d'un même état. Dans A, jouer l'argmax échoue (0 % résolues) parce que le même coup faux se répète ; ce problème disparaît dans B.
 6. **Identité des règles avec A** : à grille égale, les masques de A et de B sont identiques.
@@ -123,7 +138,7 @@ Chaque partie se termine par **exactement une** raison. La vérification de R2 p
 | Contradiction | part des grilles terminées en `contradiction` |
 | Limite | part des grilles terminées en `limite` (doit être 0) |
 | Actions inscrites | nombre d'actions jouées jusqu'à la fin (= cases remplies par l'agent) |
-| Cases correctes | parmi elles, celles dont le chiffre égale la solution (évaluateur, a posteriori) |
+| Cases correctes | parmi elles, celles dont le chiffre égale la solution stockée (évaluateur, a posteriori ; **suppose une solution unique**, voir §6.2) |
 | Cases fausses | actions inscrites − cases correctes |
 | Part du travail faite | cases correctes / cases vides au départ |
 
@@ -132,6 +147,12 @@ Chaque partie se termine par **exactement une** raison. La vérification de R2 p
 - **Première erreur** : rang (à partir de 1) de la première action dont le chiffre n'est pas celui de la solution ; vide si aucune.
 - **Latence de contradiction** : nombre d'actions entre la première erreur et la fin, pour les échecs. Elle mesure à quel point une erreur reste « cachée » avant de produire une contradiction.
 - **Résultats par difficulté** (facile, moyen, difficile, diabolique) et par graine d'entraînement.
+
+**Portée des mesures comparées à la solution.** Le **succès**, le taux de contradiction et le taux de limite **ne dépendent pas** de la solution stockée (R3). En revanche **cases correctes, cases fausses, part du travail faite, première erreur et latence de contradiction** comparent chaque chiffre à la solution stockée. Elles ne sont valables que si la grille a **une seule solution** : sur une grille à plusieurs solutions, un chiffre différent de celui de la solution stockée pourrait être correct pour une autre solution, et ces diagnostics ne seraient alors qu'**indicatifs**.
+
+Conséquences pour l'évaluation :
+- l'unicité est vérifiée pour les 512 grilles de test et les 1 000 du mini-pool (compteur de solutions) ; pour tout autre jeu, elle doit l'être avant de rapporter ces diagnostics ;
+- le fichier de résultats par grille portera une colonne `solution_unique` ; les diagnostics des grilles à solutions multiples sont signalés comme indicatifs et exclus des moyennes officielles.
 
 ### 6.3 Protocole
 
@@ -193,9 +214,11 @@ Mesurées dans une session précédente par des commandes ponctuelles, **sans sc
 | Chiffres uniques seuls, puis arrêt | 18,4 % | borne de ce que permettent les seules cases forcées |
 | Réseaux de référence g0 à g3 | 0 % | argmax et tirage |
 
-À reproduire par un script versionné avant toute utilisation comme référence.
+Ces observations restent préliminaires. L'évaluation versionnée avec les règles R1–R6 a depuis été réalisée avec `scripts/07_evaluation_B.py` ; ses résultats de référence sont dans le [journal](../suivi_experiences.md), section « Références B ». Ne pas remplacer ces résultats par ceux du protocole exploratoire.
 
-## 9. Tests à écrire avant d'utiliser B
+## 9. Vérifications implémentées
+
+Les cas ci-dessous sont couverts par `src/07_sudoku_rl/scripts/07b_tests_env_sans_oracle.py`. Ils décrivent les garanties du contrat, pas une liste de tests restant à écrire.
 
 1. Une action légale mais fausse est inscrite ; la grille change.
 2. Une action légale et correcte est inscrite, de la même façon.
@@ -204,22 +227,25 @@ Mesurées dans une session précédente par des commandes ponctuelles, **sans sc
 5. L'absence totale d'action légale avec des cases vides est classée `contradiction`.
 6. Une grille complète valide est classée `succes` ; le test n'utilise pas la solution.
 7. Une grille complète invalide, construite à la main hors de l'interface normale, est classée échec (défense en profondeur de R3).
-8. `limite` est atteinte avec un masque artificiellement forcé, et jamais avec le masque normal.
-9. Une partie terminée est gelée et ignore les actions suivantes.
-10. À grille égale, masques de A et de B identiques (comparaison sur des états intermédiaires, pas seulement initiaux).
-11. L'environnement se construit sans solution et aucune de ses sorties ne contient de champ dérivé de la solution.
-12. Sur les 512 grilles de test et le mini-pool, une grille complète produite par B égale la solution stockée (corollaire de l'unicité).
-13. Comparaison avec A : sur des suites d'actions **toutes correctes**, B et A donnent les mêmes grilles ; toute divergence ne vient que des erreurs.
+8. `limite` est atteinte avec un masque artificiellement forcé (par exemple `n_coups_max` inférieur au nombre de cases vides), et jamais avec le masque normal et `n_coups_max` = 81.
+9. **Priorité du succès sur la limite** : avec `n_coups_max` égal au nombre de cases vides, une suite d'actions toutes correctes dont la dernière remplit la grille se termine en `succes`, pas en `limite`.
+10. **Priorité de la contradiction sur la limite** : si l'action qui atteint la limite crée une contradiction, la raison est `contradiction`.
+11. Une partie terminée est gelée et ignore les actions suivantes.
+12. À grille égale, masques de A et de B identiques (comparaison sur des états intermédiaires, pas seulement initiaux).
+13. L'environnement se construit sans solution et aucune de ses sorties ne contient de champ dérivé de la solution.
+14. Sur les 512 grilles de test et le mini-pool, une grille complète produite par B égale la solution stockée (corollaire de l'unicité).
+15. Comparaison avec A : sur des suites d'actions **toutes correctes**, B et A donnent les mêmes grilles ; toute divergence ne vient que des erreurs.
+16. **Précondition P0** : le constructeur rejette un puzzle avec un doublon parmi les chiffres donnés, un puzzle de mauvaise forme ou de valeurs hors de 0 à 9, et un puzzle dont une case vide n'a aucun chiffre légal ; il accepte les 1 512 grilles du test et du mini-pool.
 
 ## 10. Questions ouvertes
 
 | Question | Statut |
 |---|---|
-| Valeur exacte de `n_coups_max` | proposée à 81, à confirmer (jamais atteinte en pratique) |
-| Faut-il fournir à l'agent le nombre d'actions restantes ? | non, pour garder la même observation que A ; à rediscuter seulement par expérience isolée |
+| Valeur exacte de `n_coups_max` | **validée par le porteur du projet (13 novembre 2026) : 81 actions, garde-fou** (jamais atteinte en pratique) |
+| Faut-il fournir à l'agent le nombre d'actions restantes ? | **validé par le porteur du projet (13 novembre 2026) : non, aucune information sur les actions restantes** ; à rediscuter seulement par expérience isolée |
 | Entraîner dans B ? | différé ; voir §7 |
 | Évaluer aussi les checkpoints à l'argmax dans A ? | hors du périmètre de B |
-| Nom et emplacement des fichiers d'implémentation | proposition : `tools/env_sans_oracle.py` (classe séparée de `SudokuEnvLots`) et `scripts/07_evaluation_B.py`, **non créés** |
+| Nom et emplacement des fichiers d'implémentation | **réalisés** : `tools/env_sans_oracle.py` (classe `SudokuEnvSansOracle`, séparée de `SudokuEnvLots`, plus `bilan_evaluateur`) et `scripts/07b_tests_env_sans_oracle.py` ; le script d'évaluation des checkpoints (`scripts/07_evaluation_B.py`) est **écrit et exécuté** (résultats dans `src/07_sudoku_rl/suivi_experiences.md`, section « Références B ») |
 
 ## 11. Contraintes respectées
 

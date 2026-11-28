@@ -1,5 +1,7 @@
 # 03 — Construire un Transformer
 
+**État : 7 leçons réalisées, GPT NumPy assemblé sans entraînement dans ce chapitre.** [Bilan : acquis, démonstrations et limites](bilan.md).
+
 ## Le sigle GPT
 
 **G**enerative (il génère du texte mot après mot) · **P**re-trained (pré-entraîné à prédire le mot suivant sur un grand corpus) · **T**ransformer (l'architecture, objet de ce chapitre).
@@ -8,7 +10,7 @@
 
 Programmer progressivement l'architecture qui est le cœur d'un GPT, en rendant explicites toutes ses opérations.
 
-## À la fin de ce chapitre, on saura
+## À la fin de ce chapitre, on sait
 
 - programmer une attention simple et afficher ses scores ;
 - ajouter un masque causal (un token ne voit pas le futur) ;

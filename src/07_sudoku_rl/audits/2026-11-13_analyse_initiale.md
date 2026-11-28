@@ -1,5 +1,7 @@
 # Analyse du dépôt mini-llm : pistes pour l’apprentissage du Sudoku par renforcement
 
+> **Analyse historique, non prescriptive.** Plusieurs propositions ci-dessous (labels experts, mémoire des refus) ont été écartées. Les [règles et décisions](../regles_et_decisions.md) font référence pour toute reprise ; la [conclusion](../conclusion.md) présente l'état actuel.
+
 > Reconstitution de l’analyse initialement rédigée le 13 novembre 2026 à 14:01 (heure de Paris).  
 > Dépôt étudié : [jeromecamilleri/mini-llm](https://github.com/jeromecamilleri/mini-llm)  
 > Périmètre principal : `src/07_sudoku_rl/`, ses fiches, ses scripts et ses journaux d’expériences.

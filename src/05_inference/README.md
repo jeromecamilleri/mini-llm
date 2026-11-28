@@ -1,10 +1,12 @@
 # 05 — Inférence et expérimentation
 
+**État : 3 leçons réalisées, réglages de génération et checkpoints comparés.** [Bilan : acquis, résultats et limites](bilan.md).
+
 ## Objectif global
 
 Observer le comportement du modèle entraîné et comprendre les facteurs qui l'influencent, pour relier ce qu'il génère aux données et aux paramètres utilisés.
 
-## À la fin de ce chapitre, on saura
+## À la fin de ce chapitre, on sait
 
 - générer du texte token après token (génération autorégressive) ;
 - jouer sur la température, le Top-K et le Top-P ;

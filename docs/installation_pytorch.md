@@ -1,5 +1,7 @@
 # Installation de PyTorch
 
+> **Installation réalisée.** Les états « avant » et les versions ci-dessous sont le journal de l'installation, pas une nouvelle opération à effectuer. Les dépendances du projet sont dans [`requirements.txt`](../requirements.txt) ; voir le [README du projet](../README.md) pour le parcours actuel.
+
 Journal de l'installation de PyTorch dans le venv du projet (nécessaire à la leçon 9 et à la partie PyTorch).
 
 ## État de départ

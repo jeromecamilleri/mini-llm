@@ -35,7 +35,7 @@ On tire des poids au hasard pour la version NumPy (`d = 8`, 2 têtes, 2 blocs), 
 | scores PyTorch | `(4, 13)` |
 | écart maximal | 9·10⁻⁵ |
 
-Un écart de l'ordre de 10⁻⁴ est normal : PyTorch calcule en `float32`, NumPy en `float64`, et l'epsilon de la LayerNorm est écrit un peu différemment. Les scores sont les mêmes : **seule la façon de l'écrire change**.
+Les scores sont proches **sur cet exemple**, mais l'écart n'est pas uniquement un arrondi. PyTorch calcule ici en `float32`, NumPy en `float64` ; surtout, la normalisation NumPy divise par `écart-type + epsilon`, contre `sqrt(variance + epsilon)` pour PyTorch. L'epsilon est une petite constante de stabilité numérique. Les formules diffèrent, ce qui peut compter davantage à faible variance : cette comparaison ne prouve pas une équivalence numérique générale.
 
 Détails de la copie : une couche `Linear` de PyTorch stocke sa matrice **transposée** (sortie, entrée), d'où les `.T` ; les biais de l'attention n'existent pas en NumPy, on les met à zéro ; la GELU de PyTorch est réglée sur la variante `tanh`, celle de `03_transformer` et de GPT-2.
 
@@ -74,11 +74,11 @@ Le GPT est une pile de **blocs** identiques. Chaque bloc : LayerNorm → attenti
 | `T` | fenêtre de contexte | 128 | 256 |
 | Paramètres | | 5,55 M | 14,29 M |
 
-Un bloc contient 12 D² + 13 D paramètres. Les expériences qui font varier ces réglages sont suivies dans `docs/suivi_experiences_corpus.md`.
+Un bloc contient 12 D² + 13 D paramètres. Les expériences qui font varier ces réglages sont suivies dans `src/06_corpus/suivi_experiences.md`.
 
 ## Ce qu'on en déduit
 
-- La **même architecture** passe de NumPy à PyTorch : les scores sont identiques aux arrondis près. Seuls les gradients automatiques sont nouveaux.
+- Les mêmes grandes briques passent de NumPy à PyTorch : les scores sont proches sur l'exemple. L'équivalence stricte reste à établir, notamment en alignant les normalisations ; PyTorch apporte le calcul automatique des gradients.
 - Un modèle qui ne sait rien a une perte proche de **ln(V)** : c'est le **point de départ** à battre.
 - `loss.backward()` donne **un gradient par paramètre**. Un petit pas à l'opposé du gradient fait baisser la perte.
 - **Entraîner = répéter ce pas des milliers de fois.**

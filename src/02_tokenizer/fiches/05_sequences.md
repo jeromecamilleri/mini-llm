@@ -22,7 +22,7 @@ Tokenisé (leçon 2), le début donne : `le chat dort . le chien dort . …` soi
 
 Pourquoi plusieurs mots ? Avec un seul mot, après `.` on ne sait pas quoi prédire. Avec `le chat dort .`, le modèle a plus d'indices.
 
-Cette leçon ne fait que **préparer les données** : découper le texte (une longue suite d'identifiants) en exemples « voici les T derniers tokens → voici la suite ». L'entraînement viendra dans `03_transformer` puis `04_training`.
+Cette leçon ne fait que **préparer les données** : découper le texte (une longue suite d'identifiants) en exemples « voici les T derniers tokens → voici la suite ». L'architecture est construite dans [`03_transformer`](../../03_transformer/README.md), puis entraînée dans [`04_training`](../../04_training/README.md) ; ces deux chapitres sont réalisés.
 
 | Terme | Sens |
 |---|---|
@@ -63,7 +63,7 @@ Le modèle ne voit **jamais la suite** : pour prédire `dort`, il n'a que `le ch
 ## Ce qu'on en déduit
 
 - **Un seul texte, beaucoup d'exemples** : 67 tokens donnent 252 exercices, car les fenêtres se chevauchent.
-- **Le modèle ne doit jamais voir la suite** : pour prédire « dort », il n'a que « le chat ». Un **masque** l'imposera dans l'attention (chapitre `03_transformer`, pas encore écrit).
+- **Le modèle ne doit jamais voir la suite** : pour prédire « dort », il n'a que « le chat ». Le [masque causal de `03_transformer`](../../03_transformer/fiches/02_masque_causal.md) impose cette restriction dans l'attention.
 - **Couper le texte avant de fabriquer les fenêtres** : sinon une fenêtre d'entraînement et une de validation se chevauchent, et la validation devient trop optimiste (leçon 11).
 - **La méthode ne dépend pas du tokenizer** : mots, BPE ou caractères. Mais T tokens ≠ T mots : avec des caractères, une fenêtre couvre beaucoup moins de texte.
 - **Le tenseur (B, T)** est exactement l'entrée du chapitre `03_transformer` : l'embedding la transforme en (B, T, dimension).

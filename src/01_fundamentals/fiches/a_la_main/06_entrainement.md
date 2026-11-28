@@ -71,10 +71,10 @@ Un fichier de poids est donc simplement de gros tableaux de nombres (`W1`, `b1`�
 - **Quand s'arrêter ?** Trois critères courants : perte sous un seuil, nombre maximal d'époques (garde-fou), perte qui stagne. Sans critère, la perte baisse de moins en moins et n'atteint jamais exactement 0.
 - **Le taux d'apprentissage est un compromis.** Trop petit : l'entraînement est très lent. Trop grand : on « saute » par-dessus le creux et la perte peut osciller ou diverger. Avec 1.0, le même réseau atteint le seuil en ~210 époques au lieu de ~420.
 - **La sortie n'est jamais exactement 0 ou 1** : on la transforme en réponse avec un seuil (0.5). Un `0.89` est « sûr à 89 % », pas une certitude.
-- **Pourquoi le réseau marche sur les 4 cas mais pas forcément ailleurs** : il a appris ces 4 exemples, pas la règle. Sur un vrai modèle on mesure donc la perte aussi sur des **données non vues à l'entraînement** (sur-apprentissage, cours à venir).
+- **Pourquoi le réseau marche sur les 4 cas mais pas forcément ailleurs** : il a appris ces 4 exemples, pas nécessairement une règle qui s'étend à d'autres entrées. La [leçon sur la validation](../pytorch/11_validation.md) étudie le surapprentissage sur des **données non vues à l'entraînement**.
 - **Dépend du départ** : les poids initiaux sont aléatoires (graine `seed=0`). Une autre graine donne un autre parcours, mais ici toutes celles testées (0 à 5) convergent, entre ~270 et ~420 époques.
 - **Lien avec le GPT** : l'entraînement d'un LLM est cette même boucle (perte, rétropropagation, descente), répétée des millions de fois sur de très gros jeux de données, avec une perte différente (entropie croisée) et un optimiseur plus sophistiqué (Adam). Les critères d'arrêt (seuil, nombre d'étapes, perte de validation) sont les mêmes idées.
-- **Expérience à faire plus tard** (règle du projet : une seule variable à la fois) : même réseau, activation cachée différente (relu, leaky_relu, sigmoid), et comparer le nombre d'époques nécessaires.
+- **Expérience réalisée dans la [leçon suivante](07_comparer_activations.md)** : même réseau, activation cachée différente (relu, leaky_relu, sigmoid), et comparaison du nombre d'époques nécessaires, en ne changeant qu'une variable à la fois.
 
 ## Réflexion : un `if` ou un réseau entraîné ?
 

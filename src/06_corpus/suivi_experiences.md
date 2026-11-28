@@ -1,6 +1,10 @@
 # Suivi des expériences : GPT sur les 346 livres
 
-Règle : **une seule variable à la fois**. Mêmes réglages de génération pour comparer (début « Il était une fois », graine 0, température 0,8). Pas à pas du corpus : [`howto_corpus_353_livres.md`](howto_corpus_353_livres.md).
+> **État au 28 novembre 2026.** La référence, B, A, D, P4 et P4 + théâtre ont été entraînés et évalués. P1 et P2 ont été arrêtés volontairement avant la durée prévue ; leurs résultats ne sont pas des mesures finales à 20 000 étapes. P3, C et E restent non réalisés. Les sections datées conservent les prédictions et décisions de l'époque, pas une liste de tâches actuelle. Lire le [bilan](bilan.md) pour la synthèse.
+>
+> Les lettres des expériences ci-dessous sont propres à ce journal : elles ne désignent pas les expériences A–D du [programme initial](../../docs/programme_initial.md), ni les environnements du Sudoku.
+
+Règle : **une seule variable à la fois**. Mêmes réglages de génération pour comparer (début « Il était une fois », graine 0, température 0,8). Pas à pas du corpus : [`guide_pratique.md`](guide_pratique.md).
 
 ## Fiche technique de référence (expérience 0)
 
@@ -25,10 +29,10 @@ Règle : **une seule variable à la fois**. Mêmes réglages de génération pou
 | B | contexte T = 256 (reste inchangé ; batch 32 : 8 192 tokens par étape, 2,47 passages, donc deux fois plus de données vues) | 5,59 M | 30 min | 3,227 (25) | 3,045 | phrases plausibles, noms propres plus nombreux ; encore pas de fil net (à vérifier avec la leçon 8) | fait, textes à comparer |
 | A | modèle plus gros, cumulatif sur B : d = 384, 6 blocs, 6 têtes (version intermédiaire de d = 512 / 8 blocs, ~4 h) ; LR 6e-4 | 14,29 M | 74 min | 3,068 (21) | 2,842 | phrases plus soutenues, dialogues et noms propres cohérents sur quelques lignes ; encore pas de fil | fait |
 | D | texte d'entraînement filtré (leçons 11-12) : 1,93 % des caractères retirés, 64,3 M tokens ; validation inchangée | 14,29 M | 74 min | 3,106 (22) sur la validation non filtrée ; **3,078 sur la validation filtrée, à égalité avec A** (3,079) | 2,871 | pas de gain mesurable ; l'écart de 0,038 avec A vient du bruit de la validation (leçon 14) | fait |
-| C | plus d'étapes (60 000) | 5,55 M | environ 45 min | | | | à faire |
-| E | réglages (taux, dropout) | 5,55 M | | | | | à faire |
+| C | plus d'étapes (60 000) | 5,55 M | environ 45 min | | | | piste non réalisée |
+| E | réglages (taux, dropout) | 5,55 M | | | | | piste non réalisée |
 
-Les durées et paramètres des expériences à faire sont des estimations, pas des mesures.
+Les durées et paramètres des expériences non réalisées sont des estimations, pas des mesures.
 
 ## Analyse de la situation (11 novembre 2026)
 
@@ -92,8 +96,8 @@ Essais possibles pour les séparer, à partir de B (une variable chacun, environ
 |---|---|---|
 | P1 | `N_BLOCS` 4 → 6, le reste comme B | la profondeur aide-t-elle ? **Oui : −0,07 sur B** (arrêté à 15 500, voir « Essai P1 ») |
 | P2 | `D` 256 → 384, le reste comme B | la largeur aide-t-elle ? **Oui : −0,13 sur B** (arrêté à 5 500, voir « Essai P2 ») |
-| P4 | `N_BLOCS` 6 → 8, le reste comme A (d 384, 6 têtes, LR 6e-4) | la profondeur aide-t-elle encore sur un modèle large ? (~95 min, préparé le 11 novembre) |
-| P3 | `N_TETES` 4 → 8, le reste comme B | combien de têtes ? |
+| P4 | `N_BLOCS` 6 → 8, le reste comme A (d 384, 6 têtes, LR 6e-4) | réalisé : gain modeste, confirmé par la mesure complète (voir résultats ci-dessous) |
+| P3 | `N_TETES` 4 → 8, le reste comme B | combien de têtes ? Piste non réalisée. |
 
 ## Registre : nom du modèle → réglages
 
@@ -230,6 +234,8 @@ Entraîné de zéro, 20 000 étapes, 98 min (P4 : 89 min ; la mesure supplément
 - **Chat à la main** (`10_chat.py livres_P4_theatre_meilleur.pt`, test de Jérôme, 7 échanges) : réponses courtes sous forme de répliques (« - ... oui », « - ... quelle journée de travail »), un peu mieux que P4 sur les demandes brèves, mais **toujours peu de sens** : pas de lien net avec la question. Tics du théâtre : points de suspension « ... » en début de réplique, vouvoiement, tournures de scène (« je ne suis pas votre fils », « je ne peux pas vous laisser passer »). Sur l'entrée « je vous trouve beau », la réponse est « - . ». Ce test n'est pas systématique : mêmes messages non redonnés à P4.
 
 ### Essai P4 + théâtre : préparé (11 novembre 2026)
+
+**Note historique : cet essai a depuis été réalisé ; ses résultats sont dans la section précédente.** La préparation est conservée pour distinguer les prévisions des mesures.
 
 Mêmes réglages que P4 (d 384, 6 têtes, 8 blocs, T 256, LR 6e-4 → 6e-5, 20 000 étapes, graine 0, repart de zéro). **Seule variable : `DONNEES_TRAIN = "train_theatre"`** (70 959 954 tokens, 6,7 % de théâtre ; 2,31 passages au lieu de 2,47). `NOM = "livres_P4_theatre"`, `REPRENDRE = False`. Le script mesure aussi la perte sur `theatre_validation` (colonne `perte_dialogues` du CSV) ; le « record » et `_meilleur.pt` restent choisis sur les 17 livres, comme pour P4. Durée attendue ≈ 90 min (même taille de modèle). Testé 20 étapes sur GPU, fichiers de test supprimés.
 

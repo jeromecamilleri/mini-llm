@@ -67,7 +67,7 @@ Tokens pour le corpus (146 caractères) et pour un texte neuf (`le canard dort. 
 ## Ce qu'on en déduit
 
 - **BPE n'est pas écrit à la main** : le corpus décide des sous-mots. Un corpus français et un corpus technique donneront des vocabulaires différents, donc des identifiants différents : à garder en tête pour les expériences A à D.
-- **Aucun mot inconnu** : au pire, un mot est découpé jusqu'aux caractères. C'est le défaut des mots (`<inc>`) qui disparaît.
+- **Un mot nouveau peut être encodé si ses caractères sont connus** : au pire, il est découpé jusqu'aux caractères. Ce BPE ne couvre que ceux du corpus ; un caractère absent provoque une erreur, contrairement à un BPE couvrant tous les octets.
 - **Un réglage à choisir : le nombre de fusions.** Plus il y en a, plus les séquences raccourcissent (146 → 39 tokens), mais plus le vocabulaire grossit (couche d'entrée et de sortie plus grosses). Il faudra le choisir selon notre corpus et la GTX 1070.
 - **Un gain moins fort sur un texte neuf** (30 → 17 contre 146 → 39) : seuls les mots du corpus sont bien compressés. D'où l'intérêt d'un corpus d'entraînement assez grand.
 - **Les vrais GPT** utilisent exactement ce principe, avec des dizaines de milliers de fusions (50 257 tokens pour GPT-2), et partent des **octets** (256 valeurs possibles) plutôt que des caractères, ce qui garantit qu'aucun texte ne pose problème.

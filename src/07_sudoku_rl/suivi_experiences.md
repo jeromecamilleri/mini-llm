@@ -1,5 +1,7 @@
 # Suivi Sudoku RL : choix et décisions
 
+> **État au 28 novembre 2026 : essais arrêtés à ce stade.** Les évaluations A et B ont été réalisées ; la variante D est implémentée mais non entraînée. Les mentions « prochaine étape » des entrées anciennes décrivent les décisions de leur date, pas des travaux à lancer aujourd'hui. Lire la [conclusion](conclusion.md) pour comprendre pourquoi on en reste là.
+
 Journal des choix du chapitre `07_sudoku_rl`. Chaque décision indique ce qui a été **mesuré** et ce qui est une **estimation**.
 
 ## Décision différée : `PEUT_ETRE` ou oracle binaire (13 novembre 2026)
@@ -107,7 +109,7 @@ Script `06_reinforce.py`, outil `reinforce.py`. Lot 64, Adam, GAMMA 0,99, masque
 7. **Ce que cela enseigne** : (a) une courbe qui « remonte » après un creux n'est pas forcément un retour à la normale : ici les creux étaient des signes avant-coureurs ; (b) **l'entropie est un instrument de contrôle** : sous ≈ 0,1 le réseau n'explore plus (ici, c'est tombé en dessous de 0,1 environ 80 itérations avant la mort) ; (c) un réseau qui diverge se reconnaît à des scores énormes, pas seulement à de mauvais résultats ; (d) le gradient de REINFORCE s'éteint quand le réseau est très sûr de lui, même s'il a tort.
 8. **Parades possibles (non testées)** : bonus d'entropie (essai 15 prévu, une seule variable par rapport à l'essai 14) ; borner les scores (par exemple `tanh` × constante, ou normalisation dans les blocs) ; limiter la norme du gradient ; sauvegarder le meilleur modèle (ici, il aurait suffi de l'it. ≈ 200 pour conserver un réseau à 80 % de grilles résolues) ; arrêter l'entraînement quand l'entropie passe sous un seuil.
 
-**Décision (13 nov., d'après `docs/plan_agent_sudoku_generique_sans_labels.md`)** : la mémoire des refus visible par le réseau (essais 14 et 15) est **abandonnée** : elle ajoute une information propre à l'implémentation (9 canaux) et s'écarte d'un agent générique. Les essais 14 et 15 restent consignés (premiers cas de divergence) et le code `--refus` / `--entropie` reste disponible, mais on ne le développe plus. La mémoire des refus **dans le masque** (06b, essai 9) utilise le verdict de l'oracle : on ne la retient pas comme mesure officielle ; la mesure de référence est le **tirage sans mémoire**. Prochaine étape : Phase 1 du plan (référence reproductible), puis politique factorisée 81 + 9.
+**Décision (13 nov., d'après `src/07_sudoku_rl/archives/plan_reprise_initial.md`)** : la mémoire des refus visible par le réseau (essais 14 et 15) est **abandonnée** : elle ajoute une information propre à l'implémentation (9 canaux) et s'écarte d'un agent générique. Les essais 14 et 15 restent consignés (premiers cas de divergence) et le code `--refus` / `--entropie` reste disponible, mais on ne le développe plus. La mémoire des refus **dans le masque** (06b, essai 9) utilise le verdict de l'oracle : on ne la retient pas comme mesure officielle ; la mesure de référence est le **tirage sans mémoire**. Prochaine étape : Phase 1 du plan (référence reproductible), puis politique factorisée 81 + 9.
 
 **Propositions contre le bruit (testées une à la fois)**
 
@@ -128,7 +130,7 @@ Règle de décision posée avant l'essai 8 : si A fonctionne, le bruit des coups
 
 ## Phase 1 du plan : référence reproductible (13 novembre 2026)
 
-Plan suivi : `docs/plan_agent_sudoku_generique_sans_labels.md` (agent générique, sans labels ni mémoire des refus). Phase 0 (audit) : constats (tête de valeur non utilisée par REINFORCE ; grilles de test dans le pool d'entraînement ; une seule graine pour les essais sur grilles complètes) faits dans la conversation, aucune modification.
+Plan suivi : `src/07_sudoku_rl/archives/plan_reprise_initial.md` (agent générique, sans labels ni mémoire des refus). Phase 0 (audit) : constats (tête de valeur non utilisée par REINFORCE ; grilles de test dans le pool d'entraînement ; une seule graine pour les essais sur grilles complètes) faits dans la conversation, aucune modification.
 
 **Protocole (`tools/protocole.py`, `scripts/06e_reference.py`)**
 - **Jeu de test indépendant** : 512 grilles du dataset complet (200 000), 128 par difficulté, tirées hors des 1 000 grilles du pool d'entraînement (graine 12345). Identifiants : `logs/sudoku_test_ids.csv`.
@@ -179,7 +181,7 @@ Fixé le 13 novembre 2026, **avant** l'évaluation de la référence, pour ne pa
 
 ## Références A détaillées (guide de décision, Phase 1 : évaluations)
 
-Décision de départ : `docs/audits/guide_decisions_experiences_agent_sudoku_rl_2026-11-13.md` (deux évaluations distinctes : **A** avec oracle, **B** sans oracle). Cette étape ne concerne que **A** et ne touche pas à l'entraînement. Les chiffres du hasard factorisé et des diagnostics par k, d'abord obtenus par des commandes ponctuelles (contre-expertise de Sonnet), sont maintenant **reproduits par un script versionné** : `scripts/06f_references_A.py` (outils ajoutés à `tools/protocole.py`).
+Décision de départ : `src/07_sudoku_rl/regles_et_decisions.md` (deux évaluations distinctes : **A** avec oracle, **B** sans oracle). Cette étape ne concerne que **A** et ne touche pas à l'entraînement. Les chiffres du hasard factorisé et des diagnostics par k, d'abord obtenus par des commandes ponctuelles (contre-expertise de Sonnet), sont maintenant **reproduits par un script versionné** : `scripts/06f_references_A.py` (outils ajoutés à `tools/protocole.py`).
 
 Commande : `.venv/bin/python src/07_sudoku_rl/scripts/06f_references_A.py hasard hasard_facto mrv sudoku_reference_g0 sudoku_reference_g1 sudoku_reference_g2 sudoku_reference_g3` (CPU, 512 grilles, 4 tirages ; commit `a0f577a` avec fichiers non commités ; empreintes des données et des checkpoints dans la sortie). Archives : `logs/sudoku_reference_A_sortie.txt`, `logs/sudoku_reference_A_par_grille.csv` (une ligne par agent, tirage et grille).
 
@@ -198,4 +200,26 @@ Commande : `.venv/bin/python src/07_sudoku_rl/scripts/06f_references_A.py hasard
 - Taux de faux selon k (réseaux, g0 à g3) : k = 2 : 0,47 à 0,51 (hasard 0,50) ; k = 3 : 0,53 à 0,56 (hasard 0,67) ; k = 4 : 0,56 à 0,59 (0,75) ; k ≥ 5 : 0,59 à 0,69 (≈ 0,81). Le réseau fait moins d'erreurs que le hasard quand k ≥ 3, mais pas à k = 2. **Non conclu** : on ne sait pas encore si cela vient du choix des cases ou du choix des chiffres.
 - Entropie jointe moyenne des réseaux : 0,952 ± 0,037.
 
-**Limites** : l'appareil CPU change légèrement les chiffres ; les moyennes entre entraînements portent sur 4 graines seulement ; ces mesures ne disent rien de l'évaluation **B** (sans oracle), spécifiée dans `docs/specification_environnement_B_sans_oracle_2026-11-13.md` (document seul, rien d'implémenté ; fin d'épisode immédiate comptée comme échec par contradiction).
+**Limites** : l'appareil CPU change légèrement les chiffres ; les moyennes entre entraînements portent sur 4 graines seulement ; ces mesures ne disent rien de l'évaluation **B** (sans oracle), spécifiée dans `src/07_sudoku_rl/specifications/environnement_B.md` et **implémentée** (`tools/env_sans_oracle.py`, vérifiée par `scripts/07b_tests_env_sans_oracle.py` : 16 tests de la spécification, monotonie, bilan évaluateur ; tous passent). Fin d'épisode immédiate comptée comme échec par contradiction. Évaluation des checkpoints dans B : section suivante.
+
+## Références B : première mesure d'autonomie (sans oracle)
+
+Script `scripts/07_evaluation_B.py` (sans entraînement, CPU). Commande : `.venv/bin/python src/07_sudoku_rl/scripts/07_evaluation_B.py hasard hasard_facto mrv sudoku_reference_g0 sudoku_reference_g1 sudoku_reference_g2 sudoku_reference_g3`. Mêmes 512 grilles que A, `n_coups_max` 81, 4 tirages (réseaux aussi à l'argmax, 1 passage). Les 512 grilles ont une solution **unique** (vérifiée par le script). Archives : `logs/sudoku_reference_B_sortie.txt` (empreintes des données et des checkpoints incluses), `logs/sudoku_reference_B_par_grille.csv`. Les résultats de A et de B ne sont pas agrégés.
+
+| Agent | Succès | Contradiction | Limite | Actions | Cases correctes | Part du travail | 1re erreur (rang) |
+|---|---|---|---|---|---|---|---|
+| Hasard plat | 0,0 % | 100 % | 0 % | 6,8 | 2,1 | 3,9 % | 1,4 |
+| Hasard factorisé | 0,0 % | 100 % | 0 % | 6,9 | 2,4 | 4,5 % | 1,5 |
+| MRV qui devine | **29,0 %** | 71,0 % | 0 % | 29,2 | 23,7 | 45,9 % | 6,8 |
+| Réseaux plats (4 graines), tirage | **0,0 % ± 0,0** | 100 % | 0 % | 14,0 ± 0,2 | 5,8 ± 0,1 | 11,1 % ± 0,2 | 2,1 ± 0,1 |
+| Réseaux plats, argmax | **0,0 % ± 0,0** | 100 % | 0 % | 15,0 ± 0,2 | 6,6 ± 0,1 | 12,5 % ± 0,2 | 2,3 ± 0,0 |
+
+- **Mesuré** : la réussite autonome des checkpoints est presque nulle (1 partie réussie sur 8 192 en tirage : graine 2, niveau « facile » ; 0 sur 2 048 à l'argmax). MRV qui devine réussit 29,0 % (facile 66,4 % ; diabolique 10,7 %), ce qui confirme la mesure exploratoire de la spécification (§8).
+- **Mesuré** : le réseau place ≈ 6 cases correctes avant de se contredire, le hasard ≈ 2. Il se trompe pour la première fois au rang ≈ 2 (hasard : 1,4 ; MRV : 6,8) : les chiffres du réseau ne sont presque jamais fiables sans oracle. La contradiction arrive ≈ 12 actions après la première erreur.
+- **Mesuré** : aucune partie ne finit par la limite (81), comme prévu par la spécification.
+- **Interprétation** : l'apprentissage dans A ne suffit pas à résoudre de façon autonome dans B. Les diagnostics de A montrent une sélection plus fréquente des cases à chiffre unique et des gains sur le hasard pour certains k ≥ 3, mais ne séparent pas l'effet du choix des cases de celui du choix des chiffres. L'absence de réussite régulière ne démontre donc pas l'absence de toute compétence partielle.
+- **Limites** : une seule configuration d'entraînement (REINFORCE dans A), 4 graines ; les nombres de A (coups faux, répétitions) n'existent pas dans B et ne se comparent pas.
+
+## Conclusion des expériences — 28 novembre 2026
+
+**Les essais sont arrêtés à ce stade.** Le bilan est présenté dans une page dédiée : [Pourquoi on en reste là](conclusion.md). Elle explique les raisons de l'arrêt, les enseignements, les limites de nos conclusions et les pistes pour continuer à apprendre autrement. Ce journal conserve l'historique des mesures et décisions.

@@ -2,20 +2,42 @@
 
 Laboratoire pédagogique : construire un petit modèle de langage de type GPT **à la main** (NumPy, puis PyTorch), l'entraîner sur ses propres livres, et mesurer comment le corpus et les réglages changent le résultat.
 
-Le plan complet est dans [`docs/Readme.md`](docs/Readme.md). Le suivi chiffré des expériences est dans [`docs/suivi_experiences_corpus.md`](docs/suivi_experiences_corpus.md).
+## L'essentiel en 30 secondes
+
+**État au 28 novembre 2026.** Le parcours du neurone au mini-GPT est réalisé et ses expériences pédagogiques sont documentées. Les modèles sur les livres et le théâtre ont été entraînés et évalués. Le Sudoku a permis d'étudier l'apprentissage avec oracle, mais l'objectif de résolution autonome n'est pas atteint : les essais sont arrêtés à ce stade.
+
+**Un chapitre = un endroit.** Son README donne accès aux leçons, au code, au bilan et, lorsqu'il y en a, aux expériences détaillées.
 
 ## Parcours
 
-| Dossier | Contenu |
-|---|---|
-| [`src/01_fundamentals`](src/01_fundamentals/README.md) | neurone, réseau, rétropropagation, optimiseurs |
-| [`src/02_tokenizer`](src/02_tokenizer/README.md) | caractères, BPE, embeddings |
-| [`src/03_transformer`](src/03_transformer/README.md) | attention jusqu'à un petit GPT (NumPy) |
-| [`src/04_training`](src/04_training/README.md) | GPT PyTorch, boucle d'entraînement, checkpoints |
-| [`src/05_inference`](src/05_inference/README.md) | génération, température, Top-K, Top-P |
-| [`src/06_corpus`](src/06_corpus/README.md) | corpus de 346 livres, entraînement, expériences |
+| Chapitre | Réalisation et résultat | Prendre du recul |
+|---|---|---|
+| [`01_fundamentals`](src/01_fundamentals/README.md) | 11 leçons : réseaux et gradients, NumPy puis PyTorch ; optimiseurs comparés et surapprentissage observé sur le XOR | [Bilan](src/01_fundamentals/bilan.md) |
+| [`02_tokenizer`](src/02_tokenizer/README.md) | 5 leçons : caractères, mots, BPE, embeddings et séquences ; compression et proximités d'usage observées | [Bilan](src/02_tokenizer/bilan.md) |
+| [`03_transformer`](src/03_transformer/README.md) | 7 leçons : attention, causalité et GPT NumPy complet ; poids non entraînés dans ce chapitre | [Bilan](src/03_transformer/bilan.md) |
+| [`04_training`](src/04_training/README.md) | 3 leçons : GPT PyTorch, entraînement, validation et checkpoints ; apprentissage sur un mini-corpus, validation de seulement 7 tokens | [Bilan](src/04_training/bilan.md) |
+| [`05_inference`](src/05_inference/README.md) | 3 leçons : génération, température, Top-K/Top-P ; validation et grammaire ne classent pas les checkpoints de la même façon | [Bilan](src/05_inference/bilan.md) |
+| [`06_corpus`](src/06_corpus/README.md) | 17 leçons : 346 livres, préparation, entraînement et expériences, puis théâtre ; texte plausible, mais pas d'assistant fiable | [Bilan](src/06_corpus/bilan.md) |
+| [`07_sudoku_rl`](src/07_sudoku_rl/README.md) | Environnements, réseau et évaluations A/B réalisés ; progrès avec oracle, autonomie presque nulle, essais arrêtés | [Conclusion](src/07_sudoku_rl/conclusion.md) |
 
-Chaque dossier contient `scripts/` (les leçons, à lancer), `fiches/` (une fiche explicative par leçon) et `tools/` (modules réutilisables).
+**Implémenté ne signifie pas objectif atteint.** Les bilans distinguent les mécanismes construits, les observations consignées et leurs limites. Les prolongements proposés ne sont pas des travaux engagés ; les chiffres viennent des fiches et suivis, pas de nouvelles mesures.
+
+## Où trouver les choses ?
+
+```text
+src/<chapitre>/
+├── README.md       # entrée du chapitre et parcours
+├── bilan.md        # acquis et limites (conclusion.md pour le Sudoku)
+├── fiches/         # explications par leçon
+├── scripts/        # leçons exécutables
+└── tools/          # modules réutilisables
+```
+
+Les chapitres qui en ont besoin regroupent aussi leur `suivi_experiences.md`, leurs guides et leurs spécifications au même endroit. Le Sudoku conserve ses rapports datés dans `audits/` et ses anciens plans dans `archives/` : ils éclairent l'historique, pas les travaux à lancer.
+
+`docs/` contient seulement les documents transversaux : [installation PyTorch](docs/installation_pytorch.md) et [programme initial](docs/programme_initial.md). Ce programme est une archive ; ses « À faire » et ses lettres A–D ne décrivent pas l'avancement actuel.
+
+Les mesures brutes restent dans `logs/`, les illustrations dans `img/`. Les données et modèles ne sont pas déplacés.
 
 ## Lancer une leçon
 

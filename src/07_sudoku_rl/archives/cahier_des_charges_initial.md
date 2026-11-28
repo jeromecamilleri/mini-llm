@@ -1,4 +1,6 @@
 # Cahier des charges technique — Sudoku RL, Phase 1
+
+> **Archive de conception.** L'environnement et les outils ont depuis été implémentés, avec des écarts documentés (notamment l'oracle binaire). Ce texte conserve les exigences initiales ; il ne décrit pas à lui seul le fonctionnement actuel. Consulter les [règles et décisions](../regles_et_decisions.md), le [parcours du chapitre](../README.md) et sa [conclusion](../conclusion.md).
 ## Environnement, Oracle, Récompenses, Dataset
 
 > **Périmètre** : ce document couvre exclusivement la Phase 1. Pas de réseau neuronal ici.  

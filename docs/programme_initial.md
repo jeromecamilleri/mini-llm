@@ -1,4 +1,8 @@
-# Mini-LLM Laboratory
+# Programme initial de mini-llm — archive du 8 novembre 2026
+
+> **Document historique, pas une liste de tâches actuelle.** Les formulations au futur et les statuts « À faire » ci-dessous décrivent les intentions du 8 novembre 2026. Le parcours a depuis été implémenté et étendu à `06_corpus` et `07_sudoku_rl` : consulter l'[état actuel du projet](../README.md).
+>
+> Les numéros de laboratoires et les lettres A–D de ce programme ne correspondent pas aux noms des chapitres ni aux expériences finalement menées. Les conserver ici permet de retrouver les intentions initiales sans les confondre avec les résultats.
 
 ## Programme pédagogique et expérimental
 

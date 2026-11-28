@@ -57,18 +57,18 @@ Voisins de `chat` : cheval, chien, oiseau, aussi.
 - **Coût** : l'embedding pèse vocabulaire × dimension. Avec 50 000 × 768, c'est 38 millions de nombres, d'où un vocabulaire modeste pour la GTX 1070.
 - Les résultats varient avec la graine (par exemple chat ~ dort passe de +0,22 à −0,79), mais « animaux ensemble, verbes ensemble » se retrouve à chaque fois.
 
-## Plus tard : que reprend-on du XOR pour le vrai mini-GPT ?
+## Ce que le mini-GPT reprend du XOR
 
-(Un « labo » = un chapitre du plan, un dossier de `src/` : `01_fundamentals` = XOR à la main puis PyTorch, `02_tokenizer` = cette leçon, `03_transformer` = construire le GPT, `04_training` = l'entraîner. Les deux derniers ne sont pas encore écrits.)
+Les chapitres [`03_transformer`](../../03_transformer/README.md) (construire le GPT) et [`04_training`](../../04_training/README.md) (l'entraîner) sont réalisés. Les noms des dossiers servent de repères, car la numérotation du programme initial est différente.
 
-L'embedding sera la première couche du mini-GPT. Son entraînement, dans `04_training`, reprend ce qu'on a vu dans `01_fundamentals` :
+L'embedding est la première couche du mini-GPT. Son entraînement, dans `04_training`, reprend ce qu'on a vu dans `01_fundamentals` :
 
 | Vu dans `01_fundamentals` (XOR) | Dans `04_training` (mini-GPT) |
 |---|---|
 | **Adam** (leçon 8) | On utilise **AdamW**, un Adam qui gère mieux la régularisation (pénalité sur les poids trop grands). Même principe de base. |
 | **Rétropropagation / autograd** (leçons 5 et 9) | Oui : `loss.backward()`, sur un réseau bien plus grand. |
-| **Boucle d'entraînement, validation, arrêt anticipé** (leçons 6 et 11) | Oui : même boucle, avec des batchs et une perte de validation. |
-| **`nn.Module`, `DataLoader`** (leçon 10) | Oui : le GPT sera un `nn.Module`. |
+| **Boucle d'entraînement, validation, arrêt anticipé** (leçons 6 et 11) | Même principe de suivi ; le meilleur checkpoint est conservé, mais le script poursuit son nombre d'étapes prévu. |
+| **`nn.Module`, `DataLoader`** (leçon 10) | Le GPT est un `nn.Module`. Les batchs de fenêtres sont tirés par `tirer_batch`, sans `DataLoader` dans ce chapitre. |
 | **Cross entropy** (cette leçon) | Oui : c'est la perte du mini-GPT. |
 | **tanh** | En général non : un Transformer utilise plutôt **GELU** (proche de ReLU, plus lisse). Le verdict « tanh gagne » valait pour le petit XOR ; seul le principe reste : tester plusieurs activations en ne changeant qu'une variable. |
 

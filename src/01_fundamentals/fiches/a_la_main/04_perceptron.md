@@ -32,4 +32,4 @@ meilleur réglage `(0, 0, 0)`, **MSE = 0.25**.
 
 ## Prochaine étape
 
-On a un réseau (leçon 3) et une perte (MSE). Il reste à **entraîner** : la rétropropagation calcule comment chaque poids influence la perte, puis la descente de gradient les corrige. Aucun des deux n'est encore écrit.
+On a un réseau (leçon 3) et une perte (MSE). La suite du parcours apprend à **entraîner** : la [rétropropagation](05_retropropagation.md) calcule comment chaque poids influence la perte, puis la [descente de gradient](06_entrainement.md) les corrige. Ces deux leçons sont réalisées.
