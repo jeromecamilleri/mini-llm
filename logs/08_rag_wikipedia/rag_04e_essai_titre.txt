@@ -1,0 +1,28 @@
+ÉTAPE 1 — charger les passages et les questions de développement
+  73 questions de développement, 20 questions de confirmation.
+
+ÉTAPE 2 — deux index : passage seul, puis « titre. passage »
+
+ÉTAPE 3 — lot « développement » : classement puis test des signes
+                             rang 1                     rang 3                    rang 10
+   avant     34/73 =  47% (36%-58%)     47/73 =  64% (53%-74%)     59/73 =  81% (70%-88%)
+   après     40/73 =  55% (43%-66%)     55/73 =  75% (64%-84%)     61/73 =  84% (73%-90%)
+  rang 1  : 7 gagnées, 1 perdues, p = 0.070
+    gagnées au rang 1 : D41, D46, D50, D53, D58, D59, D61
+    perdues au rang 1 : D25
+  rang 3  : 8 gagnées, 0 perdues, p = 0.008
+  rang 10 : 2 gagnées, 0 perdues, p = 0.500
+
+ÉTAPE 3 — lot « confirmation » : classement puis test des signes
+                             rang 1                     rang 3                    rang 10
+   avant     14/20 =  70% (48%-85%)     18/20 =  90% (70%-97%)     19/20 =  95% (76%-99%)
+   après     15/20 =  75% (53%-89%)     18/20 =  90% (70%-97%)    20/20 = 100% (84%-100%)
+  rang 1  : 1 gagnées, 0 perdues, p = 1.000
+    gagnées au rang 1 : C17
+    perdues au rang 1 : aucune
+  rang 3  : 1 gagnées, 1 perdues, p = 1.000
+  rang 10 : 1 gagnées, 0 perdues, p = 1.000
+
+ÉTAPE 4 — ce qu'on en déduit (décision sur le lot de confirmation, rang 1)
+  L'écart ne passe pas le seuil de 0,05 sur des questions neuves : le titre n'est PAS démontré.
+  Le test fermé n'a pas été ouvert.

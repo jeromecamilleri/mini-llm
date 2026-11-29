@@ -1,0 +1,45 @@
+ÉTAPE 1 — modèle, tokenizer, passages, questions
+  T_max = 256 ; réponse = 24 tokens ; 93 questions répondables.
+
+ÉTAPE 2 — construire les trois contextes (sans rien générer)
+  Questions comparables : 88/93.
+  Exclues (phrase de preuve introuvable ou trop longue) : D01, D14, D64, D65, D73.
+
+ÉTAPE 3 — générer (glouton, 24 tokens) ; peut prendre quelques minutes sur CPU
+                         réponse acceptée  « ne sais pas »   réponse dans la source
+       sans document   0/88 =   0% (0%-4%)         25                    0
+    phrase de preuve  18/88 =  20% (13%-30%)          1                   88
+                 RAG   8/88 =   9% (5%-17%)          8                   75
+
+ÉTAPE 4 — test des signes entre situations
+  sans document -> phrase de preuve : 18 gagnées, 0 perdues, p = 0.000
+    gagnées : D08, D11, D13, D15, D21, D23, D30, D31, D38, D39, D40, D47, D48, D56, D70, D74, C14, C15 ; perdues : —
+  sans document -> RAG : 8 gagnées, 0 perdues, p = 0.008
+    gagnées : D03, D38, D40, D45, D47, D74, D76, C15 ; perdues : —
+  RAG -> phrase de preuve : 13 gagnées, 3 perdues, p = 0.021
+    gagnées : D08, D11, D13, D15, D21, D23, D30, D31, D39, D48, D56, D70, C14 ; perdues : D03, D45, D76
+  Réussites par question : logs/08_rag_wikipedia/rag_06_reussites_lecture_mixte_n5000_e6.json
+
+ÉTAPE 5 — trois exemples complets (les trois premières questions comparables)
+
+  D02 — Quel gaz les plantes absorbent-elles pendant la photosynthèse ?  (acceptées : ['dioxyde de carbone', 'CO2'])
+         sans document : " Je ne sais pas.\nC'est la photo\nC'est la photo\nC'est la"
+      phrase de preuve : " Je ne sais pas.\nSource (du grec\nC'est la photosynth"
+                   RAG : ' Je ne sais pas.\nConstituées\nConstituées\nConstituées\nConstitu'
+    phrase de preuve donnée : "La photosynthèse (du grec φῶς phōs « lumière » et σύνθεσις sýnthesis « combinaison ») est le processus bioénergétique qui permet à des organismes de biosynthétiser de la matière organique en utilisant l'énergie lumineuse, l'eau et le dioxyde de carbone."
+
+  D03 — Quelle est l'altitude officielle du plus haut sommet des Alpes ?  (acceptées : ['4 807', '4 805'])
+         sans document : " entrepreneur\nC'est la raison pour laquelle le plus grand nombre de paysans\nC'est la"
+      phrase de preuve : ' n° 57\nCaucase\nSource (5 643 mètres\nSource'
+                   RAG : ' 4 807 mètres\nSource (5 647 mètres\nSource (5 6'
+    phrase de preuve donnée : "Avec une altitude de 4 807 mètres, il est le plus haut sommet d'Europe occidentale et de l'Union européenne ainsi que le sixième sur le plan continental en prenant en compte les montagnes du Caucase, dont l'Elbrouz (5 643 mètres) est le plus haut sommet."
+
+  D04 — De quelle région du globe l'ours polaire est-il originaire ?  (acceptées : ['Arctique'])
+         sans document : " la ville\nC'est la ville\nC'est la ville\nC'est la ville\nC'est"
+      phrase de preuve : " la villeFreya\nC'est la villeFreya\nC'est la villeFreya\n"
+                   RAG : " la ville\nC'est ainsi que l'oursophax\nC'est ainsi que l'oursophax"
+    phrase de preuve donnée : "Il est originaire de l'Arctique et des zones subarctiques environnantes."
+
+ÉTAPE 6 — ce qu'on en déduit
+  Voir les règles d'interprétation du docstring. Les chiffres sont à lire avec leur intervalle.
+  Le test fermé n'a pas été ouvert.

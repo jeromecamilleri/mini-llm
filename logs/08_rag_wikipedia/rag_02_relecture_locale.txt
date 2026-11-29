@@ -1,0 +1,29 @@
+ÉTAPE 1 — sélection fixe, source externe et absence d'entraînement
+  200 titres demandés ; liste pédagogique, non représentative de Wikipédia.
+  Destination locale : datasets/wikipedia_fr/pilote_200_v1
+  Réseau autorisé : False
+
+ÉTAPE 2 — conserver les réponses originales de Wikipédia
+
+ÉTAPE 3 — nettoyer, découper et garder la provenance
+  Articles retenus : 196 / 200
+  Passages : 28377
+  Phrases dépassant la cible de 600 caractères : 176
+  Doublons intra-article retirés : 5
+  Exclu : Hippopotame commun — page absente ou titre invalide
+  Exclu : Morse — homonymie
+  Exclu : Racine — homonymie
+  Exclu : Fruit — homonymie
+
+ÉTAPE 4 — un export réutilisable et vérifiable
+  SHA-256 sélection : 8ddc8807f9798babd35b4679dc744ea79808834f03e5e019c936ffb0f1fb4c59
+  preparation_v1/ : articles.jsonl, passages.jsonl, manifeste.json, rapport.json
+  Les empreintes du manifeste identifient toutes les sources utilisées.
+  Les liens d'historique et la licence accompagnent chaque passage.
+
+ÉTAPE 5 — ce qu'on en déduit
+  Compter des passages ne prouve ni leur pertinence ni la capacité du GPT à répondre.
+  Un contrôle de lecture reste nécessaire ; aucune évaluation RAG n'a encore eu lieu.
+  Relancer sans --telecharger reconstruit les mêmes fichiers, sans réseau ni écrasement.
+
+206 fichiers inchangés ; réseau bloqué ; provenance et identifiants vérifiés.

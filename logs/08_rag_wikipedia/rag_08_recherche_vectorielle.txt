@@ -1,0 +1,34 @@
+[W1128 23:20:56.077113575 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 127926272 bytes (free: 148373504, total: 8497594368).
+ÉTAPE 1 — passages, questions de développement, modèle
+  28377 passages ; 73 questions ; d = 384 ; T_max = 256 ; appareil cuda
+
+ÉTAPE 2 — vecteurs des passages et des questions
+  Cosinus moyen entre un passage et 200 autres (proche de 1 = vecteurs presque alignés, peu discriminants) :
+                  statique : 0.321
+          statique centrée : 0.001
+              contextuelle : 0.659
+      contextuelle centrée : 0.001
+
+ÉTAPE 3 — contrôle : un passage se retrouve-t-il lui-même ?
+                statique : 200/200 au rang 1
+        statique centrée : 200/200 au rang 1
+            contextuelle : 200/200 au rang 1
+    contextuelle centrée : 200/200 au rang 1
+
+ÉTAPE 4 — chercher : BM25 et les quatre variantes (73 questions)
+                                       @1               @3              @10
+                    BM25  34/73 (36%-58%)  47/73 (53%-74%)  59/73 (70%-88%)
+                statique    7/73 (5%-18%)  13/73 (11%-28%)  21/73 (20%-40%)
+        statique centrée    7/73 (5%-18%)  14/73 (12%-30%)  22/73 (21%-41%)
+            contextuelle     2/73 (1%-9%)    7/73 (5%-18%)   11/73 (9%-25%)
+    contextuelle centrée     1/73 (0%-7%)    3/73 (1%-11%)    8/73 (6%-20%)
+
+ÉTAPE 5 — contre BM25 au rang 3 : test des signes et union
+                statique : 13/73 ; 1 gagnées, 35 perdues, p = 0.000 ; union avec BM25 : 48/73
+        statique centrée : 14/73 ; 1 gagnées, 34 perdues, p = 0.000 ; union avec BM25 : 48/73
+            contextuelle : 7/73 ; 1 gagnées, 41 perdues, p = 0.000 ; union avec BM25 : 48/73
+    contextuelle centrée : 3/73 ; 1 gagnées, 45 perdues, p = 0.000 ; union avec BM25 : 48/73
+
+ÉTAPE 6 — décision (règles du docstring)
+  Les vecteurs du GPT ne servent pas à chercher (ni seuls, ni en complément).
+  Le test fermé n'a pas été ouvert.

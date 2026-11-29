@@ -30,7 +30,7 @@ Avec 1 % de tokens à 9 au lieu de 0 : 0,01 × 9 ≈ 0,09 de perte en plus. Un s
 
 L'écart de 0,038 est expliqué à 100 % par le bruit de la validation (0,024 + 0,016). Les mesures utilisent 800 fenêtres : −0,002 est à lire comme « à égalité ».
 
-Sortie complète : `logs/validation_filtree_sortie.txt`.
+Sortie complète : `logs/06_corpus/validation_filtree_sortie.txt`.
 
 ## Ce qu'on en déduit
 

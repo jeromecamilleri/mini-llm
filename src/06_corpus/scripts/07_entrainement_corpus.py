@@ -52,7 +52,7 @@ Fichiers écrits :
   models/checkpoints/{NOM}_meilleur.pt   meilleure validation
   models/checkpoints/{NOM}_dernier.pt    dernier état (avec l'optimiseur : reprise possible)
   models/checkpoints/{NOM}_reglages.json tous les réglages du modèle (sa « fiche d'identité »)
-  logs/entrainement_{NOM}.csv            étape, perte train, perte validation, taux
+  logs/06_corpus/entrainement_{NOM}.csv            étape, perte train, perte validation, taux
 (NOM sépare les expériences : la référence a écrit livres_meilleur.pt, l'expérience B
  écrit livres_T256_meilleur.pt. Rien n'est écrasé : c'est l'historique des modèles.)
 """
@@ -153,8 +153,9 @@ reglages = dict(nom=NOM, **config, parametres=modele.nb_parametres(), taille_bat
 (DOSSIER_CHECKPOINTS / f"{NOM}_reglages.json").write_text(json.dumps(reglages, indent=2, ensure_ascii=False))
 
 print("\nÉTAPE 2 — entraînement")
-DOSSIER_LOGS.mkdir(exist_ok=True)
-journal = open(DOSSIER_LOGS / f"entrainement_{NOM}.csv", "a" if REPRENDRE else "w", newline="")
+DOSSIER_LOGS_CORPUS = DOSSIER_LOGS / "06_corpus"
+DOSSIER_LOGS_CORPUS.mkdir(parents=True, exist_ok=True)
+journal = open(DOSSIER_LOGS_CORPUS / f"entrainement_{NOM}.csv", "a" if REPRENDRE else "w", newline="")
 ecrivain = csv.writer(journal)
 if not REPRENDRE:
     ecrivain.writerow(["etape", "perte_train", "perte_val", "taux"] + (["perte_dialogues"] if dialogues is not None else []))
@@ -206,4 +207,4 @@ torch.save(contenu, chemin_dernier)
 print("\nÉTAPE 3 — bilan")
 print(f"  meilleure validation : {meilleure:.3f} (perplexité {math.exp(meilleure):.0f}), contre {math.log(bpe.taille):.2f} au hasard")
 print(f"  checkpoints : {chemin_meilleur.name}, {chemin_dernier.name} (dans models/checkpoints/)")
-print(f"  courbe : logs/entrainement_{NOM}.csv")
+print(f"  courbe : logs/06_corpus/entrainement_{NOM}.csv")

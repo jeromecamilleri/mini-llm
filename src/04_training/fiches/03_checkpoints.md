@@ -21,7 +21,7 @@ Le modèle de l'étape 100 comprenait mieux ce qu'il n'a jamais vu que celui de 
 |---|---|
 | **checkpoint** | un fichier avec les poids, pour ne pas perdre un modèle entraîné |
 | **meilleur modèle** | on mesure la validation souvent ; chaque **record** déclenche une sauvegarde |
-| **métriques** | les pertes sont écrites dans un fichier (`logs/`) pour tracer la courbe après coup |
+| **métriques** | les pertes sont écrites dans un fichier (`logs/04_training/`) pour tracer la courbe après coup |
 
 C'est le principe de sélection du meilleur état vu dans `01_fundamentals` (leçon 11). Ici, le script sauvegarde cet état mais poursuit les 600 étapes : il ne déclenche pas un arrêt automatique.
 
@@ -44,7 +44,7 @@ Recharger = reconstruire le modèle avec la `config`, puis y copier les `poids`.
 |---|---|
 | `models/checkpoints/animaux_meilleur.pt` | meilleur modèle (étape 80) |
 | `models/checkpoints/animaux_dernier.pt` | modèle de l'étape 600 |
-| `logs/entrainement_animaux.csv` | étape, perte train, perte validation (30 lignes) |
+| `logs/04_training/entrainement_animaux.csv` | étape, perte train, perte validation (30 lignes) |
 
 ![courbe](03_checkpoints.png)
 

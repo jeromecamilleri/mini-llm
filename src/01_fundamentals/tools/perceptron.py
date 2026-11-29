@@ -40,5 +40,5 @@ if __name__ == "__main__":
     plt.xlabel("w1")
     plt.ylabel("perte (MSE)")
     plt.title("Perte en fonction du poids w1")
-    plt.savefig("logs/perceptron_loss.png")
-    print("Courbe enregistrée dans logs/perceptron_loss.png")
+    plt.savefig("logs/01_fundamentals/perceptron_loss.png")
+    print("Courbe enregistrée dans logs/01_fundamentals/perceptron_loss.png")

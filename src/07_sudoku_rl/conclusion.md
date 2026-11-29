@@ -72,7 +72,9 @@ Une reprise devrait annoncer une question précise, une variable principale, un 
 
 Le passage du mini-GPT au Sudoku nous a appris à distinguer **apprendre un signal**, **réussir dans un environnement** et **transférer une compétence ailleurs**. Il a aussi montré pourquoi les références sans apprentissage et les évaluations indépendantes font partie de l'expérience, pas seulement de sa présentation.
 
-Pour découvrir d'autres mécanismes plutôt que prolonger les réglages, trois constructions sont proposées :
+**Suite retenue pour le plan du parcours, le 28 novembre 2026 : [`08_rag_wikipedia`](../08_rag_wikipedia/README.md).** La question devient : « Wikipédia peut-elle rendre notre mini-GPT plus utile sans augmenter sa taille ? » Le plan sépare la capacité à retrouver un passage de celle à l'utiliser pour répondre. Il reprend ainsi la leçon du Sudoku : une aide disponible n'est pas une compétence démontrée. Aucun import ni entraînement n'est lancé.
+
+Avant ce choix, trois autres constructions avaient été proposées ; elles restent des alternatives historiques, pas des étapes du parcours engagé :
 
 | Proposition | Ce qu'on découvrirait |
 |---|---|
@@ -80,10 +82,10 @@ Pour découvrir d'autres mécanismes plutôt que prolonger les réglages, trois 
 | **Une créature numérique qui pousse cellule par cellule** | Apprendre une règle locale commune pour former un dessin, puis étudier sa stabilité et sa réparation après un dommage. |
 | **Une machine qui dessine en retirant du bruit** | Construire un petit modèle de diffusion : apprendre à retirer du bruit pour générer des images simples, autrement qu'en ajoutant des tokens. |
 
-**Le billard est la première piste proposée, pas une décision de lancement.** Il réutiliserait les petits réseaux déjà maîtrisés tout en leur donnant un rôle nouveau : prévoir les conséquences d'une action plutôt que choisir directement une réponse.
+Le billard avait été la première piste proposée, mais il n'a pas été retenu pour la suite actuelle, qui revient aux LLM et à la recherche documentaire.
 
 ## Pour retrouver les preuves et les leçons
 
 - [Parcours et fonctionnement du chapitre](README.md).
 - [Journal chronologique des expériences](suivi_experiences.md), avec réglages, graines, prédictions et limites.
-- [Résultats détaillés avec oracle](../../logs/sudoku_reference_A_sortie.txt) et [sans oracle](../../logs/sudoku_reference_B_sortie.txt).
+- [Résultats détaillés avec oracle](../../logs/07_sudoku_rl/sudoku_reference_A_sortie.txt) et [sans oracle](../../logs/07_sudoku_rl/sudoku_reference_B_sortie.txt).

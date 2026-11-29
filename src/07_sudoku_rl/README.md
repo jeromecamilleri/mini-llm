@@ -36,7 +36,7 @@ L'environnement, le réseau, l'entraînement REINFORCE, les diagnostics et les �
 
 **Sans oracle (B)** : les quatre checkpoints de référence obtiennent **1 succès sur 8 192 parties avec tirage**, et **0 sur 2 048 en choisissant toujours le coup le plus probable**. L'arrondi « 0,0 % » ne signifie donc pas zéro succès exact. Ce résultat montre un transfert insuffisant vers la résolution autonome, pas nécessairement l'absence de toute compétence partielle.
 
-Les chiffres, graines, limites et essais précédents sont conservés dans le [journal Sudoku](suivi_experiences.md). Les sorties détaillées sont dans [`logs/sudoku_reference_A_sortie.txt`](../../logs/sudoku_reference_A_sortie.txt) et [`logs/sudoku_reference_B_sortie.txt`](../../logs/sudoku_reference_B_sortie.txt).
+Les chiffres, graines, limites et essais précédents sont conservés dans le [journal Sudoku](suivi_experiences.md). Les sorties détaillées sont dans [`logs/07_sudoku_rl/sudoku_reference_A_sortie.txt`](../../logs/07_sudoku_rl/sudoku_reference_A_sortie.txt) et [`logs/07_sudoku_rl/sudoku_reference_B_sortie.txt`](../../logs/07_sudoku_rl/sudoku_reference_B_sortie.txt).
 
 La **variante D**, politique plate corrigée pour choisir initialement les cases de façon uniforme, est implémentée et ses vérifications sont documentées ; **son entraînement n'est pas lancé et reste une possibilité de reprise**, pas la prochaine étape engagée. Elle modifie la distribution des actions, pas les règles du jeu : voir sa [spécification](specifications/variante_D.md). Ne pas confondre les noms de variantes de politique avec les environnements A/B.
 
@@ -93,7 +93,7 @@ La construction complète utilise un solveur et peut être longue ; ce n'est pas
 
 ### Vérifications sans entraînement
 
-Ces scripts nécessitent les datasets complet et mini ainsi que [`logs/sudoku_test_ids.csv`](../../logs/sudoku_test_ids.csv), qui identifie le jeu de test réservé. Aucun checkpoint entraîné n'est requis ; le script de D contrôle aussi ceux de référence s'ils sont présents.
+Ces scripts nécessitent les datasets complet et mini ainsi que [`logs/07_sudoku_rl/sudoku_test_ids.csv`](../../logs/07_sudoku_rl/sudoku_test_ids.csv), qui identifie le jeu de test réservé. Aucun checkpoint entraîné n'est requis ; le script de D contrôle aussi ceux de référence s'ils sont présents.
 
 ```bash
 .venv/bin/python src/07_sudoku_rl/scripts/07b_tests_env_sans_oracle.py
@@ -108,9 +108,9 @@ Mêmes prérequis de données. Les agents `hasard`, `hasard_facto` et `mrv` n'on
 
 ```bash
 .venv/bin/python src/07_sudoku_rl/scripts/06f_references_A.py hasard hasard_facto mrv \
-    --appareil cpu --csv logs/sudoku_evaluation_A_locale.csv
+    --appareil cpu --csv logs/07_sudoku_rl/sudoku_evaluation_A_locale.csv
 .venv/bin/python src/07_sudoku_rl/scripts/07_evaluation_B.py hasard hasard_facto mrv \
-    --appareil cpu --csv logs/sudoku_evaluation_B_locale.csv
+    --appareil cpu --csv logs/07_sudoku_rl/sudoku_evaluation_B_locale.csv
 ```
 
 Pour évaluer les réseaux, ajouter `sudoku_reference_g0 sudoku_reference_g1 sudoku_reference_g2 sudoku_reference_g3` à la liste des agents ; leurs fichiers `.pt` doivent être présents dans `models/checkpoints/`. B mesure séparément le tirage et le choix du coup le plus probable.

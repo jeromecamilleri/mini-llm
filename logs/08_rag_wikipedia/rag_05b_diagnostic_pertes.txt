@@ -1,0 +1,121 @@
+ÉTAPE 1 — reproduire la référence, sans modification
+  93 questions de développement et confirmation ; test fermé non évalué.
+  BM25 : titre + section + passage ; stratégie phrases_3 ; T_max=256, réponse=24.
+  Traces identiques aux 93 contextes officiels, budgets respectés, aucun <inc>.
+  Preuve retrouvée : 69/93 ; conservée : 56/93.
+  Pertes à expliquer : 13.
+
+ÉTAPE 2 — localiser les preuves après la sélection
+  Coût = tokens de la phrase + 1 (réserve de séparation du sélecteur).
+  Priorité = ordre d'examen ; une égalité de score garde l'ordre des passages et phrases.
+
+  D12 — Dans quelle région du monde la pomme de terre cultivée est-elle native ? (budget source : 156)
+    Preuve : passage 2, phrase 1, score 2, priorité 5, coût 45, reste 21.
+    Rejet : caractère inconnu. Inconnus : '’' U+2019.
+    Autre obstacle : même au coût actuel, la place restante est insuffisante.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 1, phrase 2, score 5, priorité 1, coût 59.
+    Retenue : passage 3, phrase 1, score 5, priorité 3, coût 25.
+    Retenue : passage 1, phrase 1, score 2, priorité 4, coût 51.
+
+  D13 — Quel canal permet de relier la mer Rouge à la Méditerranée ? (budget source : 156)
+    Preuve : passage 2, phrase 1, score 4, priorité 4, coût 101, reste 97.
+    Rejet : place déjà occupée. Inconnus : aucun.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 1, phrase 3, score 4, priorité 3, coût 59.
+    Retenue : passage 3, phrase 2, score 3, priorité 5, coût 43.
+
+  D21 — De quel petit crustacé la baleine bleue se nourrit-elle surtout ? (budget source : 156)
+    Preuve : passage 1, phrase 1, score 5, priorité 1, coût 54, reste 156.
+    Rejet : caractère inconnu. Inconnus : '’' U+2019.
+    Doublons textuels normalisés retenus : 0.
+
+  D22 — Qui a proposé le concept du Big Bang en 1927 ? (budget source : 159)
+    Preuve : passage 1, phrase 1, score 6, priorité 1, coût 96, reste 159.
+    Rejet : caractère inconnu. Inconnus : '’' U+2019.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 1, phrase 2, score 5, priorité 2, coût 69.
+
+  D25 — Quelle est la longueur de la Loire ? (budget source : 166)
+    Preuve : passage 1, phrase 1, score 3, priorité 1, coût 33, reste 166.
+    Rejet : caractère inconnu. Inconnus : '’' U+2019.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 2, phrase 1, score 2, priorité 3, coût 75.
+    Retenue : passage 3, phrase 2, score 1, priorité 5, coût 39.
+    Retenue : passage 3, phrase 1, score 0, priorité 6, coût 34.
+
+  D41 — Comment s'appelle la femelle du cerf élaphe ? (budget source : 162)
+    Preuve : passage 1, phrase 1, score 1, priorité 4, coût 16, reste 11.
+    Rejet : place déjà occupée. Inconnus : aucun.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 1, phrase 2, score 2, priorité 1, coût 53.
+    Retenue : passage 2, phrase 1, score 2, priorité 2, coût 98.
+    Retenue : passage 1, phrase 4, score 0, priorité 6, coût 11.
+
+  D47 — Jusqu'à quelle fréquence le hérisson d'Europe entend-il les ultrasons ? (budget source : 152)
+    Preuve : passage 3, phrase 1, score 4, priorité 2, coût 87, reste 70.
+    Rejet : place déjà occupée. Inconnus : aucun.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 1, phrase 2, score 4, priorité 1, coût 82.
+    Retenue : passage 1, phrase 1, score 1, priorité 4, coût 19.
+
+  D65 — À quelle distance le nuage de Oort est-il situé ? (budget source : 161)
+    Preuve : passage 1, phrase 1, score 5, priorité 1, coût 136, reste 161.
+    Rejet : caractère inconnu. Inconnus : 'ɔ' U+0254, 'ʁ' U+0281, 'ˈ' U+02C8.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 2, phrase 1, score 3, priorité 2, coût 96.
+    Retenue : passage 2, phrase 2, score 3, priorité 3, coût 50.
+
+  D69 — Quelle est la population de l'Europe, dans son acception la plus commune ? (budget source : 158)
+    Preuve : passage 1, phrase 1, score 6, priorité 1, coût 59, reste 158.
+    Rejet : caractère inconnu. Inconnus : '’' U+2019.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 2, phrase 1, score 4, priorité 2, coût 45.
+    Retenue : passage 3, phrase 1, score 4, priorité 3, coût 60.
+    Retenue : passage 3, phrase 2, score 2, priorité 4, coût 42.
+
+  D73 — Combien d'étoiles à neutrons étaient connues en 2019 ? (budget source : 158)
+    Preuve : passage 1, phrase 1, score 4, priorité 1, coût 82, reste 158.
+    Rejet : caractère inconnu. Inconnus : '—' U+2014.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 2, phrase 3, score 3, priorité 2, coût 94.
+    Retenue : passage 1, phrase 2, score 2, priorité 4, coût 26.
+
+  D77 — Quel diamètre avait le télescope de l'observatoire du Mont Wilson ? (budget source : 153)
+    Preuve : passage 1, phrase 1, score 5, priorité 1, coût 100, reste 153.
+    Rejet : caractère inconnu. Inconnus : '’' U+2019.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 2, phrase 2, score 4, priorité 2, coût 45.
+    Retenue : passage 3, phrase 1, score 3, priorité 3, coût 69.
+
+  C04 — Combien d'étamines ont les fleurs du pêcher ? (budget source : 160)
+    Preuve : passage 1, phrase 2, score 1, priorité 6, coût 30, reste 7.
+    Rejet : place déjà occupée. Inconnus : aucun.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 2, phrase 2, score 3, priorité 1, coût 63.
+    Retenue : passage 3, phrase 1, score 3, priorité 2, coût 54.
+    Retenue : passage 2, phrase 1, score 2, priorité 4, coût 36.
+
+  C19 — Comment s'appellent les résidus de l'évolution des étoiles de faible masse ? (budget source : 155)
+    Preuve : passage 1, phrase 1, score 7, priorité 1, coût 39, reste 155.
+    Rejet : caractère inconnu. Inconnus : '’' U+2019.
+    Doublons textuels normalisés retenus : 0.
+    Retenue : passage 3, phrase 1, score 4, priorité 3, coût 29.
+    Retenue : passage 1, phrase 5, score 1, priorité 6, coût 26.
+    Retenue : passage 1, phrase 4, score 0, priorité 7, coût 29.
+
+ÉTAPE 3 — bilan descriptif, pas un essai d'amélioration
+  caractère inconnu : 9 questions.
+  place déjà occupée : 4 questions.
+  'ɔ' U+0254 dans les phrases utiles de 1 questions.
+  'ʁ' U+0281 dans les phrases utiles de 1 questions.
+  'ˈ' U+02C8 dans les phrases utiles de 1 questions.
+  '—' U+2014 dans les phrases utiles de 1 questions.
+  '’' U+2019 dans les phrases utiles de 7 questions.
+  Phrases utiles trop longues seules (comptage actuel) : [].
+  Contextes perdants avec doublons textuels normalisés retenus : [].
+  Caractère inconnu ET place restante insuffisante : ['D12'].
+  Apostrophe simple connue du BPE : True.
+  Les caractères phonétiques ne sont pas une simple variante typographique.
+  Aucun remplacement appliqué : normaliser peut changer plusieurs phrases concurrentes.
+  Le nombre de rejets ne prédit donc pas le nombre de questions gagnées après correction.

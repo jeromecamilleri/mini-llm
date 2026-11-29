@@ -1,0 +1,19 @@
+ÉTAPE 1 — lecture des réussites par question
+
+ÉTAPE 2 — réussites sur 88 questions
+   à trous : sans document 0/88 ; phrase de preuve 7/88 ; RAG 8/88
+      PIAF : sans document 0/88 ; phrase de preuve 10/88 ; RAG 6/88
+     cumul : sans document 0/88 ; phrase de preuve 16/88 ; RAG 6/88
+
+ÉTAPE 3 — test des signes : cumul contre chaque jeu seul (phrase de preuve, puis RAG)
+   phrase de preuve, cumul contre  à trous : 11 gagnées, 2 perdues, p = 0.022
+   phrase de preuve, cumul contre     PIAF : 8 gagnées, 2 perdues, p = 0.109
+                RAG, cumul contre  à trous : 4 gagnées, 6 perdues, p = 0.754
+                RAG, cumul contre     PIAF : 3 gagnées, 3 perdues, p = 1.000
+
+ÉTAPE 4 — recouvrement des réussites (phrase de preuve)
+  à trous ∩ PIAF : 4 ; à trous ∪ PIAF : 13 ; cumul : 16 dont 7 nouvelles
+
+ÉTAPE 5 — décision (l'oubli se lit dans rag_07b_fine_tuning_mixte_n5000.txt)
+  Réussites du cumul : 16/88 (somme indicative 17)
+  « Le cumul est utile » (hors oubli) : NON, non démontré

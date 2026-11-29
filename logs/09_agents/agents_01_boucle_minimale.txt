@@ -1,0 +1,43 @@
+ÉTAPE 1 — outils : passages et vecteurs bge-m3
+  28377 passages, vecteurs (28377, 1024).
+
+ÉTAPE 2 — l'agent répond, pas à pas
+
+=== Question 1 : Quelle est la planète la plus proche du Soleil ?
+  pas 1 — sortie du modèle : '{"outil": "chercher", "argument": "planète la plus proche du Soleil"}'
+        observation : [1] Système solaire : Vénus (0,7 au) est la planète la plus proche de la Terre en taille (0,95 rayon terrestre) et en masse (0,815 masse terrestre), qui lui valent d'être parfois appelée sa « planète sœur ». Comme elle, Vénus possède un épais manteau de silica
+  pas 2 — sortie du modèle : '{"reponse": "Mercure est la planète la plus proche du Soleil."}'
+  -> arrêt : réponse ; réponse : 'Mercure est la planète la plus proche du Soleil.'
+
+=== Question 2 : Combien font 17 fois 23 ?
+  pas 1 — sortie du modèle : '{"outil": "calculer", "argument": "17*23"}'
+        observation : 391
+  pas 2 — sortie du modèle : '{"reponse": "391"}'
+  -> arrêt : réponse ; réponse : '391'
+
+=== Question 3 : Quel est le diamètre de Mercure en mètres ?
+  pas 1 — sortie du modèle : '{"outil": "chercher", "argument": "diamètre de mercure"}'
+        observation : [1] Télescope : Le diamètre du télescope, c'est-à-dire celui du miroir primaire, est la caractéristique la plus importante de l'instrument car la plupart de ses propriétés optiques en dépendent. En effet, plus celui-ci est grand, et plus il collecte de lumière
+  pas 2 — sortie du modèle : '{"outil": "chercher", "argument": "diamètre de mercure planète"}'
+        observation : [1] Mercure (planète) : Mercure est l'une des quatre planètes telluriques du Système solaire, et possède un corps rocheux comme la Terre. C'est également la plus petite, avec un rayon équatorial de 2 439,7 km. Mercure est également plus petite — bien que plus 
+  pas 3 — sortie du modèle : '{"reponse": "Le diamètre de Mercure est d\'environ 4 879 km."}'
+  -> arrêt : réponse ; réponse : "Le diamètre de Mercure est d'environ 4 879 km."
+
+=== Question 4 : Qui a inventé le téléphone ?
+  pas 1 — sortie du modèle : '{"outil": "chercher", "argument": "inventeur téléphone"}'
+        observation : [1] Télescope : Précurseur du télescope, la lunette d'approche aurait été conçue en Italie vers 1586 très probablement par l’opticien italien Giambattista della Porta, ou peut-être dès les alentours de 1550 par Leonard Digges, en Angleterre. Le télescope appar
+  pas 2 — sortie du modèle : '{"reponse": "Le téléphone a été inventé par Alexander Graham Bell en 1876."}'
+  -> arrêt : réponse ; réponse : 'Le téléphone a été inventé par Alexander Graham Bell en 1876.'
+
+ÉTAPE 3 — résumé
+  question  pas outils (dans l ordre)               format invalide  arrêt
+         1    2 chercher                                          0  réponse
+         2    2 calculer                                          0  réponse
+         3    3 chercher, chercher                                0  réponse
+         4    2 chercher                                          0  réponse
+
+  Contrôles : toutes les boucles se terminent par une réponse : True
+              réponse 1 contient « Mercure » : True
+              réponse 2 contient « 391 »     : True
+
+  Trace complète : logs/09_agents/agents_01_trace.json

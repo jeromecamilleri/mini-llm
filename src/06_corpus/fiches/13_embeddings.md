@@ -21,7 +21,7 @@ Aide-mémoire illustrant les embeddings, le cosinus et la recherche de textes pr
 
 ![Embeddings de texte et similarité cosinus](../../../img/embeddings_cosinus.jpg)
 
-## Ce qu'on observe (sortie dans `logs/embeddings_sortie.txt`)
+## Ce qu'on observe (sortie dans `logs/06_corpus/embeddings_sortie.txt`)
 
 | Token | Voisins trouvés | Verdict |
 |---|---|---|
@@ -34,11 +34,11 @@ Aide-mémoire illustrant les embeddings, le cosinus et la recherche de textes pr
 
 ## L'ACP : une carte qui perd presque tout
 
-L'ACP (analyse en composantes principales) cherche les deux directions où le nuage de points varie le plus. Ici elles ne gardent que **4 %** de la variation : sur 256 dimensions, deux axes ne suffisent pas. La carte `logs/embeddings_acp.png` montre donc surtout un nuage mal organisé. À ne pas sur-interpréter.
+L'ACP (analyse en composantes principales) cherche les deux directions où le nuage de points varie le plus. Ici elles ne gardent que **4 %** de la variation : sur 256 dimensions, deux axes ne suffisent pas. La carte `logs/06_corpus/embeddings_acp.png` montre donc surtout un nuage mal organisé. À ne pas sur-interpréter.
 
 Notre figure (150 tokens les plus fréquents) :
 
-![ACP des embeddings](../../../logs/embeddings_acp.png)
+![ACP des embeddings](../../../logs/06_corpus/embeddings_acp.png)
 
 Pour situer l'ACP parmi les autres méthodes (réduction de dimension : PCA, t-SNE, UMAP ; regroupement : k-means, DBSCAN), voici une carte des familles d'algorithmes (image d'un réseau social, auteure Pooja Pawar) :
 

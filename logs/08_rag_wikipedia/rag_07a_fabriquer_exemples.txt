@@ -1,0 +1,119 @@
+ÉTAPE 1 — passages, questions annotées, tokenizer
+  28377 passages ; 123 articles exclus ; 143 phrases de preuve exclues.
+
+ÉTAPE 2 — fabriquer (déterministe, graine 0)
+  Articles libres : 73 (dont 5 réservés à la validation)
+  Passages libres : 10231
+  Rejets : {'preuve': 0, 'inconnu': 196, 'budget': 936, 'autre': 0}
+  Apprentissage : 3000 exemples ; validation : 300 exemples.
+
+ÉTAPE 3 — composition
+  apprentissage : {'nom_propre': 1593, 'nombre': 807, 'sans_reponse': 600} ; 68 articles
+  validation : {'nombre': 89, 'nom_propre': 151, 'sans_reponse': 60} ; 5 articles
+  Articles communs apprentissage/validation : 0 (doit être 0)
+  Longueur prompt + réponse : min 93, moyenne 195, max 256 tokens
+  Total de tokens d'apprentissage ≈ 0,59 million (le théâtre en comptait 4,7 millions).
+  Exemples contenant une phrase de preuve annotée : 0 (doit être 0)
+
+ÉTAPE 4 — douze exemples à lire (dix réguliers et deux « sans réponse »)
+
+  [00000] type=nom_propre article=Paris
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Paris apparait également dans le jeu Remember me, se déroulant dans la ville de Néo-Paris, une version plus technologique de la Ville Lumière. Le jeu vidéo Killing Floor 2 propose de se battre dans un Paris dévasté.
+  Question : Complète la phrase : « Le jeu vidéo ___ 2 propose de se battre dans un Paris dévasté. »
+  Réponse :
+   -> 'Killing Floor'
+
+  [00300] type=nom_propre article=Belgique
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : C'est surtout pendant la Seconde Guerre mondiale que les richesses minières du Congo furent utilisées pour conforter le rôle de la Belgique dans le camp allié, notamment par l'exploitation de l'étain, du cuivre et de l'uranium. Cet apport du Congo permit à la Belgique de sortir de la guerre sans dette.
+  Question : Complète la phrase : « C'est surtout pendant la Seconde Guerre mondiale que les richesses minières du Congo furent utilisées pour conforter le rôle de la ___ dans le camp allié, notamment par l'exploitation de l'étain, du cuivre et de l'uranium. »
+  Réponse :
+   -> 'Belgique'
+
+  [00600] type=nom_propre article=Amazonie
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : 35 % dans le cerrado de l'Amazonie légale ;
+  Question : Complète la phrase : « 35 % dans le cerrado de l'___ légale ; »
+  Réponse :
+   -> 'Amazonie'
+
+  [00900] type=nombre article=Carotte
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : rapifera). La production mondiale est en progression constante et a augmenté d'un facteur 6 durant le dernier demi-siècle. Cette croissance a été obtenue par le triplement des surfaces agricoles dévolues à la culture du légume et par le doublement des rendements.
+  Question : Complète la phrase : « La production mondiale est en progression constante et a augmenté d'un facteur ___ durant le dernier demi-siècle. »
+  Réponse :
+   -> '6'
+
+  [01200] type=nom_propre article=Maïs
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Certains européens ont longtemps considéré le maïs comme un aliment réservé aux bêtes ou aux pauvres, ces derniers en le consommant beaucoup contractaient parfois la pellagre. En France, elle est devenue la plante des gueux au XVIIe et au XVIIIe siècle.
+  Question : Complète la phrase : « En France, elle est devenue la plante des gueux au ___ et au XVIIIe siècle. »
+  Réponse :
+   -> 'XVIIe'
+
+  [01500] type=nom_propre article=Suisse
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Les revendications de la jeunesse pour des centres culturels autonomes, les manifestations de cette époque contre les valeurs établies ont changé les mentalités. La culture alternative est désormais reconnue plus ou moins officiellement et les centres autonomes sont, au XXIe siècle, des lieux incontournables de la création artistique.
+  Question : Complète la phrase : « La culture alternative est désormais reconnue plus ou moins officiellement et les centres autonomes sont, au ___ siècle, des lieux incontournables de la création artistique. »
+  Réponse :
+   -> 'XXIe'
+
+  [01800] type=nom_propre article=Paris
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Il développe l'animation de la vie parisienne par de grandes manifestations culturelles comme la Nuit Blanche ou simplement ludiques comme Paris Plages. À l'occasion des élections municipales de 2014, Anne Hidalgo, première adjointe de Bertrand Delanoë, devient la première femme maire de Paris.
+  Question : Complète la phrase : « À l'occasion des élections municipales de 2014, ___, première adjointe de Bertrand Delanoë, devient la première femme maire de Paris. »
+  Réponse :
+   -> 'Anne Hidalgo'
+
+  [02100] type=nombre article=Belgique
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Le manque d'information claire et l'indifférence des autorités sont considérés comme des freins au développement du tourisme durable, secteur qui se développe dans de nombreux pays. Une enquête réalisée en 2017 pour le voyagiste TUI a montré qu'à peine 10 % des touristes tiennent compte du tourisme durable lors du choix de leurs vacances.
+  Question : Complète la phrase : « Une enquête réalisée en 2017 pour le voyagiste TUI a montré qu'à peine ___ % des touristes tiennent compte du tourisme durable lors du choix de leurs vacances. »
+  Réponse :
+   -> '10'
+
+  [02400] type=nom_propre article=Amérique du Nord
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Loutre de mer (Enhydra lutris) : sud de l'Alaska, côte Pacifique
+  Question : Complète la phrase : « Loutre de mer (Enhydra lutris) : sud de l'___, côte Pacifique »
+  Réponse :
+   -> 'Alaska'
+
+  [02700] type=nom_propre article=Astronomie
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Le Système solaire est subdivisé en cinq parties : le Soleil, les planètes internes, la ceinture d'astéroïdes, les planètes externes et le nuage de Oort. Les planètes internes sont toutes telluriques, il s'agit de Mercure, Vénus, la Terre, et Mars.
+  Question : Complète la phrase : « Le Système solaire est subdivisé en cinq parties : le ___, les planètes internes, la ceinture d'astéroïdes, les planètes externes et le nuage de Oort. »
+  Réponse :
+   -> 'Soleil'
+
+  [00004] type=sans_reponse article=Italie
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Des films comme La Randonnée (The Walkabout) ou Shine viennent régulièrement surprendre, et le pays lui-même devient source d'inspiration pour des réalisateurs comme Werner Herzog (Le Pays où rêvent les fourmis vertes).
+  Question : Complète la phrase : « André Suarès, poète et écrivain français, raconte ses nombreux voyages italiens, réalisés entre 1893 et ___, dans Le Voyage du condottière (1932), où il décrit autant de villes que d'artistes ; »
+  Réponse :
+   -> 'Je ne sais pas.'
+
+  [00009] type=sans_reponse article=Amérique du Sud
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : En 2017, l'Espagne était le deuxième pays le plus visité au monde, avec 82 millions de touristes, ce qui représente une cinquième année consécutive de chiffres record. Après la pandémie de Covid-19, l'Espagne retrouve une haute fréquentation touristique, avec un PIB touristique de 159 milliards d'euros en 2022, soit 12,2% du PIB espagnol.
+  Question : Complète la phrase : « Le plus grand pays d'___ du Sud est de loin le Brésil, à la fois du point de vue de sa superficie et de sa population. »
+  Réponse :
+   -> 'Je ne sais pas.'
+
+ÉTAPE 5 — écriture des fichiers (ignorés par Git)
+  datasets/wikipedia_fr/pilote_200_v1/lecture_v1/apprentissage.jsonl : 3000 lignes
+  datasets/wikipedia_fr/pilote_200_v1/lecture_v1/validation.jsonl : 300 lignes
+  Aucun entraînement lancé. Les 500, 1 500 et 3 000 premiers exemples formeront les trois tailles.

@@ -1,0 +1,21 @@
+ÉTAPE 1 — charger les passages et les questions de développement
+  73 questions répondables de développement.
+
+ÉTAPE 2 — chercher avec la question brute, puis avec la question nettoyée
+                             rang 1                     rang 3                    rang 10
+   avant     34/73 =  47% (36%-58%)     47/73 =  64% (53%-74%)     59/73 =  81% (70%-88%)
+   après     34/73 =  47% (36%-58%)     47/73 =  64% (53%-74%)     59/73 =  81% (70%-88%)
+  Le nettoyage change le premier résultat de 4 questions et les 10 premiers de 22 questions sur 73.
+
+ÉTAPE 3 — test des signes, question par question
+  rang 1  : 0 gagnées, 0 perdues, p = 1.000
+    gagnées au rang 1 : aucune
+    perdues au rang 1 : aucune
+  rang 3  : 0 gagnées, 0 perdues, p = 1.000
+  rang 10 : 0 gagnées, 0 perdues, p = 1.000
+
+ÉTAPE 4 — ce qu'on en déduit
+  Rang 1 : l'écart ne passe pas le seuil de 0,05 ; la modification n'est PAS démontrée.
+  Même si le nettoyage retire parfois un passage hors sujet (D01 : « Maïs » disparaît), la preuve n'est pas mieux classée :
+  le défaut vient d'ailleurs que de ces mots. Piste suivante : réordonner les 10 premiers (essai 2) ou chercher par le sens (leçon 07).
+  Le test fermé n'a pas été ouvert.

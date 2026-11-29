@@ -6,7 +6,7 @@ de la même façon, sur des grilles que l'entraînement n'a JAMAIS vues.
 Jeu de test indépendant
     512 grilles tirées dans le dataset complet (200 000 grilles), 128 par niveau de difficulté,
     en excluant les 1 000 grilles du mini-dataset (le « pool » d'entraînement des essais 1 à 15).
-    Leurs identifiants sont écrits dans logs/sudoku_test_ids.csv (graine 12345).
+    Leurs identifiants sont écrits dans logs/07_sudoku_rl/sudoku_test_ids.csv (graine 12345).
 
 Ce qu'on compte (définitions)
     coups      : nombre d'actions jouées, les coups refusés comptés ; une partie non résolue
@@ -39,7 +39,7 @@ from env_lots import SudokuEnvLots
 RACINE = Path(__file__).resolve().parents[3]
 DATASET = RACINE / "datasets" / "sudoku" / "sudoku_dataset.csv"
 MINI = RACINE / "datasets" / "sudoku" / "sudoku_dataset_mini.csv"
-IDS_TEST = RACINE / "logs" / "sudoku_test_ids.csv"
+IDS_TEST = RACINE / "logs" / "07_sudoku_rl" / "sudoku_test_ids.csv"
 NIVEAUX = ("facile", "moyen", "difficile", "diabolique")
 
 

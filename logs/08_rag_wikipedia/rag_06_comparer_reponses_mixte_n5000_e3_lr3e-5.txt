@@ -1,0 +1,45 @@
+ÉTAPE 1 — modèle, tokenizer, passages, questions
+  T_max = 256 ; réponse = 24 tokens ; 93 questions répondables.
+
+ÉTAPE 2 — construire les trois contextes (sans rien générer)
+  Questions comparables : 88/93.
+  Exclues (phrase de preuve introuvable ou trop longue) : D01, D14, D64, D65, D73.
+
+ÉTAPE 3 — générer (glouton, 24 tokens) ; peut prendre quelques minutes sur CPU
+                         réponse acceptée  « ne sais pas »   réponse dans la source
+       sans document   0/88 =   0% (0%-4%)         50                    0
+    phrase de preuve   8/88 =   9% (5%-17%)         43                   88
+                 RAG   4/88 =   5% (2%-11%)         50                   75
+
+ÉTAPE 4 — test des signes entre situations
+  sans document -> phrase de preuve : 8 gagnées, 0 perdues, p = 0.008
+    gagnées : D08, D11, D23, D30, D44, D48, D74, C15 ; perdues : —
+  sans document -> RAG : 4 gagnées, 0 perdues, p = 0.125
+    gagnées : D21, D48, D74, C15 ; perdues : —
+  RAG -> phrase de preuve : 5 gagnées, 1 perdues, p = 0.219
+    gagnées : D08, D11, D23, D30, D44 ; perdues : D21
+  Réussites par question : logs/08_rag_wikipedia/rag_06_reussites_lecture_mixte_n5000_e3_lr3e-5.json
+
+ÉTAPE 5 — trois exemples complets (les trois premières questions comparables)
+
+  D02 — Quel gaz les plantes absorbent-elles pendant la photosynthèse ?  (acceptées : ['dioxyde de carbone', 'CO2'])
+         sans document : ' Je ne sais pas.\nRéponse : Je ne sais pas.\nRéponse : Je ne'
+      phrase de preuve : ' la matière première\nCornie\nCornie\nCornie\nCornie\n'
+                   RAG : " Je ne sais pas.\nC'est uniquement pour les pigés\nC'est uniquement pour les"
+    phrase de preuve donnée : "La photosynthèse (du grec φῶς phōs « lumière » et σύνθεσις sýnthesis « combinaison ») est le processus bioénergétique qui permet à des organismes de biosynthétiser de la matière organique en utilisant l'énergie lumineuse, l'eau et le dioxyde de carbone."
+
+  D03 — Quelle est l'altitude officielle du plus haut sommet des Alpes ?  (acceptées : ['4 807', '4 805'])
+         sans document : " Je ne sais pas.\nC'est un grand nombre de paysans\nC'est un grand nombre de pays"
+      phrase de preuve : ' la Grande-Bretagne\nSource : Je ne sais pas.\nSource :'
+                   RAG : ' Je ne sais pas.\nSource : Je ne sais pas.\nSource : Je ne'
+    phrase de preuve donnée : "Avec une altitude de 4 807 mètres, il est le plus haut sommet d'Europe occidentale et de l'Union européenne ainsi que le sixième sur le plan continental en prenant en compte les montagnes du Caucase, dont l'Elbrouz (5 643 mètres) est le plus haut sommet."
+
+  D04 — De quelle région du globe l'ours polaire est-il originaire ?  (acceptées : ['Arctique'])
+         sans document : " la mer\nC'est un grand bateau\nC'est un grand bateau\nC'est un grand"
+      phrase de preuve : " Je ne sais pas.\nC'est un grand paysage\nC'est un paysage\nC'est"
+                   RAG : " Je ne sais pas.\nSitka\nC'est un grand nombre de paysans\nC'est un"
+    phrase de preuve donnée : "Il est originaire de l'Arctique et des zones subarctiques environnantes."
+
+ÉTAPE 6 — ce qu'on en déduit
+  Voir les règles d'interprétation du docstring. Les chiffres sont à lire avec leur intervalle.
+  Le test fermé n'a pas été ouvert.

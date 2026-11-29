@@ -1,0 +1,899 @@
+{
+ "D02": {
+  "question": "Quel gaz les plantes absorbent-elles pendant la photosynthèse ?",
+  "acceptees": [
+   "dioxyde de carbone",
+   "CO2"
+  ],
+  "preuve": "La photosynthèse (du grec φῶς phōs « lumière » et σύνθεσις sýnthesis « combinaison ») est le processus bioénergétique qui permet à des organismes de biosynthétiser de la matière organique en utilisant l'énergie lumineuse, l'eau et le dioxyde de carbone.",
+  "sans document": "Le gaz que les plantes absorbent pendant la photosynthèse est le dioxyde de carbone (CO2).",
+  "phrase de preuve": "Selon la source, les plantes absorbent le dioxyde de carbone (CO2) pendant la photosynthèse.",
+  "RAG": "Je ne connais pas de source précise qui indique que les plantes absorbent un gaz spécifique pendant la photosynthèse. Cependant, je peux vous dire que la photosynthèse implique l'abs"
+ },
+ "D03": {
+  "question": "Quelle est l'altitude officielle du plus haut sommet des Alpes ?",
+  "acceptees": [
+   "4 807",
+   "4 805"
+  ],
+  "preuve": "Avec une altitude de 4 807 mètres, il est le plus haut sommet d'Europe occidentale et de l'Union européenne ainsi que le sixième sur le plan continental en prenant en compte les montagnes du Caucase, dont l'Elbrouz (5 643 mètres) est le plus haut sommet.",
+  "sans document": "D'après l'Organisation météorologique mondiale (OMM), l'altitude officielle du plus haut sommet des Alpes est de 4 810 mètres, soit le Mont Blanc, situ",
+  "phrase de preuve": "Je ne connais pas l'altitude officielle du plus haut sommet des Alpes.",
+  "RAG": "L'altitude officielle du plus haut sommet des Alpes est de 4 807 mètres."
+ },
+ "D04": {
+  "question": "De quelle région du globe l'ours polaire est-il originaire ?",
+  "acceptees": [
+   "Arctique"
+  ],
+  "preuve": "Il est originaire de l'Arctique et des zones subarctiques environnantes.",
+  "sans document": "L'ours polaire est originaire de l'Arctique, une région située au nord du globe, notamment en Asie, en Amérique du Nord et en Groenland.",
+  "phrase de preuve": "L'ours polaire est originaire de l'Arctique et des zones subarctiques environnantes.",
+  "RAG": "L'ours polaire est originaire de l'Arctique, plus précisément de la région qui comprend le Nord de l'Amérique du Nord, l'Arctique canadien et l'Arctique"
+ },
+ "D05": {
+  "question": "Comment appelle-t-on les colonies de fourmis ?",
+  "acceptees": [
+   "fourmilière",
+   "fourmilières"
+  ],
+  "preuve": "Ce sont des animaux eusociaux qui forment des colonies appelées fourmilières, comportant de quelques dizaines d'individus à plusieurs millions et parfois extrêmement complexes.",
+  "sans document": "Les colonies de fourmis sont appelées des \"colonies de fourmis\" ou des \"colonies de travailleurs\" (en anglais : \"colony of ants\" ou \"colony of workers\").\n\nSource : Encyclopéd",
+  "phrase de preuve": "Les colonies de fourmis sont appelées des \"fourmilières\".",
+  "RAG": "Les colonies de fourmis sont appelées des colonies de fourmis, mais plus précisément, elles sont appelées des colonies de fourmis « antilles » ou des colonies de fourmis « sociales »."
+ },
+ "D06": {
+  "question": "Quelle altitude atteint le plus haut sommet du monde ?",
+  "acceptees": [
+   "8 849",
+   "8 848"
+  ],
+  "preuve": "Son altitude est établie à 8 849 mètres.",
+  "sans document": "Je ne sais pas.",
+  "phrase de preuve": "La réponse est : 8 849 mètres.",
+  "RAG": "Je ne connais pas la réponse à cette question."
+ },
+ "D07": {
+  "question": "Quels animaux assurent la majorité de la pollinisation des plantes à fleurs ?",
+  "acceptees": [
+   "insectes"
+  ],
+  "preuve": "La reproduction de plus de 90 % des espèces mondiales des Angiospermes dépend des animaux pollinisateurs (zoogamie) et de près de 80 % par des insectes (entomogamie).",
+  "sans document": "D'après les sources, les abeilles sont les principaux pollinisateurs de la majorité des plantes à fleurs. Elles sont responsables de la pollinisation de plus de 80% des plantes",
+  "phrase de preuve": "D'après la source, les insectes assurent la majorité de la pollinisation des plantes à fleurs, avec une proportion de près de 80%.",
+  "RAG": "Les insectes assurent la majorité de la pollinisation des plantes à fleurs."
+ },
+ "D08": {
+  "question": "Quels astres provoquent les marées ?",
+  "acceptees": [
+   "Lune et Soleil",
+   "Lune",
+   "Soleil"
+  ],
+  "preuve": "La marée ou marée océanique est la variation de la hauteur du niveau des mers et des océans, causée par la combinaison des forces gravitationnelles dues à la Lune et au Soleil et des forces d'inertie dues à la révolution de la Terre autour du centre de masse du couple Terre-Lune et de celui du couple Terre-Soleil, le tout conjugué à la rotation de la Terre sur son axe.",
+  "sans document": "Les marées sont provoquées par la lune. La gravité de la lune attire l'eau des océans, créant des marées hautes et basses.",
+  "phrase de preuve": "Les astres qui provoquent les marées sont la Lune et le Soleil.",
+  "RAG": "Je ne connais pas d'information précise sur les astres qui provoquent les marées. La question mentionne que les marées terrestres sont capables de déclencher des tremblements de terre de"
+ },
+ "D09": {
+  "question": "Quel produit alimentaire majeur extrait-on des olives ?",
+  "acceptees": [
+   "huile d'olive",
+   "huile"
+  ],
+  "preuve": "europaea) est un arbre fruitier qui produit les olives, un fruit consommé sous diverses formes et dont on extrait une des principales huiles alimentaires, l'huile d'olive.",
+  "sans document": "Olive oil (huile d'olive) est le principal produit alimentaire majeur extrait des olives.",
+  "phrase de preuve": "L'huile d'olive.",
+  "RAG": "L'huile d'olive."
+ },
+ "D10": {
+  "question": "De quelles feuilles le koala se nourrit-il presque exclusivement ?",
+  "acceptees": [
+   "eucalyptus"
+  ],
+  "preuve": "Le koala est étroitement lié à l'eucalyptus ou gommier, dont il ne mange que les feuilles de certaines espèces.",
+  "sans document": "Le koala se nourrit presque exclusivement de feuilles de eucalyptus.",
+  "phrase de preuve": "Le koala se nourrit presque exclusivement des feuilles de l'Eucalyptus (gommier).",
+  "RAG": "Le koala se nourrit presque exclusivement de feuilles et d'écorces d'eucalyptus."
+ },
+ "D11": {
+  "question": "Dans quelle mer la Seine se jette-t-elle ?",
+  "acceptees": [
+   "Manche"
+  ],
+  "preuve": "La Seine se jette dans la Manche entre Le Havre et Honfleur.",
+  "sans document": "La Seine se jette dans la mer du Nord.",
+  "phrase de preuve": "La Seine se jette dans l'océan Atlantique, mais selon la source, elle se jette dans la Manche, entre Le Havre et Honfleur. Cependant, il est important de not",
+  "RAG": "La Seine se jette dans la mer du Nord, entre Le Havre et Honfleur."
+ },
+ "D12": {
+  "question": "Dans quelle région du monde la pomme de terre cultivée est-elle native ?",
+  "acceptees": [
+   "Andes",
+   "Amérique du Sud"
+  ],
+  "preuve": "La sous-espèce andigenum est native des Andes péruviennes et se distribue de la Colombie jusqu'au nord-ouest de l'Argentine.",
+  "sans document": "La pomme de terre cultivée est native de la région du Sud-Amérique, plus précisément de l'actuelle Bolivie, du Pérou et de l'Équateur.",
+  "phrase de preuve": "La pomme de terre cultivée est native des Andes péruviennes.",
+  "RAG": "La pomme de terre cultivée est native du sud du Pérou et du nord-ouest de la Bolivie."
+ },
+ "D13": {
+  "question": "Quel canal permet de relier la mer Rouge à la Méditerranée ?",
+  "acceptees": [
+   "Suez"
+  ],
+  "preuve": "C'est une mer d'une grande importance stratégique et commerciale qui permet aux navigateurs en provenance de la mer Méditerranée et à destination de l'océan Indien (ou vice-versa) d'éviter le contournement de l'Afrique par le cap de Bonne Espérance en passant par le canal de Suez au nord-ouest.",
+  "sans document": "La réponse est le Canal de Suez.",
+  "phrase de preuve": "Le canal de Suez.",
+  "RAG": "Le canal de Suez."
+ },
+ "D15": {
+  "question": "Sur quel continent vivent les manchots empereurs ?",
+  "acceptees": [
+   "Antarctique"
+  ],
+  "preuve": "Le Manchot empereur (Aptenodytes forsteri) est une espèce d'oiseaux de la famille des Spheniscidae endémique de l'Antarctique, et le plus grand et le plus lourd de tous les manchots.",
+  "sans document": "Les manchots empereurs vivent sur le continent de l'Antarctique.",
+  "phrase de preuve": "Les manchots empereurs vivent en Antarctique, qui est un continent.",
+  "RAG": "Antarctique."
+ },
+ "D21": {
+  "question": "De quel petit crustacé la baleine bleue se nourrit-elle surtout ?",
+  "acceptees": [
+   "krill"
+  ],
+  "preuve": "Comme les autres baleines, la baleine bleue se nourrit essentiellement d'un petit crustacé, le krill, de planctons mais également de petits poissons et parfois de calmars.",
+  "sans document": "Je ne connais pas la réponse à cette question.",
+  "phrase de preuve": "La baleine bleue se nourrit surtout de krill.",
+  "RAG": "La baleine bleue se nourrit surtout de krill."
+ },
+ "D22": {
+  "question": "Qui a proposé le concept du Big Bang en 1927 ?",
+  "acceptees": [
+   "Georges Lemaître",
+   "Lemaître"
+  ],
+  "preuve": "Le concept du Big Bang a été proposé en 1927 par l'astrophysicien et chanoine catholique belge Georges Lemaître, qui décrivait dans les grandes lignes l'expansion de l'Univers, avant que celle-ci ne soit mise en évidence par l'astronome américain Edwin Hubble en 1929.",
+  "sans document": "Selon la source, Georges Lemaitre a proposé le concept du Big Bang en 1927.",
+  "phrase de preuve": "Georges Lemaître.",
+  "RAG": "Georges Lemaître."
+ },
+ "D23": {
+  "question": "Combien de lunes connaît-on à Uranus ?",
+  "acceptees": [
+   "29"
+  ],
+  "preuve": "À l'instar des autres planètes géantes, Uranus possède un système d'anneaux et de nombreux satellites naturels : on lui connaît 13 anneaux étroits et 29 lunes.",
+  "sans document": "Je ne connais pas de réponse précise à cette question.",
+  "phrase de preuve": "Selon la source, on connaît 29 lunes à Uranus.",
+  "RAG": "Selon la source, on connaît 27 lunes autour d'Uranus."
+ },
+ "D24": {
+  "question": "Quelle sonde spatiale a survolé Neptune en 1989 ?",
+  "acceptees": [
+   "Voyager 2"
+  ],
+  "preuve": "Neptune est visitée une seule fois lors de la mission Voyager 2, qui en réalise un survol le 25 août 1989.",
+  "sans document": "La sonde spatiale qui a survolé Neptune en 1989 est Voyager 2.",
+  "phrase de preuve": "Voyager 2.",
+  "RAG": "Je ne connais pas de sonde spatiale qui ait survolé Neptune en 1989."
+ },
+ "D25": {
+  "question": "Quelle est la longueur de la Loire ?",
+  "acceptees": [
+   "1 006 kilomètres",
+   "1 006 km"
+  ],
+  "preuve": "La Loire est, avec une longueur de 1 006 kilomètres, le plus long fleuve s'écoulant entièrement en France.",
+  "sans document": "Je ne connais pas la longueur exacte de la Loire.",
+  "phrase de preuve": "La Loire est le plus long fleuve s'écoulant entièrement en France, avec une longueur de 1 006 kilomètres.",
+  "RAG": "La Loire mesure 1 006 kilomètres de longueur."
+ },
+ "D26": {
+  "question": "Sur combien de kilomètres le Sahara s'étend-il d'ouest en est ?",
+  "acceptees": [
+   "5 000 km",
+   "5 000"
+  ],
+  "preuve": "Il s'étend sur 5 000 km d'ouest en est, de l'océan Atlantique à la mer Rouge, et couvre plus de 8,5 millions de km2 (soit près de 30 % de la surface de l'Afrique), ce qui en fait la plus grande étendue de terre aride d'un seul tenant dans le monde et le troisième désert le plus étendu sur terre.",
+  "sans document": "Je ne connais pas la réponse précise à cette question.",
+  "phrase de preuve": "Le Sahara s'étend sur 5 000 km d'ouest en est.",
+  "RAG": "Le Sahara s'étend sur 5 000 km d'ouest en est."
+ },
+ "D27": {
+  "question": "Quel pourcentage de la surface de l'Antarctique est recouvert de glace ?",
+  "acceptees": [
+   "98 %"
+  ],
+  "preuve": "Quelque 98 % de sa surface sont recouverts d'une couche de glace d'une épaisseur moyenne de 1,6 km.",
+  "sans document": "Selon l'Agence spatiale européenne (ESA), environ 98 % de la surface de l'Antarctique est recouvert de glace.",
+  "phrase de preuve": "98 % (source : selon l'Agence spatiale européenne)",
+  "RAG": "Plus de 50 % de la surface de l'Antarctique est recouvert de glace."
+ },
+ "D28": {
+  "question": "Avec quelle mer la mer Noire communique-t-elle par le détroit du Bosphore ?",
+  "acceptees": [
+   "mer de Marmara",
+   "Marmara"
+  ],
+  "preuve": "Cette mer communique au sud-ouest par le détroit du Bosphore avec la mer de Marmara, cette dernière étant reliée à la mer Méditerranée par le détroit des Dardanelles.",
+  "sans document": "La mer Noire communique avec la mer Méditerranée par le détroit du Bosphore.",
+  "phrase de preuve": "La mer Noire communique par le détroit du Bosphore avec la mer de Marmara, qui est reliée à la mer Méditerranée par le détroit des Dardanelles.",
+  "RAG": "La mer Noire communique avec la mer de Marmara par le détroit du Bosphore, qui la relie à la mer Méditerranée par le détroit des Dardanelles."
+ },
+ "D29": {
+  "question": "Pour quelle capacité le faucon pèlerin est-il réputé ?",
+  "acceptees": [
+   "le plus rapide du monde en piqué",
+   "rapide"
+  ],
+  "preuve": "Le Faucon pèlerin (Falco peregrinus) est une espèce robuste de rapaces, de taille moyenne, réputée pour être la plus rapide du monde en piqué.",
+  "sans document": "Je ne connais pas de réponse précise à cette question.",
+  "phrase de preuve": "Le faucon pèlerin est réputé pour être la plus rapide du monde en piqué.",
+  "RAG": "Le faucon pèlerin est réputé pour sa capacité de vol à grande vitesse, en particulier lors de l'attaque en piqué, où il peut atteindre des vitesses de jusqu'à 320"
+ },
+ "D30": {
+  "question": "Quel astronome américain a découvert Pluton en 1930 ?",
+  "acceptees": [
+   "Clyde Tombaugh",
+   "Tombaugh"
+  ],
+  "preuve": "Après sa découverte par l'astronome américain Clyde Tombaugh en 1930, Pluton était considérée comme la neuvième planète du Système solaire.",
+  "sans document": "Henry Norris Russell",
+  "phrase de preuve": "Clyde Tombaugh.",
+  "RAG": "Clyde Tombaugh."
+ },
+ "D31": {
+  "question": "Quelle part de la graine de tournesol est de l'huile ?",
+  "acceptees": [
+   "40 %"
+  ],
+  "preuve": "Cette plante est très cultivée pour ses graines riches en huile alimentaire de bonne qualité (environ 40 % de leur composition).",
+  "sans document": "Je ne connais pas la réponse précise à cette question.",
+  "phrase de preuve": "La réponse est : environ 40 % (selon la source fournie).",
+  "RAG": "La teneur en huile de la graine de tournesol varie de 40 à 50 %."
+ },
+ "D32": {
+  "question": "Quel félidé est plus grand que le lion ?",
+  "acceptees": [
+   "tigre"
+  ],
+  "preuve": "Le lion est le deuxième plus grand félidé, après le tigre, et ainsi le plus grand carnivore d'Afrique.",
+  "sans document": "Je ne sais pas.",
+  "phrase de preuve": "Le tigre est plus grand que le lion.",
+  "RAG": "Le tigre."
+ },
+ "D33": {
+  "question": "Quel est le point culminant de la cordillère des Andes ?",
+  "acceptees": [
+   "Aconcagua"
+  ],
+  "preuve": "Son altitude moyenne est de 4 000 mètres et elle culmine à l'Aconcagua, à 6 962 mètres, en Argentine.",
+  "sans document": "Le point culminant de la cordillère des Andes est le Aconcagua, situé au Chili, avec une altitude de 6 962 mètres. (Source : UNESCO)",
+  "phrase de preuve": "L'Aconcagua, situé en Argentine, est le point culminant de la cordillère des Andes, avec une altitude de 6 962 mètres.",
+  "RAG": "Le point culminant de la cordillère des Andes est l'Aconcagua."
+ },
+ "D34": {
+  "question": "Quel chroniqueur allemand cite pour la première fois le nom de mer Baltique ?",
+  "acceptees": [
+   "Adam de Brême"
+  ],
+  "preuve": "Le nom de « mer Baltique » apparaît pour la première fois au XIe siècle, sous la plume du chroniqueur allemand Adam de Brême qui parle de Mare Balticum (dans l'Antiquité, Tacite l'appelle « mer des Suèves » (Mare Suebicum) et Ptolémée « océan des Sarmates », d'après les peuples du même nom).",
+  "sans document": "Je ne connais pas de source précise qui cite le nom de mer Baltique pour la première fois.",
+  "phrase de preuve": "Adam de Brême.",
+  "RAG": "Adam de Brême."
+ },
+ "D35": {
+  "question": "De quelle famille l'orque est-elle la plus grande espèce ?",
+  "acceptees": [
+   "dauphins océaniques",
+   "dauphins",
+   "Delphinidés"
+  ],
+  "preuve": "L'orque, ou épaulard (Orcinus orca), est une espèce de mammifère marin du micro-ordre des cétacés à dents (les Odontocètes), la plus grande de la famille des dauphins océaniques (les Delphinidés).",
+  "sans document": "Je ne connais pas de source qui confirme que l'orque est la plus grande espèce de sa famille. Cependant, selon l'encyclopédie Larousse, les orques appartiennent à",
+  "phrase de preuve": "L'orque est la plus grande espèce de la famille des dauphins océaniques (les Delphinidés).",
+  "RAG": "L'orque est la plus grande espèce de la famille des dauphins océaniques (les Delphinidés)."
+ },
+ "D36": {
+  "question": "Quel est le nom du plus vieux cheval connu ?",
+  "acceptees": [
+   "Old Billy"
+  ],
+  "preuve": "Le plus vieux cheval connu, Old Billy, est mort à 62 ans.",
+  "sans document": "Je ne connais pas de réponse précise au sujet du plus vieux cheval connu.",
+  "phrase de preuve": "Old Billy.",
+  "RAG": "Le nom du plus vieux cheval connu est Old Billy."
+ },
+ "D37": {
+  "question": "Comment appelle-t-on le petit de l'ânesse ?",
+  "acceptees": [
+   "ânon"
+  ],
+  "preuve": "Les femelles, appelées ânesses, mettent bas après douze mois de gestation un petit nommé ânon.",
+  "sans document": "Je ne connais pas la réponse à cette question.",
+  "phrase de preuve": "L'ânon est appelé ânon, mais aussi ânon ou ânon de femelle, selon la source.",
+  "RAG": "L'ânesse porte le nom d'ânesse, et le petit s'appelle l'ânon."
+ },
+ "D38": {
+  "question": "Combien pesait le tigre de Sibérie abattu en 1950 qui détient le record de masse ?",
+  "acceptees": [
+   "384 kg"
+  ],
+  "preuve": "Le record de masse est détenu par un tigre de Sibérie abattu en 1950, qui pesait 384 kg.",
+  "sans document": "Je ne connais pas de tigre de Sibérie qui détient le record de masse et qui a été abattu en 1950. Je n'ai pas trouvé de source fiable qui confirme l'existence",
+  "phrase de preuve": "384 kg, selon la source fournie.",
+  "RAG": "Le tigre de Sibérie abattu en 1950 qui détient le record de masse pesait 384 kg."
+ },
+ "D39": {
+  "question": "Quelle vitesse atteint le léopard lors d'un sprint ?",
+  "acceptees": [
+   "60 km/h"
+  ],
+  "preuve": "Lors d'un sprint, la vitesse du léopard atteint 60 km/h.",
+  "sans document": "Je ne connais pas la vitesse exacte atteinte par un léopard lors d'un sprint.",
+  "phrase de preuve": "La réponse est : 60 km/h.\n\nSource : L'encyclopédie Larousse.",
+  "RAG": "La vitesse du léopard lors d'un sprint est de 60 km/h."
+ },
+ "D40": {
+  "question": "Combien de chromosomes compte le génome du loup ?",
+  "acceptees": [
+   "78"
+  ],
+  "preuve": "Le génome de l'espèce est composé de 78 chromosomes.",
+  "sans document": "Je ne connais pas la réponse précise au nombre de chromosomes dans le génome du loup.",
+  "phrase de preuve": "Je ne connais pas la réponse précise au nombre de chromosomes dans le génome du loup.",
+  "RAG": "D'après la source, le génome du loup compte 78 chromosomes."
+ },
+ "D41": {
+  "question": "Comment s'appelle la femelle du cerf élaphe ?",
+  "acceptees": [
+   "biche"
+  ],
+  "preuve": "La femelle est la biche, le petit est le faon.",
+  "sans document": "Je ne connais pas la réponse à cette question.",
+  "phrase de preuve": "Je ne connais pas la réponse spécifique à la question.",
+  "RAG": "Faon."
+ },
+ "D42": {
+  "question": "Quand est mort Sudan, le dernier mâle du rhinocéros blanc du Nord ?",
+  "acceptees": [
+   "19 mars 2018"
+  ],
+  "preuve": "cottoni, le « Rhinocéros blanc du Nord », est mort le 19 mars 2018.",
+  "sans document": "Je ne connais pas la réponse à cette question.",
+  "phrase de preuve": "Désolé, je n'ai pas trouvé d'information sur un rhinocéros blanc du Nord appelé Sudan. Il est possible que ce soit un animal rare ou non documenté. Si vous avez plus d'inform",
+  "RAG": "Le dernier mâle du rhinocéros blanc du Nord, Sudan, est mort le 19 mars 2018."
+ },
+ "D43": {
+  "question": "Combien pèse environ un éléphant de savane d'Afrique mâle ?",
+  "acceptees": [
+   "6 tonnes"
+  ],
+  "preuve": "Il s'agit du plus grand (en volume, car la girafe est plus grande, en hauteur) des animaux terrestres vivant actuellement, qui mesure en moyenne 4 mètres au garrot et pèse environ 6 tonnes pour le mâle et 4 tonnes pour la femelle.",
+  "sans document": "Selon l'Organisation mondiale de la santé (OMS), un éléphant de savane d'Afrique mâle peut peser environ 4 000 à 7 500 kg. (Source : O",
+  "phrase de preuve": "Selon la source, un éléphant de savane d'Afrique mâle pèse environ 6 tonnes.",
+  "RAG": "6 tonnes."
+ },
+ "D44": {
+  "question": "En quelle année le lapin de garenne a-t-il été introduit en Australie ?",
+  "acceptees": [
+   "1859"
+  ],
+  "preuve": "Les populations sauvages sont communes en Europe, mais en déclin, et l'espèce a été introduite en Australie en 1859 où elle est devenue envahissante.",
+  "sans document": "Je n'ai pas trouvé d'information précise sur l'introduction du lapin de garenne en Australie.",
+  "phrase de preuve": "Je n'ai pas trouvé d'information précise sur l'année d'introduction du lapin de garenne en Australie.",
+  "RAG": "Je n'ai pas trouvé d'information précise sur l'année d'introduction du lapin de garenne en Australie."
+ },
+ "D45": {
+  "question": "Quel est le poids moyen d'un lièvre d'Europe adulte ?",
+  "acceptees": [
+   "3,8 kg"
+  ],
+  "preuve": "son poids moyen (3,8 kg pour l'adulte) est plus élevé que celui d'un lapin de garenne (1,4 kg) ;",
+  "sans document": "Désolé, je n'ai pas trouvé de source précise pour fournir une réponse précise au poids moyen d'un lièvre d'Europe adulte.",
+  "phrase de preuve": "Je ne connais pas la réponse précise au poids moyen d'un lièvre d'Europe adulte.",
+  "RAG": "Le poids moyen d'un lièvre d'Europe adulte est de 3,8 kg."
+ },
+ "D46": {
+  "question": "Quelle masse moyenne a l'écureuil d'Eurasie ?",
+  "acceptees": [
+   "340 grammes"
+  ],
+  "preuve": "L'Écureuil d'Eurasie pèse en moyenne 340 grammes pour une taille (sans la queue) de 18 à 25 cm, plus 16 à 20 cm pour sa queue aussi longue que le corps.",
+  "sans document": "Je ne connais pas la masse moyenne de l'écureuil d'Eurasie.",
+  "phrase de preuve": "340 grammes.",
+  "RAG": "340 grammes."
+ },
+ "D47": {
+  "question": "Jusqu'à quelle fréquence le hérisson d'Europe entend-il les ultrasons ?",
+  "acceptees": [
+   "85 kHz"
+  ],
+  "preuve": "L'ouïe des hérissons d'Europe leur permet d'entendre des ultrasons inaudibles pour les humains, jusqu'à 85 kHz (pour comparaison, les humains n'entendent que jusqu'à 20 kHz, les chiens jusqu'à 45 kHz et les chats jusqu'à 65 kHz).",
+  "sans document": "Je ne trouve pas d'information précise sur la fréquence à laquelle le hérisson d'Europe entend les ultrasons. Si vous avez des informations supplémentaires ou si vous souhaitez une réponse plus détaill",
+  "phrase de preuve": "Jusqu'à 85 kHz.",
+  "RAG": "Jusqu'à 85 kHz."
+ },
+ "D48": {
+  "question": "Combien d'espèces vivantes de cachalots existe-t-il ?",
+  "acceptees": [
+   "trois"
+  ],
+  "preuve": "Ils ne comptent plus que trois espèces vivantes : le grand cachalot, dans le genre Physeter, le cachalot pygmée et le cachalot nain dans le genre Kogia.",
+  "sans document": "Je n'ai pas trouvé de source précise qui indique le nombre exact d'espèces vivantes de cachalots. Cependant, il est généralement accepté qu'il existe une seule espèce de cach",
+  "phrase de preuve": "Il existe 3 espèces vivantes de cachalots : le grand cachalot (Physeter macrocephalus), le cachalot pygmée (Kogia breviceps) et le cachalot",
+  "RAG": "Il existe trois espèces vivantes de cachalots : le grand cachalot, le cachalot pygmée et le cachalot nain."
+ },
+ "D49": {
+  "question": "Quelle est l'envergure de l'aigle royal ?",
+  "acceptees": [
+   "1,8 et 2,34 m"
+  ],
+  "preuve": "Sa taille est variable : il mesure de 66 à 90 cm de longueur, et son envergure est généralement comprise entre 1,8 et 2,34 m.",
+  "sans document": "Je ne connais pas la réponse à cette question.",
+  "phrase de preuve": "Je ne connais pas la réponse précise à cette question.",
+  "RAG": "L'envergure de l'Aigle royal est généralement comprise entre 1,8 et 2,34 m."
+ },
+ "D50": {
+  "question": "Quel poids moyen a un canard colvert mâle ?",
+  "acceptees": [
+   "1,2 kg"
+  ],
+  "preuve": "Le colvert mesure de 50 à 68 cm de long pour un poids moyen de 1,2 kg pour le mâle et 1,1 kg pour la femelle (valeurs extrêmes : 850 et 1 400 g) et une envergure de 75 à 100 cm.",
+  "sans document": "Je ne connais pas la réponse précise au poids moyen d'un canard colvert mâle.",
+  "phrase de preuve": "Le poids moyen d'un canard colvert mâle est de 1,2 kg.",
+  "RAG": "Le poids moyen d'un canard colvert mâle est de 1,2 kg."
+ },
+ "D51": {
+  "question": "De combien la femelle de la chouette hulotte est-elle plus lourde que le mâle ?",
+  "acceptees": [
+   "25 %"
+  ],
+  "preuve": "Cette espèce présente un dimorphisme sexuel, la femelle étant plus grande que le mâle d'environ 5 %, et plus lourde de 25 %.",
+  "sans document": "Je n'ai pas trouvé d'information précise sur la différence de poids entre la femelle et le mâle de la chouette hulotte. Si vous avez des informations supplémentaires ou si vous pouvez me fourn",
+  "phrase de preuve": "La femelle de la chouette hulotte est plus lourde que le mâle de 25 %.",
+  "RAG": "La femelle de la chouette hulotte est plus lourde que le mâle de 25 %."
+ },
+ "D52": {
+  "question": "Comment appelle-t-on la bosse sur le bec du cygne tuberculé ?",
+  "acceptees": [
+   "tubercule"
+  ],
+  "preuve": "Le premier nom de l'animal provient de la bosse qu'il a sur le bec, appelée tubercule, et le second du fait qu'il émet de rares cris plutôt de faible puissance.",
+  "sans document": "Je ne connais pas la réponse à cette question.",
+  "phrase de preuve": "La bosse sur le bec du cygne tuberculé s'appelle un tubercule.",
+  "RAG": "La bosse sur le bec du cygne tuberculé s'appelle une tubercule."
+ },
+ "D53": {
+  "question": "En quelle année le mot chlorophylle a-t-il été composé ?",
+  "acceptees": [
+   "1816"
+  ],
+  "preuve": "Les chlorophylles (mot composé en 1816 à partir du grec ancien χλωρός / khlôrós (« vert ») et φύλλον / phúllon (« feuille ») sont les principaux pigments assimilateurs des végétaux photosynthétiques.",
+  "sans document": "Je n'ai pas trouvé d'information précise sur l'année où le mot \"chlorophylle\" a été composé. Cependant, je peux vous dire que le mot \"chlorophylle\" est dériv",
+  "phrase de preuve": "La réponse est : 1816.",
+  "RAG": "Le mot chlorophylle a été composé en 1816."
+ },
+ "D54": {
+  "question": "Combien d'espèces d'arbres compte la planète, selon les estimations ?",
+  "acceptees": [
+   "60 000 et 100 000"
+  ],
+  "preuve": "Selon les estimations, la planète compte entre 60 000 et 100 000 espèces d'arbres.",
+  "sans document": "Je ne connais pas la réponse précise à cette question.",
+  "phrase de preuve": "Selon les estimations, la planète compte entre 60 000 et 100 000 espèces d'arbres.",
+  "RAG": "Selon les estimations, la planète compte entre 60 000 et 100 000 espèces d'arbres."
+ },
+ "D55": {
+  "question": "Quel botaniste crée la base du système moderne de classification scientifique ?",
+  "acceptees": [
+   "Carl von Linné",
+   "Linné"
+  ],
+  "preuve": "Enfin, Carl von Linné (1707-1778), botaniste du roi de Suède, crée la base du système moderne de classification scientifique et codifie la nomenclature binominale des végétaux et des animaux.",
+  "sans document": "Le botaniste qui a créé la base du système moderne de classification scientifique est Carolus Linnaeus (1707-1778).",
+  "phrase de preuve": "Carl von Linné (1707-1778), botaniste du roi de Suède, crée la base du système moderne de classification scientifique et codifie la nomenclature binominale des végéta",
+  "RAG": "Carl von Linné (1707-1778)."
+ },
+ "D56": {
+  "question": "Quel gène est nécessaire à la mise en place des ovules ?",
+  "acceptees": [
+   "gène D"
+  ],
+  "preuve": "Deux gènes supplémentaires ont été découverts ultérieurement, le gène D nécessaire à la mise en place des ovules et le gène E nécessaire au développement des quatre verticilles (calice, corolle, androcée, gynécée) et des ovules.",
+  "sans document": "Je ne connais pas la réponse à cette question.",
+  "phrase de preuve": "Le gène D est nécessaire à la mise en place des ovules.",
+  "RAG": "Le gène D est nécessaire à la mise en place des ovules."
+ },
+ "D57": {
+  "question": "Vers quelle année le mot sanglier est-il attesté ?",
+  "acceptees": [
+   "1140"
+  ],
+  "preuve": "Le substantif masculin sanglier est attesté vers 1140 sous les formes sengler et senglier.",
+  "sans document": "Je n'ai pas trouvé d'information précise sur l'attestation du mot \"sanglier\" dans une source fiable. Cependant, selon le dictionnaire du français de l'Académie française,",
+  "phrase de preuve": "Le mot \"sanglier\" est attesté vers 1140.",
+  "RAG": "Le mot \"sanglier\" est attesté vers 1140."
+ },
+ "D58": {
+  "question": "Comment appelle-t-on les petites bandes de kangourous roux ?",
+  "acceptees": [
+   "mobs"
+  ],
+  "preuve": "On le trouve dans la plupart des zones sèches de la partie centrale du continent australien où il vit en petites bandes appelées mobs («foules»).",
+  "sans document": "Je ne connais pas de source précise qui indique que les petites bandes de kangourous roux sont appelées \"bandes rouges\". Cependant, selon certaines sources, les petits kangourous roux",
+  "phrase de preuve": "Les petites bandes de kangourous roux sont appelées \"mobs\" (ou \"foules\").",
+  "RAG": "Les petites bandes de kangourous roux sont appelées \"mobs\" (ou \"foules\")."
+ },
+ "D59": {
+  "question": "Quel poids a un rouge-gorge familier ?",
+  "acceptees": [
+   "seize à vingt-deux grammes"
+  ],
+  "preuve": "Le rouge-gorge est légèrement plus petit qu'un moineau, avec une taille de 12,5 à quatorze centimètres et un poids de seize à vingt-deux grammes.",
+  "sans document": "Je ne connais pas la réponse précise au poids d'un rouge-gorge familier.",
+  "phrase de preuve": "Réponse : 16 à 22 grammes.",
+  "RAG": "Le poids d'un rouge-gorge familier est de seize à vingt-deux grammes."
+ },
+ "D60": {
+  "question": "Quel autre nom donne-t-on au grand dauphin ?",
+  "acceptees": [
+   "Souffleur"
+  ],
+  "preuve": "Le Grand dauphin (Tursiops truncatus), appelé également Souffleur ou Dauphin à gros nez, est une espèce de cétacés à dents (odontocète) appartenant à la famille des Delphinidae.",
+  "sans document": "Bonjour !\n\nSelon la source, le grand dauphin est également connu sous le nom de \"baleine noire\" (en anglais : \"black fin whale\" ou \"minke whale\" en anglais, mais le nom",
+  "phrase de preuve": "Selon la source, le grand dauphin est également appelé \"Souffleur\" ou \"Dauphin à gros nez\".",
+  "RAG": "Selon la source, le grand dauphin est également connu sous le nom de Tursiops."
+ },
+ "D61": {
+  "question": "Quelle masse peut atteindre un ours brun ?",
+  "acceptees": [
+   "130 à 700 kg"
+  ],
+  "preuve": "Originaire d'Eurasie et d'Amérique du Nord, c'est un animal de grande taille et à la stature imposante, pouvant atteindre une masse corporelle de 130 à 700 kg.",
+  "sans document": "Je ne connais pas de source précise qui indique la masse maximale d'un ours brun. Cependant, selon l'Union internationale pour la conservation de la nature (IUCN), la masse moyenne d'un",
+  "phrase de preuve": "Selon l'encyclopédie Larousse, un ours brun peut atteindre une masse corporelle de 130 à 700 kg.",
+  "RAG": "Selon la source, un ours brun peut atteindre une masse corporelle de 130 à 700 kg."
+ },
+ "D62": {
+  "question": "À quelle famille appartient la loutre d'Europe ?",
+  "acceptees": [
+   "Mustélidés"
+  ],
+  "preuve": "Lutra lutra, la Loutre, mais plus spécifiquement désignée sous les terminologies de Loutre d'Europe, ou plutôt d'Eurasie, est une espèce de mammifères carnivores de la famille des Mustélidés.",
+  "sans document": "La loutre d'Europe appartient à la famille des Mustelidae.",
+  "phrase de preuve": "La loutre d'Europe appartient à la famille des Mustélidés.",
+  "RAG": "La loutre d'Europe appartient à la famille des Mustélidés."
+ },
+ "D63": {
+  "question": "Combien de kilomètres représente environ une année-lumière ?",
+  "acceptees": [
+   "9 461 milliards"
+  ],
+  "preuve": "Elle est égale à la distance parcourue par la lumière dans le vide pendant une année julienne, soit environ 9 461 milliards de kilomètres, soit encore, en ordre de grandeur, environ 10 billions de kilomètres (1013 kilomètres), 10 pétamètres ou environ 0,3 parsec.",
+  "sans document": "Une année-lumière est la distance que recouvre la lumière en un an, soit environ 9,461 milliards de kilomètres (selon l'encyclopédie Larousse).",
+  "phrase de preuve": "Une année-lumière est égale à environ 9 461 milliards de kilomètres ou 10 billions de kilomètres.",
+  "RAG": "Une année-lumière représente environ 9 461 milliards de kilomètres."
+ },
+ "D66": {
+  "question": "Combien de temps dure en moyenne la rotation de la Terre sur son axe ?",
+  "acceptees": [
+   "23 h 56 min"
+  ],
+  "preuve": "La rotation de la Terre autour de son axe est un mouvement complexe dont la composante principale est une rotation effectuée en moyenne en 23 h 56 min 4,1 s.",
+  "sans document": "La réponse est de 24 heures.",
+  "phrase de preuve": "La réponse est : 23 h 56 min 4,1 s.",
+  "RAG": "La rotation de la Terre sur son axe dure en moyenne 23 h 56 min 4,1 s."
+ },
+ "D67": {
+  "question": "À quelle date le télescope spatial James Webb a-t-il été lancé ?",
+  "acceptees": [
+   "25 décembre 2021"
+  ],
+  "preuve": "Son lancement a lieu le 25 décembre 2021 au centre spatial de Kourou en Guyane française et la première image de qualité scientifique produite par le télescope est publiée en juillet 2022.",
+  "sans document": "Le télescope spatial James Webb a été lancé le 25 décembre 2021.",
+  "phrase de preuve": "Le télescope spatial James Webb a été lancé le 25 décembre 2021.",
+  "RAG": "Le télescope spatial James Webb a été lancé le 25 décembre 2021."
+ },
+ "D68": {
+  "question": "Quelle superficie de terres couvre l'Asie ?",
+  "acceptees": [
+   "43 810 582 km2"
+  ],
+  "preuve": "Avec 43 810 582 km2 de terres et 4,3 milliards d'habitants, l'Asie est le plus grand continent (8,6 % de la surface totale terrestre ou 29,4 % des terres émergées) et le plus peuplé (environ 60 % de la population mondiale).",
+  "sans document": "L'Asie couvre environ 44,579 millions de kilomètres carrés, soit environ 30% de la surface terrestre. (Source : UNESCO)",
+  "phrase de preuve": "43 810 582 km2.",
+  "RAG": "Je n'ai pas trouvé d'information précise sur la superficie de la Terre couverte par l'Asie. Cependant, selon la source fournie, l'Asie est le plus grand continent, mais son"
+ },
+ "D69": {
+  "question": "Quelle est la population de l'Europe, dans son acception la plus commune ?",
+  "acceptees": [
+   "743 millions"
+  ],
+  "preuve": "Dans son acception la plus commune, le continent européen couvre une superficie d'environ 10 180 000 km2 et a une population d'environ 743 millions d'habitants : les Européens.",
+  "sans document": "D'après l'Organisation des Nations Unies (ONU), la population de l'Europe est estimée à environ 747 millions d'habitants en 2020 (source : ONU, \"World Population Pros",
+  "phrase de preuve": "La population de l'Europe, dans son acception la plus commune, est d'environ 743 millions d'habitants, selon la source fournie.",
+  "RAG": "La population de l'Europe, dans son acception la plus commune, est d'environ 743 millions d'habitants."
+ },
+ "D70": {
+  "question": "Quelle est la profondeur moyenne des océans ?",
+  "acceptees": [
+   "3 682 mètres"
+  ],
+  "preuve": "Avec une profondeur moyenne de 3 682 mètres, les océans représentent 96 % du volume biosphérique.",
+  "sans document": "Je ne connais pas la réponse précise à cette question.",
+  "phrase de preuve": "La profondeur moyenne des océans est de 3 682 mètres.",
+  "RAG": "La profondeur moyenne des océans est de 3 682 mètres."
+ },
+ "D71": {
+  "question": "Quelle part de sa surface la Terre recouvre-t-elle d'eau liquide ?",
+  "acceptees": [
+   "71 %"
+  ],
+  "preuve": "La Terre, dotée d'une épaisse atmosphère et recouverte à 71 % de sa surface d'eau liquide, est la seule planète du Système solaire à abriter la vie et une espèce pensante qui agit sur son évolution.",
+  "sans document": "Selon l'Organisation météorologique mondiale (OMM), environ 71% de la surface de la Terre est recouvert d'eau liquide. (Source : OMM, \"Terre et oc",
+  "phrase de preuve": "La Terre recouvre environ 71 % de sa surface d'eau liquide.",
+  "RAG": "D'après la source fournie, il n'est pas précisé quelle part de sa surface la Terre recouvre d'eau liquide. Cependant, on sait que l'eau liquide est très abondante"
+ },
+ "D72": {
+  "question": "Quel pourcentage des étoiles de notre galaxie finiront en naines blanches ?",
+  "acceptees": [
+   "96 %"
+  ],
+  "preuve": "Début 2009, le projet Research Consortium on Nearby Stars dénombre huit naines blanches dans les cent systèmes stellaires les plus proches du Système solaire, mais étant donné la rareté des étoiles de grande masse, elles représentent le destin de 96 % des étoiles de notre galaxie.",
+  "sans document": "Je ne connais pas la réponse précise à cette question.",
+  "phrase de preuve": "Selon la source, 96 % des étoiles de notre galaxie finiront en naines blanches.",
+  "RAG": "Selon la source, 96 % des étoiles de notre galaxie finiront en naines blanches."
+ },
+ "D74": {
+  "question": "En quelle année a été observée la dernière supernova de la galaxie d'Andromède ?",
+  "acceptees": [
+   "1885"
+  ],
+  "preuve": "Les écrits plus anciens parlant de l'observation de supernovas utilisent le terme de « nova » : c'est, par exemple, le cas des rapports d'observation de la dernière supernova observée, en 1885 dans la galaxie d'Andromède, SN 1885A (voir les références dans l'article correspondant).",
+  "sans document": "Je ne connais pas d'information précise sur la dernière supernova observée dans la galaxie d'Andromède.",
+  "phrase de preuve": "La dernière supernova de la galaxie d'Andromède a été observée en 1885.",
+  "RAG": "La dernière supernova de la galaxie d'Andromède a été observée en 1885."
+ },
+ "D75": {
+  "question": "Quel astronome élabore en 1750 un modèle de la Galaxie ?",
+  "acceptees": [
+   "Thomas Wright"
+  ],
+  "preuve": "L'astronome Thomas Wright élabore, en 1750, un modèle de la Galaxie, qui est repris par le philosophe Emmanuel Kant, lequel avance que les nébuleuses observées dans le ciel sont des « univers-îles ».",
+  "sans document": "Je ne connais pas d'astronome qui élabore un modèle de la Galaxie en 1750.",
+  "phrase de preuve": "Thomas Wright.",
+  "RAG": "Thomas Wright."
+ },
+ "D76": {
+  "question": "Entre les orbites de quelles planètes se trouve la ceinture d'astéroïdes ?",
+  "acceptees": [
+   "Mars et de Jupiter"
+  ],
+  "preuve": "La ceinture principale d'astéroïdes (parfois simplement ceinture d'astéroïdes ou ceinture principale) est une formation du système solaire située entre les orbites de Mars et de Jupiter.",
+  "sans document": "La ceinture d'astéroïdes se trouve entre les orbites de Mars et de Jupiter.",
+  "phrase de preuve": "La ceinture d'astéroïdes se trouve entre les orbites de Mars et de Jupiter.",
+  "RAG": "La ceinture d'astéroïdes se trouve entre les orbites de Mars et de Jupiter."
+ },
+ "D77": {
+  "question": "Quel diamètre avait le télescope de l'observatoire du Mont Wilson ?",
+  "acceptees": [
+   "2,53 m"
+  ],
+  "preuve": "Le pionnier fut le télescope de 2,53 m de diamètre de l'observatoire du Mont Wilson, en Californie : demeuré célèbre pour avoir servi dans les années 1920 aux travaux de l'astronome américain Edwin Hubble, son utilisation cessa progressivement de 1985 à 1992 sous l'effet de pressions financières.",
+  "sans document": "Je n'ai pas trouvé d'information précise sur le diamètre du télescope de l'observatoire du Mont Wilson.",
+  "phrase de preuve": "Le télescope de l'observatoire du Mont Wilson avait un diamètre de 2,53 m.",
+  "RAG": "Le télescope de l'observatoire du Mont Wilson avait un diamètre de 2,53 m."
+ },
+ "D78": {
+  "question": "Quelle est la vitesse de la lumière dans le vide ?",
+  "acceptees": [
+   "299 792 458 mètres par seconde"
+  ],
+  "preuve": "c, la vitesse de la lumière dans le vide, égale à 299 792 458 mètres par seconde ;",
+  "sans document": "La vitesse de la lumière dans le vide est constante et égale à 299 792 458 mètres par seconde (m/s), selon la théorie de la relativité restreinte d'Albert Einstein",
+  "phrase de preuve": "La vitesse de la lumière dans le vide est de 299 792 458 mètres par seconde, selon la source donnée.",
+  "RAG": "La vitesse de la lumière dans le vide est de 299 792 458 mètres par seconde."
+ },
+ "C01": {
+  "question": "Combien de temps peut durer au maximum la totalité d'une éclipse lunaire ?",
+  "acceptees": [
+   "107 minutes"
+  ],
+  "preuve": "La vitesse de la Lune à travers l'ombre est de l'ordre de 1 kilomètre par seconde, et la totalité peut durer jusqu'à près de 107 minutes (un peu plus de 1 h 45).",
+  "sans document": "Je ne connais pas de limite précise pour la durée d'une éclipse lunaire, car elle peut varier en fonction de plusieurs facteurs tels que la position de la Terre, de la Lune et du",
+  "phrase de preuve": "La totalité d'une éclipse lunaire peut durer jusqu'à 107 minutes, soit environ 1 heure et 45 minutes.",
+  "RAG": "Je n'ai pas trouvé d'information précise sur le temps maximum de durée de la totalité d'une éclipse lunaire. Cependant, selon l'Union astronomique internationale (UAI), la durée"
+ },
+ "C02": {
+  "question": "Quelle petite lune orbite autour de l'astéroïde (243) Ida ?",
+  "acceptees": [
+   "Dactyle"
+  ],
+  "preuve": "Au début des années 1990, la découverte de la petite lune Dactyle orbitant autour de (243) Ida a confirmé que les astéroïdes peuvent également posséder des satellites naturels.",
+  "sans document": "Désolé, je n'ai pas trouvé d'information précise sur une petite lune de l'astéroïde (243) Ida.",
+  "phrase de preuve": "Dactyle.",
+  "RAG": "Dactyle."
+ },
+ "C03": {
+  "question": "En quelle année le Conseil privé a-t-il réuni tous ses membres pour la dernière fois ?",
+  "acceptees": [
+   "1981"
+  ],
+  "preuve": "Ainsi, la dernière fois que le Conseil privé a réuni tous ses membres fut en 1981 afin de consentir officiellement au mariage royal du prince Charles, prince de Galles, et de Lady Diana Spencer.",
+  "sans document": "Je ne connais pas d'information précise sur l'année où le Conseil privé a réuni tous ses membres pour la dernière fois.",
+  "phrase de preuve": "1981.",
+  "RAG": "1981."
+ },
+ "C04": {
+  "question": "Combien d'étamines ont les fleurs du pêcher ?",
+  "acceptees": [
+   "vingt à vingt-cinq"
+  ],
+  "preuve": "Elles sont hermaphrodites, à cinq pétales, vingt à vingt-cinq étamines et un style.",
+  "sans document": "Je ne connais pas la réponse à cette question.",
+  "phrase de preuve": "Je n'ai pas trouvé d'information précise sur le nombre d'étamines des fleurs du pêcher.",
+  "RAG": "Je n'ai pas trouvé d'information sur les fleurs du pêcher (Puccinia horrida) en ce qui concerne leur structure réproductive. La question ne correspond pas à la source fournie."
+ },
+ "C05": {
+  "question": "Depuis quelle date la lentille Verte du Puy bénéficie-t-elle d'une appellation d'origine contrôlée ?",
+  "acceptees": [
+   "7 août 1996"
+  ],
+  "preuve": "En France, la lentille Verte du Puy, cultivée exclusivement dans la Haute-Loire sur environ 5 000 ha, bénéficie d'une appellation d'origine contrôlée depuis le 7 août 1996.",
+  "sans document": "Je ne trouve pas d'information sur une \"lentille Verte du Puy\" bénéficiant d'une appellation d'origine contrôlée. Cependant, je trouve des informations sur la \"l",
+  "phrase de preuve": "La lentille Verte du Puy bénéficie d'une appellation d'origine contrôlée depuis le 7 août 1996.",
+  "RAG": "La lentille Verte du Puy bénéficie d'une appellation d'origine contrôlée depuis le 7 août 1996."
+ },
+ "C06": {
+  "question": "Combien de fois Pelé a-t-il gagné la Coupe du monde ?",
+  "acceptees": [
+   "trois fois"
+  ],
+  "preuve": "Le Brésil compte une multitude de footballeurs mondialement reconnus à travers le monde, comme Pelé, seul joueur de l'histoire à avoir gagné la Coupe du monde trois fois (entre 1958 et 1970), et généralement considéré, de l'avis unanime, comme le ou l'un des plus grands joueurs de tous les temps.",
+  "sans document": "Pelé a gagné la Coupe du monde de football une seule fois, en 1958, lors de la Coupe du monde de football de 1958 qui s'est tenue au Brésil.",
+  "phrase de preuve": "Selon la source, Pelé a gagné la Coupe du monde trois fois : en 1958, 1962 et 1970.",
+  "RAG": "3 fois (entre 1958 et 1970)."
+ },
+ "C07": {
+  "question": "En quelle année l'océan Austral a-t-il été retiré de la liste des limites des océans ?",
+  "acceptees": [
+   "1953"
+  ],
+  "preuve": "L'océan Austral existait depuis 1928, mais a été retiré de la liste des limites des océans et des mers en 1953.",
+  "sans document": "Je n'ai pas trouvé d'information précise sur l'année où l'océan Austral a été retiré de la liste des limites des océans.",
+  "phrase de preuve": "1953.",
+  "RAG": "1953."
+ },
+ "C08": {
+  "question": "Qui a décrit le poirier commun en 1753 ?",
+  "acceptees": [
+   "Carl Linné"
+  ],
+  "preuve": "L'espèce a été décrite par Carl Linné en 1753 dans Species plantarum.",
+  "sans document": "Je ne connais pas d'information précise sur qui a décrit le poirier commun en 1753.",
+  "phrase de preuve": "Carl Linné.",
+  "RAG": "Je n'ai pas trouvé d'information sur qui a décrit le poirier commun en 1753."
+ },
+ "C09": {
+  "question": "Quelle est la température moyenne de l'Afrique neuf mois sur douze ?",
+  "acceptees": [
+   "supérieure à 21 °C"
+  ],
+  "preuve": "Traversée presque en son milieu par l'équateur et comprise pour une majeure partie entre les deux tropiques, l'Afrique est un continent chaud, avec une température moyenne supérieure à 21 °C neuf mois sur douze ; l'intensité du rayonnement solaire y est constamment forte.",
+  "sans document": "Je ne connais pas la température moyenne de l'Afrique pour neuf mois sur douze.",
+  "phrase de preuve": "La température moyenne de l'Afrique neuf mois sur douze est supérieure à 21 °C.",
+  "RAG": "La température moyenne de l'Afrique neuf mois sur douze est supérieure à 21 °C."
+ },
+ "C10": {
+  "question": "Quelle est la hauteur du jaguar au garrot ?",
+  "acceptees": [
+   "68 à 76 cm"
+  ],
+  "preuve": "L'animal fait environ 68 à 76 cm de hauteur au garrot.",
+  "sans document": "Désolé, je n'ai pas trouvé de source précise pour la hauteur du jaguar au garrot. Si vous avez besoin d'informations précises, je vous recommande de consulter une source fiable t",
+  "phrase de preuve": "Je ne connais pas la hauteur du jaguar au garrot.",
+  "RAG": "La hauteur du jaguar au garrot est de 68 à 76 cm."
+ },
+ "C11": {
+  "question": "Quel affluent aux eaux noires rencontre le rio Solimões ?",
+  "acceptees": [
+   "rio Negro"
+  ],
+  "preuve": "Le confluent du rio Solimões (aux eaux boueuses) et du rio Negro (aux eaux noires) est remarquable au point que le fleuve prenne définitivement le nom d'Amazone à cet endroit précis.",
+  "sans document": "Je ne connais pas la réponse à cette question.",
+  "phrase de preuve": "Le rio Negro.",
+  "RAG": "Le rio Negro."
+ },
+ "C12": {
+  "question": "Quelle était l'inflation globale en juin 2023 ?",
+  "acceptees": [
+   "11,3 %"
+  ],
+  "preuve": "Les pressions inflationnistes se sont intensifiées, l'inflation globale passant de 6,9 % en juin 2022 à 11,3 % en juin 2023.",
+  "sans document": "Je ne suis pas en mesure de fournir une réponse précise à cette question car je n'ai pas accès à des données en temps réel ou à des informations spécifiques sur l'inflation globale en juin 2023",
+  "phrase de preuve": "L'inflation globale en juin 2023 était de 11,3 %.",
+  "RAG": "L'inflation globale en juin 2023 était de 11,3 %."
+ },
+ "C13": {
+  "question": "Quelle sonde est la seule à avoir exploré des objets transneptuniens ?",
+  "acceptees": [
+   "New Horizons"
+  ],
+  "preuve": "La sonde New Horizons est la première et à ce jour (2025) la seule à avoir exploré des objets transneptuniens (surlignés en jaune dans le tableau).",
+  "sans document": "Je ne connais pas de sonde qui ait exploré des objets transneptuniens.",
+  "phrase de preuve": "La sonde New Horizons.",
+  "RAG": "La sonde New Horizons."
+ },
+ "C14": {
+  "question": "Quelle entreprise a racheté le constructeur tchèque Skoda ?",
+  "acceptees": [
+   "Volkswagen"
+  ],
+  "preuve": "Des entreprises allemandes ont aussi absorbé des entreprises locales comme Volkswagen qui a racheté le constructeur tchèque Skoda.",
+  "sans document": "Volkswagen.",
+  "phrase de preuve": "Volkswagen.",
+  "RAG": "Volkswagen."
+ },
+ "C15": {
+  "question": "En quelle année Paul Verlaine s'est-il installé à Londres ?",
+  "acceptees": [
+   "1875"
+  ],
+  "preuve": "Le poète Paul Verlaine s'y installa en 1875 durant deux ans et y séjourna à plusieurs reprises.",
+  "sans document": "Je ne connais pas d'information précise sur l'année où Paul Verlaine s'est installé à Londres.",
+  "phrase de preuve": "Je ne connais pas d'information précise sur l'année exacte de l'installation de Paul Verlaine à Londres.",
+  "RAG": "1875."
+ },
+ "C16": {
+  "question": "À quelle température chauffer l'eau pour dégrader la cuticule des graines dures ?",
+  "acceptees": [
+   "80 °C"
+  ],
+  "preuve": "On peut provoquer une dégradation de la cuticule des graines dures en faisant chauffer de l'eau jusqu'à apparition des premières bulles (80 °C) puis en versant l'eau chaude sur les graines placées dans un autre récipient (afin de ne pas trop chauffer les graines par le contact avec le fond de la casserole chaude), laisser tremper 6 à 24 heures avant de semer dans un substrat léger (sable + terre + terreau).",
+  "sans document": "Je ne connais pas de source précise qui indique une température spécifique pour dégrader la cuticule des graines dures. Cependant, selon certaines sources, la chaleur peut être utilisée",
+  "phrase de preuve": "80 °C.",
+  "RAG": "D'après la source fournie, il n'est pas spécifié à quelle température exactement chauffer l'eau pour dégrader la cuticule des graines dures. Cependant, il est mentionné"
+ },
+ "C17": {
+  "question": "Quelle longueur mesurent les aiguilles de l'épicéa commun ?",
+  "acceptees": [
+   "entre 15 et 25 mm"
+  ],
+  "preuve": "De couleur vert foncé sur toutes les faces, elles mesurent entre 15 et 25 mm de longueur.",
+  "sans document": "Je ne connais pas la longueur spécifique des aiguilles de l'épicéa commun.",
+  "phrase de preuve": "Je ne connais pas la réponse à cette question.",
+  "RAG": "15 à 25 mm."
+ },
+ "C18": {
+  "question": "Dans combien de temps le Soleil s'éteindra-t-il ?",
+  "acceptees": [
+   "5 à 7 milliards d'années"
+  ],
+  "preuve": "Le Soleil, par exemple, s'éteindra dans 5 à 7 milliards d'années, lorsqu'il aura consumé tout son combustible.",
+  "sans document": "Je ne peux pas vous donner une réponse précise sur le temps de vie du Soleil, car il est difficile de prédire avec certitude sa fin. Cependant, selon les scientifiques, le Soleil a déjà",
+  "phrase de preuve": "D'après la source citée, le Soleil s'éteindra dans 5 à 7 milliards d'années.",
+  "RAG": "Le Soleil s'éteindra dans 5 à 7 milliards d'années."
+ },
+ "C19": {
+  "question": "Comment s'appellent les résidus de l'évolution des étoiles de faible masse ?",
+  "acceptees": [
+   "naines blanches"
+  ],
+  "preuve": "Les naines blanches sont les résidus de l'évolution des étoiles de faible masse (entre ~0,8 et 5 à 8 masses solaires).",
+  "sans document": "Je ne connais pas de réponse précise à cette question.",
+  "phrase de preuve": "Les résidus de l'évolution des étoiles de faible masse s'appellent des naines blanches.",
+  "RAG": "Les résidus de l'évolution des étoiles de faible masse s'appellent des naines blanches."
+ },
+ "C20": {
+  "question": "Combien d'hectares la viticulture occupe-t-elle dans le monde ?",
+  "acceptees": [
+   "environ 8 millions"
+  ],
+  "preuve": "La viticulture occupe environ 8 millions d'hectares dans le monde et produit près de 300 millions d'hectolitres de vin.",
+  "sans document": "D'après l'Organisation internationale de la viticulture et de la vinification (OIV), la viticulture occupe environ 4,8 millions d'hectares dans le monde. (Source : OIV",
+  "phrase de preuve": "8 millions d'hectares.",
+  "RAG": "La viticulture occupe environ 8 millions d'hectares dans le monde."
+ }
+}

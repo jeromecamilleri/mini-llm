@@ -1,0 +1,18 @@
+ÉTAPE 1 — lecture des réussites par question
+   à trous : logs/08_rag_wikipedia/rag_06_reussites_lecture_n2500.json
+      PIAF : logs/08_rag_wikipedia/rag_06_reussites_lecture_piaf_n2500.json
+
+ÉTAPE 2 — réussites sur 88 questions
+                sans document     phrase de preuve              RAG
+     à trous       0/88 (0%-4%)      7/88 (4%-16%)      8/88 (5%-17%)
+        PIAF       0/88 (0%-4%)     10/88 (6%-20%)      6/88 (3%-14%)
+
+ÉTAPE 3 — test des signes : à trous -> PIAF
+   phrase de preuve : 6 gagnées, 3 perdues, p = 0.508
+      gagnées : D13, D23, D44, D48, D50, D74 ; perdues : C08, D04, D30
+                RAG : 3 gagnées, 5 perdues, p = 0.727
+      gagnées : D48, D62, D74 ; perdues : D02, D08, D11, D13, D26
+
+ÉTAPE 4 — décision
+  PIAF : 10/88 ; à trous : 7/88 ; p = 0.508
+  « PIAF est meilleur » : NON, non démontré

@@ -1,0 +1,45 @@
+ÉTAPE 1 — OUVERTURE UNIQUE du test fermé
+  40 questions de test : 30 répondables, 10 sans réponse.
+
+ÉTAPE 2 — recherche BM25 sur le test (preuve annotée)
+  preuve annotée @1  : 10/30 (19%-51%)
+  preuve annotée @3  : 14/30 (30%-64%)
+  preuve annotée @10 : 21/30 (52%-83%)
+  Référence développement : 34/73, 47/73, 59/73 aux rangs 1, 3, 10.
+
+ÉTAPE 3 — construire les contextes
+  Phrase de preuve introuvable ou trop longue (exclues de l'oracle) : T07, T21, T22.
+
+ÉTAPE 4 — générer (glouton, 24 tokens)
+  base / sans document : fait
+  base / RAG : fait
+  ajusté / sans document : fait
+  ajusté / RAG : fait
+  ajusté / phrase de preuve : fait
+
+ÉTAPE 5 — résultats sur les 30 questions répondables
+                     situation     1re ligne (principale)        24 tokens   « ne sais pas » à tort
+          base / sans document      0/30 (-0%-11%)        0/30              6
+                    base / RAG      0/30 (-0%-11%)        0/30              0
+        ajusté / sans document      0/30 (-0%-11%)        0/30             13
+                  ajusté / RAG      2/30 (2%-21%)        2/30             14
+     ajusté / phrase de preuve      5/27 (8%-37%)        5/27              5
+
+ÉTAPE 6 — questions sans réponse : le modèle s'abstient-il ? (« Je ne sais pas » en première ligne)
+          base / sans document : 1/10
+                    base / RAG : 1/10
+        ajusté / sans document : 7/10
+                  ajusté / RAG : 5/10
+
+ÉTAPE 7 — tests des signes (mesure principale)
+  base / sans document -> base / RAG : 0 gagnées, 0 perdues, p = 1.000
+  ajusté / sans document -> ajusté / RAG : 2 gagnées, 0 perdues, p = 0.500
+  base / RAG -> ajusté / RAG : 2 gagnées, 0 perdues, p = 0.500
+
+ÉTAPE 8 — décision (règles du docstring)
+  ajusté + RAG : 2/30 ; ajusté sans document : 0/30 ; p = 0.500
+  Verdict : Wikipédia aide un peu, NON DÉMONTRÉ.
+  Développement : ajusté + RAG 6/88 (24 tokens) ; test (24 tokens) : 2/30.
+
+  Sorties complètes : logs/08_rag_wikipedia/rag_09_sorties_test.json
+  Le test est maintenant ouvert : aucun réglage ne doit plus être fait à partir de lui.

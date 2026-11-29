@@ -1,0 +1,28 @@
+ÉTAPE 1 — recherche et référence (phrases_3)
+  93 questions (test fermé non évalué) ; T_max = 256.
+  Référence : 56/93 (attendu : 56).
+
+ÉTAPE 2 — essai A : apostrophe simple (cible : D12, D21, D22, D25, D69, D77, C19)
+  A: 62/93 = 67% (57%-75%) ; 6 gagnées, 0 perdues, p = 0.031
+    gagnées : ['D21', 'D22', 'D25', 'D69', 'D77', 'C19']
+    perdues : aucune
+    décision selon les règles : RETENU (démontré)
+    cibles récupérées : ['D21', 'D22', 'D25', 'D69', 'D77', 'C19'] ; non récupérées : ['D12']
+
+ÉTAPE 3 — essai B : à score égal, la phrase la plus courte d'abord (cible : D13, D41, D47, C04)
+  B: 57/93 = 61% (51%-71%) ; 1 gagnées, 0 perdues, p = 1.000
+    gagnées : ['D41']
+    perdues : aucune
+    décision selon les règles : RETENU PAR CHOIX (gratuit, non démontré ; à confirmer sur le test fermé)
+    cibles récupérées : ['D41'] ; non récupérées : ['D13', 'D47', 'C04']
+
+ÉTAPE 4 — synthèse
+                preuves  gagnées  perdues
+     référence    56/93                  
+             A    62/93        6        0  retenu
+             B    57/93        1        0  retenu
+         A + B    63/93        8        1  mesurée seulement parce que A et B sont retenus
+    gagnées : ['D12', 'D21', 'D22', 'D25', 'D41', 'D69', 'D77', 'C19']
+    perdues : ['D61']
+  Combinaison gardée (règle : au moins 62/93).
+  Rappel : essais conçus d'après les 13 pertes de ces 93 questions ; le test fermé n'a pas été ouvert.

@@ -156,10 +156,10 @@ Conséquences pour l'évaluation :
 
 ### 6.3 Protocole
 
-- **Mêmes 512 grilles de test** que pour A (`logs/sudoku_test_ids.csv`), **mêmes checkpoints** (10 canaux ; un checkpoint à 19 canaux est refusé), même noyau de graines.
+- **Mêmes 512 grilles de test** que pour A (`logs/07_sudoku_rl/sudoku_test_ids.csv`), **mêmes checkpoints** (10 canaux ; un checkpoint à 19 canaux est refusé), même noyau de graines.
 - **Deux modes de jeu**, rapportés séparément : tirage selon les probabilités, et argmax (propriété 5).
 - Résultats **grille par grille et par graine**, comme pour A. Plusieurs tirages sur une même grille ne sont pas des grilles indépendantes ; l'incertitude entre entraînements (4 graines au minimum) est rapportée séparément de l'incertitude de tirage.
-- **Fichiers de sortie séparés** de ceux de A (par exemple `logs/sudoku_reference_B_*`), jamais fusionnés.
+- **Fichiers de sortie séparés** de ceux de A (par exemple `logs/07_sudoku_rl/sudoku_reference_B_*`), jamais fusionnés.
 - Pour un succès, une incertitude binomiale sur 512 grilles s'ajoute à l'écart entre entraînements ; ne pas en tirer d'effet sans les deux.
 - Les nombres de A (coups faux, répétitions) n'ont **pas d'équivalent** dans B et ne doivent pas être comparés à ceux de B.
 

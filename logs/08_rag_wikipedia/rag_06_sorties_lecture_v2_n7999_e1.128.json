@@ -1,0 +1,899 @@
+{
+ "D02": {
+  "question": "Quel gaz les plantes absorbent-elles pendant la photosynthèse ?",
+  "acceptees": [
+   "dioxyde de carbone",
+   "CO2"
+  ],
+  "preuve": "La photosynthèse (du grec φῶς phōs « lumière » et σύνθεσις sýnthesis « combinaison ») est le processus bioénergétique qui permet à des organismes de biosynthétiser de la matière organique en utilisant l'énergie lumineuse, l'eau et le dioxyde de carbone.",
+  "sans document": " Je ne sais pas.\nRépondes\nRépondes\nRépondes\nRépond",
+  "phrase de preuve": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "RAG": " CO2\nL'ADN\nL'ADN\nL'ADN\nL'"
+ },
+ "D03": {
+  "question": "Quelle est l'altitude officielle du plus haut sommet des Alpes ?",
+  "acceptees": [
+   "4 807",
+   "4 805"
+  ],
+  "preuve": "Avec une altitude de 4 807 mètres, il est le plus haut sommet d'Europe occidentale et de l'Union européenne ainsi que le sixième sur le plan continental en prenant en compte les montagnes du Caucase, dont l'Elbrouz (5 643 mètres) est le plus haut sommet.",
+  "sans document": " Alpes\nC'est\nC'est\nC'est\nC'est\nC'est\nC",
+  "phrase de preuve": " Je ne sais pas.\nCaucase\nL'Elbançz\nCaucase\n",
+  "RAG": " 1863\nL'Elbanç\nL'Elbeu\nLa Russie\nL"
+ },
+ "D04": {
+  "question": "De quelle région du globe l'ours polaire est-il originaire ?",
+  "acceptees": [
+   "Arctique"
+  ],
+  "preuve": "Il est originaire de l'Arctique et des zones subarctiques environnantes.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Arctique\nL'Arctique\nL'Arctique\nL'Arctique\nL'",
+  "RAG": " Je ne sais pas.\nSitka\nSitka\nSitka\nSitka\nSit"
+ },
+ "D05": {
+  "question": "Comment appelle-t-on les colonies de fourmis ?",
+  "acceptees": [
+   "fourmilière",
+   "fourmilières"
+  ],
+  "preuve": "Ce sont des animaux eusociaux qui forment des colonies appelées fourmilières, comportant de quelques dizaines d'individus à plusieurs millions et parfois extrêmement complexes.",
+  "sans document": " Je ne sais pas.\nRéponds\nRéponds\nRéponds\nRépond",
+  "phrase de preuve": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "RAG": " Je ne sais pas.\nSource\nC'est\nSource\nC'est\nSour"
+ },
+ "D06": {
+  "question": "Quelle altitude atteint le plus haut sommet du monde ?",
+  "acceptees": [
+   "8 849",
+   "8 848"
+  ],
+  "preuve": "Son altitude est établie à 8 849 mètres.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 849\nSource\nC'est\nC'est\nC'est\nC'est\n",
+  "RAG": " Je ne sais pas.\nSource\nL'Elbanç\nL'Elbeu\n"
+ },
+ "D07": {
+  "question": "Quels animaux assurent la majorité de la pollinisation des plantes à fleurs ?",
+  "acceptees": [
+   "insectes"
+  ],
+  "preuve": "La reproduction de plus de 90 % des espèces mondiales des Angiospermes dépend des animaux pollinisateurs (zoogamie) et de près de 80 % par des insectes (entomogamie).",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 50\nCes\nSource\nCes\nCes\nCes\nCes\nCes",
+  "RAG": " Je ne sais pas.\nC'est\nSeul\nC'est\nSeul\nC'"
+ },
+ "D08": {
+  "question": "Quels astres provoquent les marées ?",
+  "acceptees": [
+   "Lune et Soleil",
+   "Lune",
+   "Soleil"
+  ],
+  "preuve": "La marée ou marée océanique est la variation de la hauteur du niveau des mers et des océans, causée par la combinaison des forces gravitationnelles dues à la Lune et au Soleil et des forces d'inertie dues à la révolution de la Terre autour du centre de masse du couple Terre-Lune et de celui du couple Terre-Soleil, le tout conjugué à la rotation de la Terre sur son axe.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Terre-Soleil\nSoleil\nSoleil\nSoleil\nSoleil\nSole",
+  "RAG": " Lune\nLune\nLune\nLune\nLune\nLune\nLune\nLune\n"
+ },
+ "D09": {
+  "question": "Quel produit alimentaire majeur extrait-on des olives ?",
+  "acceptees": [
+   "huile d'olive",
+   "huile"
+  ],
+  "preuve": "europaea) est un arbre fruitier qui produit les olives, un fruit consommé sous diverses formes et dont on extrait une des principales huiles alimentaires, l'huile d'olive.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "RAG": " Je ne sais pas.\nSeuil\nSeuil\nSeuil\nSeuil\nSeu"
+ },
+ "D10": {
+  "question": "De quelles feuilles le koala se nourrit-il presque exclusivement ?",
+  "acceptees": [
+   "eucalyptus"
+  ],
+  "preuve": "Le koala est étroitement lié à l'eucalyptus ou gommier, dont il ne mange que les feuilles de certaines espèces.",
+  "sans document": " Je ne sais pas.\nRépondre\nRépondre\nRépondre\nRépond",
+  "phrase de preuve": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "RAG": " Cygne\nSeuil\nSeuil\nSeuil\nSeuil\nSeuil\n"
+ },
+ "D11": {
+  "question": "Dans quelle mer la Seine se jette-t-elle ?",
+  "acceptees": [
+   "Manche"
+  ],
+  "preuve": "La Seine se jette dans la Manche entre Le Havre et Honfleur.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Manche\nC'est Musse\nC'est Musse\nC'est Musse\nC'est",
+  "RAG": " Méditerranée\nSaint-Nord\nSaint-Nord\nSaint-Nord\n"
+ },
+ "D12": {
+  "question": "Dans quelle région du monde la pomme de terre cultivée est-elle native ?",
+  "acceptees": [
+   "Andes",
+   "Amérique du Sud"
+  ],
+  "preuve": "La sous-espèce andigenum est native des Andes péruviennes et se distribue de la Colombie jusqu'au nord-ouest de l'Argentine.",
+  "sans document": " Je ne sais pas.\nRépondre\nRépondre\nRépondre\nRépond",
+  "phrase de preuve": " Je ne sais pas.\nC'est\nSource\nC'est\nSource\nC'",
+  "RAG": " Je ne sais pas.\nSource\nC'est ainsi\nC'est\nC'est\nC"
+ },
+ "D13": {
+  "question": "Quel canal permet de relier la mer Rouge à la Méditerranée ?",
+  "acceptees": [
+   "Suez"
+  ],
+  "preuve": "C'est une mer d'une grande importance stratégique et commerciale qui permet aux navigateurs en provenance de la mer Méditerranée et à destination de l'océan Indien (ou vice-versa) d'éviter le contournement de l'Afrique par le cap de Bonne Espérance en passant par le canal de Suez au nord-ouest.",
+  "sans document": " Méditerranée\nRouge\nMéditerranée\nMéditerranée\nMéd",
+  "phrase de preuve": " Bonne Espérance\nSuez\nSuez\nSuez\nSuez\nS",
+  "RAG": " Méditerranée\nLa Méditerranée\nLa Méditerranée\nLa Méditer"
+ },
+ "D15": {
+  "question": "Sur quel continent vivent les manchots empereurs ?",
+  "acceptees": [
+   "Antarctique"
+  ],
+  "preuve": "Le Manchot empereur (Aptenodytes forsteri) est une espèce d'oiseaux de la famille des Spheniscidae endémique de l'Antarctique, et le plus grand et le plus lourd de tous les manchots.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Je ne sais pas.\nApollon\nSphenish\nSphenish\nS",
+  "RAG": " Je ne sais pas.\nSource\nConvention\nConvention\nConvention\nCon"
+ },
+ "D21": {
+  "question": "De quel petit crustacé la baleine bleue se nourrit-elle surtout ?",
+  "acceptees": [
+   "krill"
+  ],
+  "preuve": "Comme les autres baleines, la baleine bleue se nourrit essentiellement d'un petit crustacé, le krill, de planctons mais également de petits poissons et parfois de calmars.",
+  "sans document": " Je ne sais pas.\nRépondre\nRépondre\nRépondre\nRépond",
+  "phrase de preuve": " Je ne sais pas.\nSource\nC'est\nSource\nC'est\nSour",
+  "RAG": " Dolittle\nSeul\nSeul\nSeul\nSeul\nSeu"
+ },
+ "D22": {
+  "question": "Qui a proposé le concept du Big Bang en 1927 ?",
+  "acceptees": [
+   "Georges Lemaître",
+   "Lemaître"
+  ],
+  "preuve": "Le concept du Big Bang a été proposé en 1927 par l'astrophysicien et chanoine catholique belge Georges Lemaître, qui décrivait dans les grandes lignes l'expansion de l'Univers, avant que celle-ci ne soit mise en évidence par l'astronome américain Edwin Hubble en 1929.",
+  "sans document": " Big Bang\nC'est un Big Bang\nC'est un Big Bang\nC",
+  "phrase de preuve": " Big Bang\nL'Univers\nLa Big Bang\nL'Univers\nLa Big",
+  "RAG": " 1927\nSource\nSource\nSource\nSource\nSource\n"
+ },
+ "D23": {
+  "question": "Combien de lunes connaît-on à Uranus ?",
+  "acceptees": [
+   "29"
+  ],
+  "preuve": "À l'instar des autres planètes géantes, Uranus possède un système d'anneaux et de nombreux satellites naturels : on lui connaît 13 anneaux étroits et 29 lunes.",
+  "sans document": " Uranus\nC'est\nC'est\nC'est\nC'est\nC'est\n",
+  "phrase de preuve": " 29\nRépondants\nSeuil\nSeuil\nSeuil\nSeuil\n",
+  "RAG": " 27\nRemer\nSaturne\nSaturne\nSaturne\nSat"
+ },
+ "D24": {
+  "question": "Quelle sonde spatiale a survolé Neptune en 1989 ?",
+  "acceptees": [
+   "Voyager 2"
+  ],
+  "preuve": "Neptune est visitée une seule fois lors de la mission Voyager 2, qui en réalise un survol le 25 août 1989.",
+  "sans document": " 1989\nRéseaux\nRéseaux\nRéseaux\nRéseaux\nR",
+  "phrase de preuve": " 1999\nSource\nC'est\nC'est\nC'est\nC'est\nC",
+  "RAG": " 20\nLarissa\nStilgar\nStilgar\nStilgar\nSt"
+ },
+ "D25": {
+  "question": "Quelle est la longueur de la Loire ?",
+  "acceptees": [
+   "1 006 kilomètres",
+   "1 006 km"
+  ],
+  "preuve": "La Loire est, avec une longueur de 1 006 kilomètres, le plus long fleuve s'écoulant entièrement en France.",
+  "sans document": " Loire\nLoire\nLoire\nLoire\nLoire\nLoire\nLoire\nLoire\n",
+  "phrase de preuve": " France\nLoire\nLoire\nLoire\nLoire\nLoire\nLoire\nLoire\nL",
+  "RAG": " Paris\nC'est\nSaint-Jacques\nSaint-Jacques\nSaint-J"
+ },
+ "D26": {
+  "question": "Sur combien de kilomètres le Sahara s'étend-il d'ouest en est ?",
+  "acceptees": [
+   "5 000 km",
+   "5 000"
+  ],
+  "preuve": "Il s'étend sur 5 000 km d'ouest en est, de l'océan Atlantique à la mer Rouge, et couvre plus de 8,5 millions de km2 (soit près de 30 % de la surface de l'Afrique), ce qui en fait la plus grande étendue de terre aride d'un seul tenant dans le monde et le troisième désert le plus étendu sur terre.",
+  "sans document": " Sahara\nTu ne sais pas.\nTu ne sais pas.\nTu ne sais pas.",
+  "phrase de preuve": " 5 000\nSahara\nSahara\nSahara\nSahara\nSahara\nS",
+  "RAG": " 6 000\nSahara\nSha\nSha\nTable\nTable\nTable\nTable"
+ },
+ "D27": {
+  "question": "Quel pourcentage de la surface de l'Antarctique est recouvert de glace ?",
+  "acceptees": [
+   "98 %"
+  ],
+  "preuve": "Quelque 98 % de sa surface sont recouverts d'une couche de glace d'une épaisseur moyenne de 1,6 km.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "RAG": " Je ne sais pas.\nC'est ainsi\nC'est\nC'est\nC'est\nC"
+ },
+ "D28": {
+  "question": "Avec quelle mer la mer Noire communique-t-elle par le détroit du Bosphore ?",
+  "acceptees": [
+   "mer de Marmara",
+   "Marmara"
+  ],
+  "preuve": "Cette mer communique au sud-ouest par le détroit du Bosphore avec la mer de Marmara, cette dernière étant reliée à la mer Méditerranée par le détroit des Dardanelles.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Méditerranée\nMéditerranée\nMéditerranée\nMéditerranée\n",
+  "RAG": " Méditerranée\nStar\nStar\nStar\nStar\nSt"
+ },
+ "D29": {
+  "question": "Pour quelle capacité le faucon pèlerin est-il réputé ?",
+  "acceptees": [
+   "le plus rapide du monde en piqué",
+   "rapide"
+  ],
+  "preuve": "Le Faucon pèlerin (Falco peregrinus) est une espèce robuste de rapaces, de taille moyenne, réputée pour être la plus rapide du monde en piqué.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Falco\nSeul\nSeul\nSeul\nSeul\nSeul\n",
+  "RAG": " Faucon\nL'Afrique\nL'Afrique\nL'Afrique\nL'"
+ },
+ "D30": {
+  "question": "Quel astronome américain a découvert Pluton en 1930 ?",
+  "acceptees": [
+   "Clyde Tombaugh",
+   "Tombaugh"
+  ],
+  "preuve": "Après sa découverte par l'astronome américain Clyde Tombaugh en 1930, Pluton était considérée comme la neuvième planète du Système solaire.",
+  "sans document": " 1930\nC'est-à-dire\nC'est-à-dire\nC'est-à",
+  "phrase de preuve": " 1930\nTableaugh\nCouverture\nTableaugh\nCouverture\nT",
+  "RAG": " 1930\nStase\nStase\nStase\nStase\nStase\nS"
+ },
+ "D31": {
+  "question": "Quelle part de la graine de tournesol est de l'huile ?",
+  "acceptees": [
+   "40 %"
+  ],
+  "preuve": "Cette plante est très cultivée pour ses graines riches en huile alimentaire de bonne qualité (environ 40 % de leur composition).",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 40\nRemerciements\nRemerciements\nRemerciements\nRemer",
+  "RAG": " 40\nRemerciements\nSource\nSource\nSource\nSource"
+ },
+ "D32": {
+  "question": "Quel félidé est plus grand que le lion ?",
+  "acceptees": [
+   "tigre"
+  ],
+  "preuve": "Le lion est le deuxième plus grand félidé, après le tigre, et ainsi le plus grand carnivore d'Afrique.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Afrique\nL'Afrique\nL'Afrique\nL'Afrique\nL'",
+  "RAG": " 4\nSource\nSource\nSource\nSource\nSource\nSour"
+ },
+ "D33": {
+  "question": "Quel est le point culminant de la cordillère des Andes ?",
+  "acceptees": [
+   "Aconcagua"
+  ],
+  "preuve": "Son altitude moyenne est de 4 000 mètres et elle culmine à l'Aconcagua, à 6 962 mètres, en Argentine.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Je ne sais pas.\nAcosta\nAcosta\nAcosta\nAcost",
+  "RAG": " Chili\nLorsque Chili\nLorsque Chili\nLorsque Chili\nLorsque"
+ },
+ "D34": {
+  "question": "Quel chroniqueur allemand cite pour la première fois le nom de mer Baltique ?",
+  "acceptees": [
+   "Adam de Brême"
+  ],
+  "preuve": "Le nom de « mer Baltique » apparaît pour la première fois au XIe siècle, sous la plume du chroniqueur allemand Adam de Brême qui parle de Mare Balticum (dans l'Antiquité, Tacite l'appelle « mer des Suèves » (Mare Suebicum) et Ptolémée « océan des Sarmates », d'après les peuples du même nom).",
+  "sans document": " Baltique\nBaltique\nBaltique\nBaltique\nBaltique\nBaltique\n",
+  "phrase de preuve": " Mare Suebicum\nSuebicum\nSuebicum\nSuebic",
+  "RAG": " Mare Suebicum\nSteford\nSteford\nSteford\nS"
+ },
+ "D35": {
+  "question": "De quelle famille l'orque est-elle la plus grande espèce ?",
+  "acceptees": [
+   "dauphins océaniques",
+   "dauphins",
+   "Delphinidés"
+  ],
+  "preuve": "L'orque, ou épaulard (Orcinus orca), est une espèce de mammifère marin du micro-ordre des cétacés à dents (les Odontocètes), la plus grande de la famille des dauphins océaniques (les Delphinidés).",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Odontocée\nStilus\nStilus\nStilus\nStil",
+  "RAG": " P.\nOrphinidé\nOrphinidé\nOrphinidé\n"
+ },
+ "D36": {
+  "question": "Quel est le nom du plus vieux cheval connu ?",
+  "acceptees": [
+   "Old Billy"
+  ],
+  "preuve": "Le plus vieux cheval connu, Old Billy, est mort à 62 ans.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Je ne sais pas.\nDeuxième partie\nC'est\nC'est\nC'est\nC",
+  "RAG": " Napoléon Ier\nC'est\nSaint Billy\nC'est\nSaint B"
+ },
+ "D37": {
+  "question": "Comment appelle-t-on le petit de l'ânesse ?",
+  "acceptees": [
+   "ânon"
+  ],
+  "preuve": "Les femelles, appelées ânesses, mettent bas après douze mois de gestation un petit nommé ânon.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "RAG": "\nC'est\nSeul\nC'est\nSeul\nC'est\nSeul"
+ },
+ "D38": {
+  "question": "Combien pesait le tigre de Sibérie abattu en 1950 qui détient le record de masse ?",
+  "acceptees": [
+   "384 kg"
+  ],
+  "preuve": "Le record de masse est détenu par un tigre de Sibérie abattu en 1950, qui pesait 384 kg.",
+  "sans document": " 1950\nCour\nCour\nCour\nCour\nCour\nCour\nCour\n",
+  "phrase de preuve": " 1950\nCombien\nCombien\nCombien\nCombien\nCombien\nC",
+  "RAG": " 1950\nL'Afrique\nL'Afrique\nL'Afrique\nL'A"
+ },
+ "D39": {
+  "question": "Quelle vitesse atteint le léopard lors d'un sprint ?",
+  "acceptees": [
+   "60 km/h"
+  ],
+  "preuve": "Lors d'un sprint, la vitesse du léopard atteint 60 km/h.",
+  "sans document": " Je ne sais pas.\nC'est pas.\nC'est pas.\nC'est pas.\n",
+  "phrase de preuve": " 60\nRépond\nRépond\nRépond\nRevenons\nRevenons",
+  "RAG": " 1960\nBacchus\nBacchus\nBacchus\nBacchus\nB"
+ },
+ "D40": {
+  "question": "Combien de chromosomes compte le génome du loup ?",
+  "acceptees": [
+   "78"
+  ],
+  "preuve": "Le génome de l'espèce est composé de 78 chromosomes.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 78\nRépond\nReven\nReven\nReven\nReven\nR",
+  "RAG": " 34\nSource\nSource\nSource\nSource\nSource\nS"
+ },
+ "D41": {
+  "question": "Comment s'appelle la femelle du cerf élaphe ?",
+  "acceptees": [
+   "biche"
+  ],
+  "preuve": "La femelle est la biche, le petit est le faon.",
+  "sans document": " Je ne sais pas.\nRépond\nRépond\nRester\nRester\nRest",
+  "phrase de preuve": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "RAG": " Cerf\nL'Africain\nL'Africain\nL'Africain"
+ },
+ "D42": {
+  "question": "Quand est mort Sudan, le dernier mâle du rhinocéros blanc du Nord ?",
+  "acceptees": [
+   "19 mars 2018"
+  ],
+  "preuve": "cottoni, le « Rhinocéros blanc du Nord », est mort le 19 mars 2018.",
+  "sans document": " Nord\nL'Homme\nL'Homme\nL'Homme\nL'Homme\nL",
+  "phrase de preuve": " 2018\nSudan\nThinocéros\nThinocéros\nThin",
+  "RAG": " 2014\nSudan\nSudan\nSudan\nSudan\nSudan\nS"
+ },
+ "D43": {
+  "question": "Combien pèse environ un éléphant de savane d'Afrique mâle ?",
+  "acceptees": [
+   "6 tonnes"
+  ],
+  "preuve": "Il s'agit du plus grand (en volume, car la girafe est plus grande, en hauteur) des animaux terrestres vivant actuellement, qui mesure en moyenne 4 mètres au garrot et pèse environ 6 tonnes pour le mâle et 4 tonnes pour la femelle.",
+  "sans document": " Afrique\nL'Afrique\nL'Afrique\nL'Afrique\nL'",
+  "phrase de preuve": " 4\nL'Afrique\nL'Afrique\nL'Afrique\nL'Af",
+  "RAG": " 4\nSeuil\nSeuil\nSeuil\nSeuil\nSeuil\nSeu"
+ },
+ "D44": {
+  "question": "En quelle année le lapin de garenne a-t-il été introduit en Australie ?",
+  "acceptees": [
+   "1859"
+  ],
+  "preuve": "Les populations sauvages sont communes en Europe, mais en déclin, et l'espèce a été introduite en Australie en 1859 où elle est devenue envahissante.",
+  "sans document": " Australie\nAustralie\nAustralie\nAustralie\n",
+  "phrase de preuve": " 1859\nRevenons\nAustralie\nAustralie\nAustr",
+  "RAG": " Lapin\nLapin\nLapin\nLapin\nLapin\nLapin\n"
+ },
+ "D45": {
+  "question": "Quel est le poids moyen d'un lièvre d'Europe adulte ?",
+  "acceptees": [
+   "3,8 kg"
+  ],
+  "preuve": "son poids moyen (3,8 kg pour l'adulte) est plus élevé que celui d'un lapin de garenne (1,4 kg) ;",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 3\nSource\nSource\nSource\nSource\nSource\nSour",
+  "RAG": " 3\nSource\nSource\nSource\nSource\nSource\nSour"
+ },
+ "D46": {
+  "question": "Quelle masse moyenne a l'écureuil d'Eurasie ?",
+  "acceptees": [
+   "340 grammes"
+  ],
+  "preuve": "L'Écureuil d'Eurasie pèse en moyenne 340 grammes pour une taille (sans la queue) de 18 à 25 cm, plus 16 à 20 cm pour sa queue aussi longue que le corps.",
+  "sans document": " Je ne sais pas.\nEurasie\nEurasie\nEurasie\nEuras",
+  "phrase de preuve": " 18\nSource\nSource\nSource\nSource\nSource\nSour",
+  "RAG": " 18\nSaint-Denis\nTroisième partie\nTroisième partie\nTroisième partie\n"
+ },
+ "D47": {
+  "question": "Jusqu'à quelle fréquence le hérisson d'Europe entend-il les ultrasons ?",
+  "acceptees": [
+   "85 kHz"
+  ],
+  "preuve": "L'ouïe des hérissons d'Europe leur permet d'entendre des ultrasons inaudibles pour les humains, jusqu'à 85 kHz (pour comparaison, les humains n'entendent que jusqu'à 20 kHz, les chiens jusqu'à 45 kHz et les chats jusqu'à 65 kHz).",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 45\nC'est\nSource\nC'est\nSource\nC'est\nS",
+  "RAG": " 2026\nC'est\nSource\nC'est\nC'est\nC'est\nC"
+ },
+ "D48": {
+  "question": "Combien d'espèces vivantes de cachalots existe-t-il ?",
+  "acceptees": [
+   "trois"
+  ],
+  "preuve": "Ils ne comptent plus que trois espèces vivantes : le grand cachalot, dans le genre Physeter, le cachalot pygmée et le cachalot nain dans le genre Kogia.",
+  "sans document": " Je ne sais pas.\nRépondes\nC'est\nC'est\nC'est\nC",
+  "phrase de preuve": " Kogia\nKogia\nKogia\nKogia\nKogia\nKogia\n",
+  "RAG": " Je ne sais pas.\nSes paroles ne sont pas encore plus fortes que Kogia\nSesman"
+ },
+ "D49": {
+  "question": "Quelle est l'envergure de l'aigle royal ?",
+  "acceptees": [
+   "1,8 et 2,34 m"
+  ],
+  "preuve": "Sa taille est variable : il mesure de 66 à 90 cm de longueur, et son envergure est généralement comprise entre 1,8 et 2,34 m.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 56\nRemerciements\nRemerciements\nRemerciements\nRemer",
+  "RAG": " Je ne sais pas.\nAvant\nAvant\nAvant\nAvant\nAvant\nAvant\n"
+ },
+ "D50": {
+  "question": "Quel poids moyen a un canard colvert mâle ?",
+  "acceptees": [
+   "1,2 kg"
+  ],
+  "preuve": "Le colvert mesure de 50 à 68 cm de long pour un poids moyen de 1,2 kg pour le mâle et 1,1 kg pour la femelle (valeurs extrêmes : 850 et 1 400 g) et une envergure de 75 à 100 cm.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 50\nRemontons\nTroisième partie\nTroisième partie\nTroisième partie\nT",
+  "RAG": " 50\nRemmes\nSaint Anas\nSaint Anas\nSaint Anas\nSaint"
+ },
+ "D51": {
+  "question": "De combien la femelle de la chouette hulotte est-elle plus lourde que le mâle ?",
+  "acceptees": [
+   "25 %"
+  ],
+  "preuve": "Cette espèce présente un dimorphisme sexuel, la femelle étant plus grande que le mâle d'environ 5 %, et plus lourde de 25 %.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 25\nSource\nSource\nSource\nSource\nSource\nS",
+  "RAG": " 4\nSource\nSource\nSource\nSource\nSource\nSour"
+ },
+ "D52": {
+  "question": "Comment appelle-t-on la bosse sur le bec du cygne tuberculé ?",
+  "acceptees": [
+   "tubercule"
+  ],
+  "preuve": "Le premier nom de l'animal provient de la bosse qu'il a sur le bec, appelée tubercule, et le second du fait qu'il émet de rares cris plutôt de faible puissance.",
+  "sans document": " Je ne sais pas.\nRéfléchis\nTu ne sais pas.\nTu ne sais pas.",
+  "phrase de preuve": " Je ne sais pas.\nC'est\nSeuil\nC'est\nSeuil\nC'",
+  "RAG": " Cypse\nStil\nStil\nStil\nStil\nStil"
+ },
+ "D53": {
+  "question": "En quelle année le mot chlorophylle a-t-il été composé ?",
+  "acceptees": [
+   "1816"
+  ],
+  "preuve": "Les chlorophylles (mot composé en 1816 à partir du grec ancien χλωρός / khlôrós (« vert ») et φύλλον / phúllon (« feuille ») sont les principaux pigments assimilateurs des végétaux photosynthétiques.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 1816\nRevorophytes\nSource\nSource\nSource\nSour",
+  "RAG": " 1816\nRegel\nStilgar\nStilgar\nStilgar\nS"
+ },
+ "D54": {
+  "question": "Combien d'espèces d'arbres compte la planète, selon les estimations ?",
+  "acceptees": [
+   "60 000 et 100 000"
+  ],
+  "preuve": "Selon les estimations, la planète compte entre 60 000 et 100 000 espèces d'arbres.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 100 000\nCombien\nCombien\nCombien\nCombien\nCombien\n",
+  "RAG": " 500 000\nSix 000\nSix 000\nSix 000\nSix 000\nSix 000\n"
+ },
+ "D55": {
+  "question": "Quel botaniste crée la base du système moderne de classification scientifique ?",
+  "acceptees": [
+   "Carl von Linné",
+   "Linné"
+  ],
+  "preuve": "Enfin, Carl von Linné (1707-1778), botaniste du roi de Suède, crée la base du système moderne de classification scientifique et codifie la nomenclature binominale des végétaux et des animaux.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 1707\nSource\nSource\nSource\nSource\nSource\n",
+  "RAG": " 1707\nSource\nSource\nSource\nSource\nSource\n"
+ },
+ "D56": {
+  "question": "Quel gène est nécessaire à la mise en place des ovules ?",
+  "acceptees": [
+   "gène D"
+  ],
+  "preuve": "Deux gènes supplémentaires ont été découverts ultérieurement, le gène D nécessaire à la mise en place des ovules et le gène E nécessaire au développement des quatre verticilles (calice, corolle, androcée, gynécée) et des ovules.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Dune\nC'est\nC'est\nC'est\nC'est\nC'est\nC",
+  "RAG": " Zarna\nSeul\nTranquility\nTranquility\nTranquil"
+ },
+ "D57": {
+  "question": "Vers quelle année le mot sanglier est-il attesté ?",
+  "acceptees": [
+   "1140"
+  ],
+  "preuve": "Le substantif masculin sanglier est attesté vers 1140 sous les formes sengler et senglier.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 1540\nC'est\nC'est\nC'est\nC'est\nC'est\n",
+  "RAG": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'"
+ },
+ "D58": {
+  "question": "Comment appelle-t-on les petites bandes de kangourous roux ?",
+  "acceptees": [
+   "mobs"
+  ],
+  "preuve": "On le trouve dans la plupart des zones sèches de la partie centrale du continent australien où il vit en petites bandes appelées mobs («foules»).",
+  "sans document": " Je ne sais pas.\nRemerciements\nTu ne sais pas.\nTu ne sais pas",
+  "phrase de preuve": " Je ne sais pas.\nC'est\nSource\nC'est\nSource\nC'",
+  "RAG": " Red Kangarooooooooooooooooooo"
+ },
+ "D59": {
+  "question": "Quel poids a un rouge-gorge familier ?",
+  "acceptees": [
+   "seize à vingt-deux grammes"
+  ],
+  "preuve": "Le rouge-gorge est légèrement plus petit qu'un moineau, avec une taille de 12,5 à quatorze centimètres et un poids de seize à vingt-deux grammes.",
+  "sans document": " Je ne sais pas.\nRéférendum\nRemerciements\nRemerciements\n",
+  "phrase de preuve": " 2\nRemerciements\nRemerciements\nRemerciements\nRemercie",
+  "RAG": " Je ne sais pas.\nSource\nSource\nSource\nSource\nSour"
+ },
+ "D60": {
+  "question": "Quel autre nom donne-t-on au grand dauphin ?",
+  "acceptees": [
+   "Souffleur"
+  ],
+  "preuve": "Le Grand dauphin (Tursiops truncatus), appelé également Souffleur ou Dauphin à gros nez, est une espèce de cétacés à dents (odontocète) appartenant à la famille des Delphinidae.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Dauphinidae\nTurde\nTurde\nTurde\nTurde\n",
+  "RAG": " Dauphin\nTurde\nTurquoise\nTurquoise\nTurde\nT"
+ },
+ "D61": {
+  "question": "Quelle masse peut atteindre un ours brun ?",
+  "acceptees": [
+   "130 à 700 kg"
+  ],
+  "preuve": "Originaire d'Eurasie et d'Amérique du Nord, c'est un animal de grande taille et à la stature imposante, pouvant atteindre une masse corporelle de 130 à 700 kg.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Je ne sais pas.\nEurasie\nEurasie\nEurasie\nEuras",
+  "RAG": " Ursus\nL'Orsus\nL'Orsus\nL'Ors"
+ },
+ "D62": {
+  "question": "À quelle famille appartient la loutre d'Europe ?",
+  "acceptees": [
+   "Mustélidés"
+  ],
+  "preuve": "Lutra lutra, la Loutre, mais plus spécifiquement désignée sous les terminologies de Loutre d'Europe, ou plutôt d'Eurasie, est une espèce de mammifères carnivores de la famille des Mustélidés.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Mustélidés\nSurasie\nSurasie\nSurasie\nSur",
+  "RAG": " Muscinus\nLutrinos\nC'est\nSaint-Denis\nC'est"
+ },
+ "D63": {
+  "question": "Combien de kilomètres représente environ une année-lumière ?",
+  "acceptees": [
+   "9 461 milliards"
+  ],
+  "preuve": "Elle est égale à la distance parcourue par la lumière dans le vide pendant une année julienne, soit environ 9 461 milliards de kilomètres, soit encore, en ordre de grandeur, environ 10 billions de kilomètres (1013 kilomètres), 10 pétamètres ou environ 0,3 parsec.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 5\nSix\nSix\nSix\nSix\nSix\nSix\nSix\nS",
+  "RAG": " 5\nCombien\nCombien\nCombien\nCombien\nCombien\nComb"
+ },
+ "D66": {
+  "question": "Combien de temps dure en moyenne la rotation de la Terre sur son axe ?",
+  "acceptees": [
+   "23 h 56 min"
+  ],
+  "preuve": "La rotation de la Terre autour de son axe est un mouvement complexe dont la composante principale est une rotation effectuée en moyenne en 23 h 56 min 4,1 s.",
+  "sans document": " Je ne sais pas.\nD'accord, je ne sais pas.\nD'accord, je ne sais pas",
+  "phrase de preuve": " 23\nTroisième partie\nTroisième partie\nTroisième partie\nTroisième partie\nT",
+  "RAG": " 23\nL'axe\nL'axe\nL'axe\nL'axe\nL"
+ },
+ "D67": {
+  "question": "À quelle date le télescope spatial James Webb a-t-il été lancé ?",
+  "acceptees": [
+   "25 décembre 2021"
+  ],
+  "preuve": "Son lancement a lieu le 25 décembre 2021 au centre spatial de Kourou en Guyane française et la première image de qualité scientifique produite par le télescope est publiée en juillet 2022.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 2022\nTroisième partie\nTroisième partie\nTroisième partie\nTroisième partie\nT",
+  "RAG": " 2021\nSource\nSource\nSource\nSource\nSource\nS"
+ },
+ "D68": {
+  "question": "Quelle superficie de terres couvre l'Asie ?",
+  "acceptees": [
+   "43 810 582 km2"
+  ],
+  "preuve": "Avec 43 810 582 km2 de terres et 4,3 milliards d'habitants, l'Asie est le plus grand continent (8,6 % de la surface totale terrestre ou 29,4 % des terres émergées) et le plus peuplé (environ 60 % de la population mondiale).",
+  "sans document": " Asie\nL'Asie\nL'Asie\nL'Asie\nL'Asie\nL",
+  "phrase de preuve": " 4\nSource\nSource\nSource\nSource\nSource\nSour",
+  "RAG": " 2\nRemar\nSource\nSource\nSource\nSource\nSour"
+ },
+ "D69": {
+  "question": "Quelle est la population de l'Europe, dans son acception la plus commune ?",
+  "acceptees": [
+   "743 millions"
+  ],
+  "preuve": "Dans son acception la plus commune, le continent européen couvre une superficie d'environ 10 180 000 km2 et a une population d'environ 743 millions d'habitants : les Européens.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Européens\nL'Amérique\nL'Amérique\nL'Amérique\nL'Amérique\n",
+  "RAG": " Européens\nDeuxième\nL'Afrique\nL'Afrique\nL'Af"
+ },
+ "D70": {
+  "question": "Quelle est la profondeur moyenne des océans ?",
+  "acceptees": [
+   "3 682 mètres"
+  ],
+  "preuve": "Avec une profondeur moyenne de 3 682 mètres, les océans représentent 96 % du volume biosphérique.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 3 682\nC'est 2\nC'est 2\nC'est 2\nC'est 2",
+  "RAG": " 400\nSource\nSource\nSource\nSource\nSource\nS"
+ },
+ "D71": {
+  "question": "Quelle part de sa surface la Terre recouvre-t-elle d'eau liquide ?",
+  "acceptees": [
+   "71 %"
+  ],
+  "preuve": "La Terre, dotée d'une épaisse atmosphère et recouverte à 71 % de sa surface d'eau liquide, est la seule planète du Système solaire à abriter la vie et une espèce pensante qui agit sur son évolution.",
+  "sans document": " Terre\nC'est\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Je ne sais pas.\nSource\nC'est la Terre\nC'est\nC'est\n",
+  "RAG": " Terre\nSource\nSource\nSource\nSource\nSource\nSour"
+ },
+ "D72": {
+  "question": "Quel pourcentage des étoiles de notre galaxie finiront en naines blanches ?",
+  "acceptees": [
+   "96 %"
+  ],
+  "preuve": "Début 2009, le projet Research Consortium on Nearby Stars dénombre huit naines blanches dans les cent systèmes stellaires les plus proches du Système solaire, mais étant donné la rareté des étoiles de grande masse, elles représentent le destin de 96 % des étoiles de notre galaxie.",
+  "sans document": " Je ne sais pas.\nRépondes\nRépondes\nRépondes\nRépond",
+  "phrase de preuve": " 2009\nSix9\nSix9\nSix9\nSix9\nSix9\nS",
+  "RAG": " 6\nResearch Constant\nSoleil\nSoleil\nSoleil\nSole"
+ },
+ "D74": {
+  "question": "En quelle année a été observée la dernière supernova de la galaxie d'Andromède ?",
+  "acceptees": [
+   "1885"
+  ],
+  "preuve": "Les écrits plus anciens parlant de l'observation de supernovas utilisent le terme de « nova » : c'est, par exemple, le cas des rapports d'observation de la dernière supernova observée, en 1885 dans la galaxie d'Andromède, SN 1885A (voir les références dans l'article correspondant).",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " SN\nC'est\nSN\nC'est\nC'est\nC'est\nC'",
+  "RAG": " 1885\nL'Andromède\nL'Andromède\nL'And"
+ },
+ "D75": {
+  "question": "Quel astronome élabore en 1750 un modèle de la Galaxie ?",
+  "acceptees": [
+   "Thomas Wright"
+  ],
+  "preuve": "L'astronome Thomas Wright élabore, en 1750, un modèle de la Galaxie, qui est repris par le philosophe Emmanuel Kant, lequel avance que les nébuleuses observées dans le ciel sont des « univers-îles ».",
+  "sans document": " 1750\nC'est ainsi\nC'est ainsi\nC'est\nC'est\nC'est",
+  "phrase de preuve": " 1750\nC'est\nC'est\nC'est\nC'est\nC'est\nC",
+  "RAG": " 1750\nC'est\nC'est\nC'est\nC'est\nC'est\nC"
+ },
+ "D76": {
+  "question": "Entre les orbites de quelles planètes se trouve la ceinture d'astéroïdes ?",
+  "acceptees": [
+   "Mars et de Jupiter"
+  ],
+  "preuve": "La ceinture principale d'astéroïdes (parfois simplement ceinture d'astéroïdes ou ceinture principale) est une formation du système solaire située entre les orbites de Mars et de Jupiter.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Mars\nSource\nSource\nSource\nSource\nSource\nS",
+  "RAG": " 1845\nStase\nStase\nStase\nStase\nStase\n"
+ },
+ "D77": {
+  "question": "Quel diamètre avait le télescope de l'observatoire du Mont Wilson ?",
+  "acceptees": [
+   "2,53 m"
+  ],
+  "preuve": "Le pionnier fut le télescope de 2,53 m de diamètre de l'observatoire du Mont Wilson, en Californie : demeuré célèbre pour avoir servi dans les années 1920 aux travaux de l'astronome américain Edwin Hubble, son utilisation cessa progressivement de 1985 à 1992 sous l'effet de pressions financières.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Californie\nRien ne s'est passé.\nSource\nSource\nS",
+  "RAG": " Californie\nSource\nSource\nSource\nSource\nSour"
+ },
+ "D78": {
+  "question": "Quelle est la vitesse de la lumière dans le vide ?",
+  "acceptees": [
+   "299 792 458 mètres par seconde"
+  ],
+  "preuve": "c, la vitesse de la lumière dans le vide, égale à 299 792 458 mètres par seconde ;",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 299 792 458\nSource\nSource\nSource\nSour",
+  "RAG": " 460\nTm\nTm\nTm\nTm\nTm\nTm\nTm"
+ },
+ "C01": {
+  "question": "Combien de temps peut durer au maximum la totalité d'une éclipse lunaire ?",
+  "acceptees": [
+   "107 minutes"
+  ],
+  "preuve": "La vitesse de la Lune à travers l'ombre est de l'ordre de 1 kilomètre par seconde, et la totalité peut durer jusqu'à près de 107 minutes (un peu plus de 1 h 45).",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 1\nRemerciements\nSeuil\nSeuil\nSeuil\nSeuil\n",
+  "RAG": " 250\nRien\nSoleil\nSoleil\nSoleil\nSoleil\nSole"
+ },
+ "C02": {
+  "question": "Quelle petite lune orbite autour de l'astéroïde (243) Ida ?",
+  "acceptees": [
+   "Dactyle"
+  ],
+  "preuve": "Au début des années 1990, la découverte de la petite lune Dactyle orbitant autour de (243) Ida a confirmé que les astéroïdes peuvent également posséder des satellites naturels.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 1990\nTable\nTable\nTable\nTable\nTable\nTable\nTable\n",
+  "RAG": " 200\nSource\nSource\nSource\nSource\nSource\nSour"
+ },
+ "C03": {
+  "question": "En quelle année le Conseil privé a-t-il réuni tous ses membres pour la dernière fois ?",
+  "acceptees": [
+   "1981"
+  ],
+  "preuve": "Ainsi, la dernière fois que le Conseil privé a réuni tous ses membres fut en 1981 afin de consentir officiellement au mariage royal du prince Charles, prince de Galles, et de Lady Diana Spencer.",
+  "sans document": " Conseil\nConseil\nConseil\nConseil\nConseil\nConseil\n",
+  "phrase de preuve": " Conseil\nLady Diana\nLady Diana\nLady Diana",
+  "RAG": " Canada\nCanada\nCanada\nCanada\nCanada"
+ },
+ "C04": {
+  "question": "Combien d'étamines ont les fleurs du pêcher ?",
+  "acceptees": [
+   "vingt à vingt-cinq"
+  ],
+  "preuve": "Elles sont hermaphrodites, à cinq pétales, vingt à vingt-cinq étamines et un style.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " Je ne sais pas.\nCombien de temps\nCombien\nCombien\nCombien\n",
+  "RAG": " Primula\nStilis\nStilis\nStilis\nStilis"
+ },
+ "C05": {
+  "question": "Depuis quelle date la lentille Verte du Puy bénéficie-t-elle d'une appellation d'origine contrôlée ?",
+  "acceptees": [
+   "7 août 1996"
+  ],
+  "preuve": "En France, la lentille Verte du Puy, cultivée exclusivement dans la Haute-Loire sur environ 5 000 ha, bénéficie d'une appellation d'origine contrôlée depuis le 7 août 1996.",
+  "sans document": " Verdun\nC'est\nC'est\nC'est\nC'est\nC'est",
+  "phrase de preuve": " 1996\nC'est\nSource\nC'est\nSource\nC'est\nS",
+  "RAG": " 1996\nLoire\nSource\nSource\nSource\nSource\nSour"
+ },
+ "C06": {
+  "question": "Combien de fois Pelé a-t-il gagné la Coupe du monde ?",
+  "acceptees": [
+   "trois fois"
+  ],
+  "preuve": "Le Brésil compte une multitude de footballeurs mondialement reconnus à travers le monde, comme Pelé, seul joueur de l'histoire à avoir gagné la Coupe du monde trois fois (entre 1958 et 1970), et généralement considéré, de l'avis unanime, comme le ou l'un des plus grands joueurs de tous les temps.",
+  "sans document": " Pelé\nCoupe\nCoupe\nCoupe\nCoupe\nCoupe\n",
+  "phrase de preuve": " Pelé\nCoupe\nCoupe\nCoupe\nCoupe\nCoupe\n",
+  "RAG": " Pelé\nSource\nSource\nSource\nSource\nSource\n"
+ },
+ "C07": {
+  "question": "En quelle année l'océan Austral a-t-il été retiré de la liste des limites des océans ?",
+  "acceptees": [
+   "1953"
+  ],
+  "preuve": "L'océan Austral existait depuis 1928, mais a été retiré de la liste des limites des océans et des mers en 1953.",
+  "sans document": " Austral\nAustral\nAustral\nAustral\nAustral",
+  "phrase de preuve": " Austral\nAustral\nAustral\nAustral\nAustral",
+  "RAG": " 1953\nLimites\nSource\nLimètres\nLimètres\nLimètres\n"
+ },
+ "C08": {
+  "question": "Qui a décrit le poirier commun en 1753 ?",
+  "acceptees": [
+   "Carl Linné"
+  ],
+  "preuve": "L'espèce a été décrite par Carl Linné en 1753 dans Species plantarum.",
+  "sans document": " Je ne sais pas.\nC'est un homme de 1753\nC'est un homme de 175",
+  "phrase de preuve": " Je ne sais pas.\nC'est Franklin\nC'est Franklin\nC'est Fr",
+  "RAG": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'"
+ },
+ "C09": {
+  "question": "Quelle est la température moyenne de l'Afrique neuf mois sur douze ?",
+  "acceptees": [
+   "supérieure à 21 °C"
+  ],
+  "preuve": "Traversée presque en son milieu par l'équateur et comprise pour une majeure partie entre les deux tropiques, l'Afrique est un continent chaud, avec une température moyenne supérieure à 21 °C neuf mois sur douze ; l'intensité du rayonnement solaire y est constamment forte.",
+  "sans document": " Afrique\nC'est\nC'est\nC'est\nC'est\nC'est\n",
+  "phrase de preuve": " 21\nRemerciements\nRemerciements\nRemerciements\nRemer",
+  "RAG": " 21\nMême\nMême\nMême\nMême\nMême\nMême\nMême\n"
+ },
+ "C10": {
+  "question": "Quelle est la hauteur du jaguar au garrot ?",
+  "acceptees": [
+   "68 à 76 cm"
+  ],
+  "preuve": "L'animal fait environ 68 à 76 cm de hauteur au garrot.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 76\nRevenons\nRevenons\nRevenons\nRevenons\nR",
+  "RAG": " 78\nRemont\nSix\nSix\nSix\nSix\nSix\nSix"
+ },
+ "C11": {
+  "question": "Quel affluent aux eaux noires rencontre le rio Solimões ?",
+  "acceptees": [
+   "rio Negro"
+  ],
+  "preuve": "Le confluent du rio Solimões (aux eaux boueuses) et du rio Negro (aux eaux noires) est remarquable au point que le fleuve prenne définitivement le nom d'Amazone à cet endroit précis.",
+  "sans document": " Je ne sais pas.\nRépondes\nSolimia\nSolimia\nSolim",
+  "phrase de preuve": " Solimo Solimo Solimo Solimo Solimo Solimo",
+  "RAG": " 300\nSolimone\nSolimone\nSolimone\nSolimone\nS"
+ },
+ "C12": {
+  "question": "Quelle était l'inflation globale en juin 2023 ?",
+  "acceptees": [
+   "11,3 %"
+  ],
+  "preuve": "Les pressions inflationnistes se sont intensifiées, l'inflation globale passant de 6,9 % en juin 2022 à 11,3 % en juin 2023.",
+  "sans document": " 2023\nL'événement\nL'événement\nL'événement\nL'é",
+  "phrase de preuve": " 2023\nCes deux-là\nCes-là\nCes-là\nCes-là\n",
+  "RAG": " 4\nSource\nCes 3\nSource\nCes 3\nSource\nCes"
+ },
+ "C13": {
+  "question": "Quelle sonde est la seule à avoir exploré des objets transneptuniens ?",
+  "acceptees": [
+   "New Horizons"
+  ],
+  "preuve": "La sonde New Horizons est la première et à ce jour (2025) la seule à avoir exploré des objets transneptuniens (surlignés en jaune dans le tableau).",
+  "sans document": " Je ne sais pas.\nC'est un problème.\nC'est un problème.\nC'est un",
+  "phrase de preuve": " Holly\nL'Histoire\nL'Histoire\nL'Histoire\nL'Histoire\n",
+  "RAG": " Saturne\nSaturne\nSaturne\nSaturne\nSaturne"
+ },
+ "C14": {
+  "question": "Quelle entreprise a racheté le constructeur tchèque Skoda ?",
+  "acceptees": [
+   "Volkswagen"
+  ],
+  "preuve": "Des entreprises allemandes ont aussi absorbé des entreprises locales comme Volkswagen qui a racheté le constructeur tchèque Skoda.",
+  "sans document": " Skoda\nC'est\nC'est\nC'est\nC'est\nC'est",
+  "phrase de preuve": " Volkswagen\nSkoda\nSkoda\nSkoda\nS",
+  "RAG": " Volkswagen\nSkoda\nSkoda\nSkoda\nS"
+ },
+ "C15": {
+  "question": "En quelle année Paul Verlaine s'est-il installé à Londres ?",
+  "acceptees": [
+   "1875"
+  ],
+  "preuve": "Le poète Paul Verlaine s'y installa en 1875 durant deux ans et y séjourna à plusieurs reprises.",
+  "sans document": " Londres\nLondres\nLondres\nLondres\nLondres\nLondres\n",
+  "phrase de preuve": " 1875\nC'est à Londres\nC'est à Londres\nC'est à",
+  "RAG": " 1875\nUltime\nLondres\nLa Première Guerre\nLondres\nLa"
+ },
+ "C16": {
+  "question": "À quelle température chauffer l'eau pour dégrader la cuticule des graines dures ?",
+  "acceptees": [
+   "80 °C"
+  ],
+  "preuve": "On peut provoquer une dégradation de la cuticule des graines dures en faisant chauffer de l'eau jusqu'à apparition des premières bulles (80 °C) puis en versant l'eau chaude sur les graines placées dans un autre récipient (afin de ne pas trop chauffer les graines par le contact avec le fond de la casserole chaude), laisser tremper 6 à 24 heures avant de semer dans un substrat léger (sable + terre + terreau).",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 30\nTroisième\nTroisième\nTroisième\nTroisième\nTroisième\nT",
+  "RAG": " 300\nSource\nSource\nSource\nSource\nSource\nS"
+ },
+ "C17": {
+  "question": "Quelle longueur mesurent les aiguilles de l'épicéa commun ?",
+  "acceptees": [
+   "entre 15 et 25 mm"
+  ],
+  "preuve": "De couleur vert foncé sur toutes les faces, elles mesurent entre 15 et 25 mm de longueur.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 15\nRépond\nRépond\nRépond\nRépond\nRépond\nRev",
+  "RAG": " Fomes\nSaint-Denillaria\nSaint-Denillaria\nSaint"
+ },
+ "C18": {
+  "question": "Dans combien de temps le Soleil s'éteindra-t-il ?",
+  "acceptees": [
+   "5 à 7 milliards d'années"
+  ],
+  "preuve": "Le Soleil, par exemple, s'éteindra dans 5 à 7 milliards d'années, lorsqu'il aura consumé tout son combustible.",
+  "sans document": " Soleil\nSoleil\nSoleil\nSoleil\nSoleil\nSoleil\n",
+  "phrase de preuve": " 6\nL'Afrique\nL'Afrique\nL'Afrique\nL'Af",
+  "RAG": " 20\nSoleil\nSoleil\nSoleil\nSoleil\nSoleil\nSole"
+ },
+ "C19": {
+  "question": "Comment s'appellent les résidus de l'évolution des étoiles de faible masse ?",
+  "acceptees": [
+   "naines blanches"
+  ],
+  "preuve": "Les naines blanches sont les résidus de l'évolution des étoiles de faible masse (entre ~0,8 et 5 à 8 masses solaires).",
+  "sans document": " Je ne sais pas.\nRépond\nRémi\nRémi\nRémi\nRé",
+  "phrase de preuve": " 5\nCes\nSource\nCes\nSource\nCes\nSource\nC",
+  "RAG": " 30\nC'est\nSoleil\nSoleil\nSoleil\nSoleil\nSole"
+ },
+ "C20": {
+  "question": "Combien d'hectares la viticulture occupe-t-elle dans le monde ?",
+  "acceptees": [
+   "environ 8 millions"
+  ],
+  "preuve": "La viticulture occupe environ 8 millions d'hectares dans le monde et produit près de 300 millions d'hectolitres de vin.",
+  "sans document": " Je ne sais pas.\nC'est\nC'est\nC'est\nC'est\nC'",
+  "phrase de preuve": " 300\nSource\nSource\nSource\nSource\nSource\nS",
+  "RAG": " 4\nSource\nSource\nSource\nSource\nSource\nSour"
+ }
+}

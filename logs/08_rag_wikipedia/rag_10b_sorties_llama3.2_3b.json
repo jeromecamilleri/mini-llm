@@ -1,0 +1,811 @@
+{
+ "D02": {
+  "question": "Quel gaz les plantes absorbent-elles pendant la photosynthèse ?",
+  "acceptees": [
+   "dioxyde de carbone",
+   "CO2"
+  ],
+  "source_bge": "Apparues au cours du Mésozoïque et du Paléozoïque, elles sont apparues avant les plantes en C4 et représentent aujourd'hui environ 95 % de la biomasse végétale. Chez les plantes, les algues, les cyanobactéries et plusieurs taxons de bactéries (bactéries sulfureuses vertes, bactéries non sulfureuses vertes), la photosynthèse libère du dioxygène O2, au cours de la photosynthèse oxygénique.",
+  "RAG_bge": "D'après la source, les plantes absorbent l'oxygène (O2) pendant la photosynthèse oxygénique.",
+  "RAG_bm25": "Je ne connais pas de source précise qui indique que les plantes absorbent un gaz spécifique pendant la photosynthèse. Cependant, je peux vous dire que la photosynthèse implique l'abs"
+ },
+ "D03": {
+  "question": "Quelle est l'altitude officielle du plus haut sommet des Alpes ?",
+  "acceptees": [
+   "4 807",
+   "4 805"
+  ],
+  "source_bge": "Depuis le lever topographique du capitaine Jean-Joseph Mieulet en 1863, l'altitude officielle du plus haut sommet des Alpes est longtemps demeurée définie à 4 807 mètres (altitude ellipsoïdale géopotentielle). Avec une altitude de 4 807 mètres, il est le plus haut sommet d'Europe occidentale et de l'Union européenne ainsi que le sixième sur le plan continental en prenant en compte les montagnes du Caucase, dont l'Elbrouz (5 643 mètres) est le plus haut sommet.",
+  "RAG_bge": "L'altitude officielle du plus haut sommet des Alpes est de 4 807 mètres.",
+  "RAG_bm25": "L'altitude officielle du plus haut sommet des Alpes est de 4 807 mètres."
+ },
+ "D04": {
+  "question": "De quelle région du globe l'ours polaire est-il originaire ?",
+  "acceptees": [
+   "Arctique"
+  ],
+  "source_bge": "L'ours polaire est inféodé à l'Arctique et aux zones subarctiques adjacentes. Les fossiles d'ours polaire restent marginaux dans le registre fossile. Il est originaire de l'Arctique et des zones subarctiques environnantes. Étroitement apparenté à l'ours brun (Ursus arctos), avec lequel il peut s'hybrider, il est la plus grande espèce actuelle d'ursidé et le plus grand prédateur terrestre, rivalisant avec l'ours kodiak.",
+  "RAG_bge": "L'ours polaire est originaire de l'Arctique et des zones subarctiques adjacentes.",
+  "RAG_bm25": "L'ours polaire est originaire de l'Arctique, plus précisément de la région qui comprend le Nord de l'Amérique du Nord, l'Arctique canadien et l'Arctique"
+ },
+ "D05": {
+  "question": "Comment appelle-t-on les colonies de fourmis ?",
+  "acceptees": [
+   "fourmilière",
+   "fourmilières"
+  ],
+  "source_bge": "La plupart des fourmis forment des colonies stationnaires, creusant généralement dans le sol. Les colonies se reproduisent par des vols nuptiaux comme décrit plus haut, ou par fission (un groupe d'ouvrières creuse simplement un nouveau trou et élève de nouvelles reines). Les membres de différentes colonies se reconnaissent entre eux grâce à leur odeur. Les sociétés de fourmis ont une division du travail (polyéthisme d'âge et de caste), une communication entre individus et une capacité à résoudre des problèmes complexes. L'entomologiste américain W. M. D.",
+  "RAG_bge": "Les colonies de fourmis sont appelées des \"colonies stationnaires\".",
+  "RAG_bm25": "Les colonies de fourmis sont appelées des colonies de fourmis, mais plus précisément, elles sont appelées des colonies de fourmis « antilles » ou des colonies de fourmis « sociales »."
+ },
+ "D06": {
+  "question": "Quelle altitude atteint le plus haut sommet du monde ?",
+  "acceptees": [
+   "8 849",
+   "8 848"
+  ],
+  "source_bge": "Il est aperçu par des Européens pour la première fois en 1847 puis, après quelques années d'observations et de calculs, il est identifié comme le plus haut sommet du monde. Son altitude est établie à 8 849 mètres. L'Everest est le plus haut sommet du monde depuis le niveau de la mer. Il culmine à 8 849 mètres d'altitude dans le Mahalangur Himal, un massif de l'Himalaya, ce qui en fait le point culminant de l'Asie et le plus haut des sept sommets.",
+  "RAG_bge": "8 849 mètres.",
+  "RAG_bm25": "Je ne connais pas la réponse à cette question."
+ },
+ "D07": {
+  "question": "Quels animaux assurent la majorité de la pollinisation des plantes à fleurs ?",
+  "acceptees": [
+   "insectes"
+  ],
+  "source_bge": "90 % des plantes à fleurs sont pollinisées par des animaux, principalement des insectes, les espèces végétales ayant développé des organes floraux parfois extrêmement complexes afin d'attirer les pollinisateurs. Il apparaît dès lors que le maintien des interactions existantes entre les plantes et leurs animaux pollinisateurs, soit crucial pour la conservation de nombreuses Angiospermes. Chez les angiospermes, ou plantes à fleurs, la fleur est le siège des organes de la reproduction.",
+  "RAG_bge": "Les insectes assurent la majorité de la pollinisation des plantes à fleurs.",
+  "RAG_bm25": "Les insectes assurent la majorité de la pollinisation des plantes à fleurs."
+ },
+ "D08": {
+  "question": "Quels astres provoquent les marées ?",
+  "acceptees": [
+   "Lune et Soleil",
+   "Lune",
+   "Soleil"
+  ],
+  "source_bge": "La Lune et le Soleil sont les seuls corps célestes dont l'influence est notable dans la génération des marées sur la Terre, l'un en raison de sa proximité, l'autre en raison de sa masse. Les marées sont dues à la déformation des océans par les forces d'attraction de la Terre et des corps célestes les plus influents (la Lune et le Soleil).",
+  "RAG_bge": "La Lune et le Soleil sont les seuls corps célestes dont l'influence est notable dans la génération des marées sur la Terre.",
+  "RAG_bm25": "Je ne connais pas d'information précise sur les astres qui provoquent les marées. La question mentionne que les marées terrestres sont capables de déclencher des tremblements de terre de"
+ },
+ "D09": {
+  "question": "Quel produit alimentaire majeur extrait-on des olives ?",
+  "acceptees": [
+   "huile d'olive",
+   "huile"
+  ],
+  "source_bge": "subsp. europaea) est un arbre fruitier qui produit les olives, un fruit consommé sous diverses formes et dont on extrait une des principales huiles alimentaires, l'huile d'olive. Les autres olives, abîmées ou récoltées mécaniquement, seront broyées et pressées afin d'en extraire l'huile, qui est un pur jus de fruit et l'une des meilleures huiles alimentaires connues. Les olives sont ensuite mises dans une machine spéciale utilisant les noyaux pour finement broyer la pulpe.",
+  "RAG_bge": "L'huile d'olive.",
+  "RAG_bm25": "L'huile d'olive."
+ },
+ "D10": {
+  "question": "De quelles feuilles le koala se nourrit-il presque exclusivement ?",
+  "acceptees": [
+   "eucalyptus"
+  ],
+  "source_bge": "Les koalas se nourrissent presque exclusivement de feuilles et d'écorces ainsi que de fruits d'espèces bien précises d'eucalyptus. Ils étendent tout d'abord leurs bras et cueillent avec grande précaution une feuille bien choisie, de préférence les feuilles les plus vieilles, où les toxines ne sont plus aussi concentrées. Les koalas boivent extrêmement rarement. Le koala est étroitement lié à l'eucalyptus ou gommier, dont il ne mange que les feuilles de certaines espèces.",
+  "RAG_bge": "Le koala se nourrit presque exclusivement de feuilles et d'écorces d'eucalyptus.",
+  "RAG_bm25": "Le koala se nourrit presque exclusivement de feuilles et d'écorces d'eucalyptus."
+ },
+ "D11": {
+  "question": "Dans quelle mer la Seine se jette-t-elle ?",
+  "acceptees": [
+   "Manche"
+  ],
+  "source_bge": "La Seine est un fleuve français long de 774,76 km, qui coule dans le Bassin parisien et irrigue notamment les villes de Troyes, Paris (la capitale de la France), Rouen et Le Havre. Sa source se situe à 446 m d'altitude à Source-Seine, en Côte-d'Or, sur le plateau de Langres, et son cours a une orientation générale du sud-est au nord-ouest. La Seine se jette dans la Manche entre Le Havre et Honfleur.",
+  "RAG_bge": "La Seine se jette dans la Manche.",
+  "RAG_bm25": "La Seine se jette dans la mer du Nord, entre Le Havre et Honfleur."
+ },
+ "D12": {
+  "question": "Dans quelle région du monde la pomme de terre cultivée est-elle native ?",
+  "acceptees": [
+   "Andes",
+   "Amérique du Sud"
+  ],
+  "source_bge": "En revanche, la pomme de terre cultivée est originaire d'une zone restreinte située dans le sud du Pérou et le nord-ouest de la Bolivie, où son utilisation remonte à environ 8 000 ans. Introduite en Europe vers la fin du XVIe siècle à la suite de la découverte de l'Amérique par les conquistadors espagnols, elle s'est rapidement diffusée dans le monde et est en 2015 cultivée dans plus de 150 pays sous presque toutes les latitudes habitées.",
+  "RAG_bge": "La pomme de terre cultivée est native du sud du Pérou et du nord-ouest de la Bolivie.",
+  "RAG_bm25": "La pomme de terre cultivée est native du sud du Pérou et du nord-ouest de la Bolivie."
+ },
+ "D13": {
+  "question": "Quel canal permet de relier la mer Rouge à la Méditerranée ?",
+  "acceptees": [
+   "Suez"
+  ],
+  "source_bge": "Le percement du canal de Suez en 1869 a créé le premier passage d'eau de mer entre la mer Méditerranée et la mer Rouge. Cette dernière étant plus haute que la partie orientale de la Méditerranée, le canal forma un fleuve d'eau salée de la mer Rouge dans la Méditerranée. Traversé par le canal, le Grand Lac Amer (très salé avant le percement) a bloqué la migration des espèces de la mer Rouge vers la Méditerranée pendant plusieurs décennies.",
+  "RAG_bge": "Le canal de Suez.",
+  "RAG_bm25": "Le canal de Suez."
+ },
+ "D15": {
+  "question": "Sur quel continent vivent les manchots empereurs ?",
+  "acceptees": [
+   "Antarctique"
+  ],
+  "source_bge": "Les Manchots empereurs vivent en Antarctique, autour du pôle, entre les latitudes 66° et 77° Sud. Ils se reproduisent généralement sur un pack stable non loin des côtes. Les Manchots empereurs présentent la particularité de se reproduire dans l'une des régions les plus inhospitalières du monde, l'Antarctique, pendant l'hiver : les températures peuvent descendre jusqu'à −60 °C, avec des vents dépassant les 200 km/h.",
+  "RAG_bge": "Antarctique.",
+  "RAG_bm25": "Antarctique."
+ },
+ "D21": {
+  "question": "De quel petit crustacé la baleine bleue se nourrit-elle surtout ?",
+  "acceptees": [
+   "krill"
+  ],
+  "source_bge": "Comme les autres baleines, la baleine bleue se nourrit essentiellement d'un petit crustacé, le krill, de planctons mais également de petits poissons et parfois de calmars. La baleine bleue se nourrit presque exclusivement de krill, bien qu'elle consomme également des copépodes, mais dans des proportions moindres. Les espèces d'euphausiacés consommées par la baleine bleue varient d'un océan à l'autre.",
+  "RAG_bge": "La baleine bleue se nourrit surtout de krill.",
+  "RAG_bm25": "La baleine bleue se nourrit surtout de krill."
+ },
+ "D22": {
+  "question": "Qui a proposé le concept du Big Bang en 1927 ?",
+  "acceptees": [
+   "Georges Lemaître",
+   "Lemaître"
+  ],
+  "source_bge": "Le concept du Big Bang a été proposé en 1927 par l'astrophysicien et chanoine catholique belge Georges Lemaître, qui décrivait dans les grandes lignes l'expansion de l'Univers, avant que celle-ci ne soit mise en évidence par l'astronome américain Edwin Hubble en 1929. Il a été concocté par des détracteurs et se voulait ironique.",
+  "RAG_bge": "Georges Lemaître.",
+  "RAG_bm25": "Georges Lemaître."
+ },
+ "D23": {
+  "question": "Combien de lunes connaît-on à Uranus ?",
+  "acceptees": [
+   "29"
+  ],
+  "source_bge": "Elles sont nommées ainsi 65 ans après par son fils John Herschel. Par ailleurs, William Herschel pense en avoir découvert quatre autres les années suivantes mais leur correspondance avec des lunes existantes n'est pas vérifiée. La vingtaine de lunes restantes est découverte après 1985, pour certaines pendant le survol de Voyager 2 et les autres avec des télescopes au sol. À l'instar des autres planètes géantes, Uranus possède un système d'anneaux et de nombreux satellites naturels : on lui connaît 13 anneaux étroits et 29 lunes.",
+  "RAG_bge": "Selon la source, on connaît 29 lunes à Uranus.",
+  "RAG_bm25": "Selon la source, on connaît 27 lunes autour d'Uranus."
+ },
+ "D24": {
+  "question": "Quelle sonde spatiale a survolé Neptune en 1989 ?",
+  "acceptees": [
+   "Voyager 2"
+  ],
+  "source_bge": "Voyager 2 est la première et unique sonde spatiale à avoir visité Neptune et source de la majorité des connaissances actuelles sur la planète. En 2003, un projet de sonde Neptune Orbiter ayant des objectifs similaires à ceux de Cassini est proposé puis, en 2009, la mission Argo qui aurait visité Jupiter, Saturne, Neptune et un objet de la ceinture de Kuiper. Mais c'est la sonde spatiale Giotto, particulièrement bien équipée en instruments scientifiques, qui collecte les données les plus intéressantes.",
+  "RAG_bge": "Voyager 2.",
+  "RAG_bm25": "Je ne connais pas de sonde spatiale qui ait survolé Neptune en 1989."
+ },
+ "D25": {
+  "question": "Quelle est la longueur de la Loire ?",
+  "acceptees": [
+   "1 006 kilomètres",
+   "1 006 km"
+  ],
+  "source_bge": "La Loire est, avec une longueur de 1 006 kilomètres, le plus long fleuve s'écoulant entièrement en France. Elle prend sa source sur le versant sud du mont Gerbier-de-Jonc au sud-est du Massif central dans le département de l'Ardèche, et se jette dans l'océan Atlantique par un estuaire situé en Loire-Atlantique, dans la région des Pays de la Loire. Son cours est orienté d'abord du sud vers le nord jusqu'aux environs de Briare dans le Loiret, puis vers l'ouest.",
+  "RAG_bge": "La Loire mesure 1 006 kilomètres de longueur.",
+  "RAG_bm25": "La Loire mesure 1 006 kilomètres de longueur."
+ },
+ "D26": {
+  "question": "Sur combien de kilomètres le Sahara s'étend-il d'ouest en est ?",
+  "acceptees": [
+   "5 000 km",
+   "5 000"
+  ],
+  "source_bge": "Il s'étend sur 5 000 km d'ouest en est, de l'océan Atlantique à la mer Rouge, et couvre plus de 8,5 millions de km2 (soit près de 30 % de la surface de l'Afrique), ce qui en fait la plus grande étendue de terre aride d'un seul tenant dans le monde et le troisième désert le plus étendu sur terre. Plus vaste désert chaud du monde, il divise le continent d'est en ouest. C'est ainsi que la steppe du Sahel connaît un dessèchement relativement brutal.",
+  "RAG_bge": "Le Sahara s'étend sur 5 000 km d'ouest en est.",
+  "RAG_bm25": "Le Sahara s'étend sur 5 000 km d'ouest en est."
+ },
+ "D27": {
+  "question": "Quel pourcentage de la surface de l'Antarctique est recouvert de glace ?",
+  "acceptees": [
+   "98 %"
+  ],
+  "source_bge": "Environ 98 % de l'Antarctique est couvert par l'inlandsis de l'Antarctique d'une épaisseur moyenne de 1,6 km. Le bilan hydrique local est donc négatif. Cette superficie de glace est inférieure de 18 % au minimum enregistré en 2007 et 50 % inférieure à la moyenne des années 1980. La glace antarctique représente environ 70 % des réserves d'eau douce disponible planétaire. L'Antarctique occidental connaît actuellement une fonte des glaces.",
+  "RAG_bge": "Environ 98 % de l'Antarctique est recouvert de glace.",
+  "RAG_bm25": "Plus de 50 % de la surface de l'Antarctique est recouvert de glace."
+ },
+ "D28": {
+  "question": "Avec quelle mer la mer Noire communique-t-elle par le détroit du Bosphore ?",
+  "acceptees": [
+   "mer de Marmara",
+   "Marmara"
+  ],
+  "source_bge": "Cette mer communique au sud-ouest par le détroit du Bosphore avec la mer de Marmara, cette dernière étant reliée à la mer Méditerranée par le détroit des Dardanelles. Sur ses côtes ouest et nord, elle communique avec de nombreux limans (lagunes navigables dont la salinité et la turbidité varient avec la saison, et qui servaient de frayères pour le poisson). La mer Noire est située entre l'Europe, le Caucase et l'Anatolie.",
+  "RAG_bge": "La mer Noire communique avec la mer de Marmara par le détroit du Bosphore.",
+  "RAG_bm25": "La mer Noire communique avec la mer de Marmara par le détroit du Bosphore, qui la relie à la mer Méditerranée par le détroit des Dardanelles."
+ },
+ "D29": {
+  "question": "Pour quelle capacité le faucon pèlerin est-il réputé ?",
+  "acceptees": [
+   "le plus rapide du monde en piqué",
+   "rapide"
+  ],
+  "source_bge": "Le Faucon pèlerin (Falco peregrinus) est une espèce robuste de rapaces, de taille moyenne, réputée pour être la plus rapide du monde en piqué. Le faucon a une place en mythologie et en religion. Son archétype est sans doute un Faucon lanier (Falco biarmicus) ou un Faucon pèlerin. Quoi qu'il en soit, le Faucon pèlerin est considéré comme l'oiseau le plus rapide du monde, du moins en piqué.",
+  "RAG_bge": "Le faucon pèlerin est réputé pour être la plus rapide du monde en piqué.",
+  "RAG_bm25": "Le faucon pèlerin est réputé pour sa capacité de vol à grande vitesse, en particulier lors de l'attaque en piqué, où il peut atteindre des vitesses de jusqu'à 320"
+ },
+ "D30": {
+  "question": "Quel astronome américain a découvert Pluton en 1930 ?",
+  "acceptees": [
+   "Clyde Tombaugh",
+   "Tombaugh"
+  ],
+  "source_bge": "Son grand-père qui travaillait à la bibliothèque universitaire d'Oxford en parla à l'astronome Herbert Hall Turner, qui transmit l'idée à ses confrères américains. Le nom de Pluton fut officialisé le 24 mars 1930. Pluton fut découvert en 1930 lors de la recherche d'un corps céleste permettant d'expliquer les perturbations orbitales de Neptune, hypothèse proposée par Percival Lowell comme la planète X.",
+  "RAG_bge": "Je n'ai pas trouvé d'information sur l'astronome américain qui a découvert Pluton en 1930. La question ne fournit pas de source fiable pour confirmer cette information.",
+  "RAG_bm25": "Clyde Tombaugh."
+ },
+ "D31": {
+  "question": "Quelle part de la graine de tournesol est de l'huile ?",
+  "acceptees": [
+   "40 %"
+  ],
+  "source_bge": "L'huile de tournesol est appréciée pour son équilibre en acides gras : elle contient 12 % seulement d'acides gras saturés et beaucoup d'acides gras mono ou poly-insaturés, acide oléique, acide palmitique et surtout acide linoléique, qui est un acide gras essentiel. L'huile de tournesol entre dans la composition des margarines. Le tournesol est, avec le colza et l'olivier, l'une des trois sources principales d'huile alimentaire en Europe.",
+  "RAG_bge": "La réponse est : 40 à 50 % de la graine de tournesol est de l'huile.",
+  "RAG_bm25": "La teneur en huile de la graine de tournesol varie de 40 à 50 %."
+ },
+ "D32": {
+  "question": "Quel félidé est plus grand que le lion ?",
+  "acceptees": [
+   "tigre"
+  ],
+  "source_bge": "Le lion est le deuxième plus grand félidé, après le tigre, et ainsi le plus grand carnivore d'Afrique. La tête du léopard est plus petite et la queue plus longue ; l'allure générale est moins trapue que celle du jaguar. Le guépard (Acinonyx jubatus) est également confondu par le grand public avec le léopard. Plus grand que ce dernier, le guépard est également d'allure plus élancée ; la robe ne comporte pas de rosettes, seulement des points noirs pleins.",
+  "RAG_bge": "Le tigre.",
+  "RAG_bm25": "Le tigre."
+ },
+ "D33": {
+  "question": "Quel est le point culminant de la cordillère des Andes ?",
+  "acceptees": [
+   "Aconcagua"
+  ],
+  "source_bge": "Son altitude moyenne est de 4 000 mètres et elle culmine à l'Aconcagua, à 6 962 mètres, en Argentine. Le sommet du volcan Chimborazo dans les Andes équatoriennes est le point le plus éloigné du centre de la Terre, en raison du renflement du globe au niveau de l'équateur. La cordillère constitue sur 5 308 kilomètres une frontière naturelle entre le Chili et l'Argentine, où se situe l'Aconcagua, point culminant de cette chaîne montagneuse et du continent américain.",
+  "RAG_bge": "Le point culminant de la cordillère des Andes est l'Aconcagua, situé en Argentine, avec une altitude de 6 962 mètres.",
+  "RAG_bm25": "Le point culminant de la cordillère des Andes est l'Aconcagua."
+ },
+ "D34": {
+  "question": "Quel chroniqueur allemand cite pour la première fois le nom de mer Baltique ?",
+  "acceptees": [
+   "Adam de Brême"
+  ],
+  "source_bge": "Le nom de « mer Baltique » apparaît pour la première fois au XIe siècle, sous la plume du chroniqueur allemand Adam de Brême qui parle de Mare Balticum (dans l'Antiquité, Tacite l'appelle « mer des Suèves » (Mare Suebicum) et Ptolémée « océan des Sarmates », d'après les peuples du même nom). La mer Baltique est mentionnée il y a près de 2 000 ans dans la Germania de Tacite, qui la nomme Mare Suebicum.",
+  "RAG_bge": "Adam de Brême.",
+  "RAG_bm25": "Adam de Brême."
+ },
+ "D35": {
+  "question": "De quelle famille l'orque est-elle la plus grande espèce ?",
+  "acceptees": [
+   "dauphins océaniques",
+   "dauphins",
+   "Delphinidés"
+  ],
+  "source_bge": "L'orque, ou épaulard (Orcinus orca), est une espèce de mammifère marin du micro-ordre des cétacés à dents (les Odontocètes), la plus grande de la famille des dauphins océaniques (les Delphinidés). Les orques, les plus grands delphinidés, animent les plus anciennes légendes, ce qui explique qu'elles sont mises en scène dans des films et la littérature. Type A : typiquement nomades, rencontrées autour de tout le continent antarctique, ce sont les orques les plus imposantes.",
+  "RAG_bge": "L'orque est la plus grande espèce de la famille des Delphinidés.",
+  "RAG_bm25": "L'orque est la plus grande espèce de la famille des dauphins océaniques (les Delphinidés)."
+ },
+ "D36": {
+  "question": "Quel est le nom du plus vieux cheval connu ?",
+  "acceptees": [
+   "Old Billy"
+  ],
+  "source_bge": "Old Billy est le plus vieux cheval connu. Présumé né en 1760, il est mort le 27 novembre 1822, à l'âge de 62 ans. Le Vizir, un petit cheval Arabe gris, est la plus célèbre monture de Napoléon Ier. Le plus vieux cheval connu, Old Billy, est mort à 62 ans. Une étude génétique réalisée sur un fragment d'os de cheval vieux d'environ 735 000 ans a permis de dater l'apparition de l'ancêtre commun à tous les Équidés modernes à quatre millions d'années.",
+  "RAG_bge": "Old Billy.",
+  "RAG_bm25": "Le nom du plus vieux cheval connu est Old Billy."
+ },
+ "D37": {
+  "question": "Comment appelle-t-on le petit de l'ânesse ?",
+  "acceptees": [
+   "ânon"
+  ],
+  "source_bge": "La femelle porte le nom d'ânesse et le petit, d'ânon. Un mâle reproducteur s'appelle un baudet. L'ânesse, quant à elle, « mâche » et couche ses oreilles en arrière à chaque chevauchée. L'ânesse appelle le mâle. C'est d'ailleurs l'une des rares occasions où une ânesse s'exprime par braiement. Baudet est le nom donné au mâle reproducteur. Les femelles, appelées ânesses, mettent bas après douze mois de gestation un petit nommé ânon.",
+  "RAG_bge": "L'ânon.",
+  "RAG_bm25": "L'ânesse porte le nom d'ânesse, et le petit s'appelle l'ânon."
+ },
+ "D38": {
+  "question": "Combien pesait le tigre de Sibérie abattu en 1950 qui détient le record de masse ?",
+  "acceptees": [
+   "384 kg"
+  ],
+  "source_bge": "Le record de masse est détenu par un tigre de Sibérie abattu en 1950, qui pesait 384 kg. Le tigre est le plus grand félin du monde. Les mensurations du tigre varient fortement d'une sous-espèce à l'autre : un tigre de Sumatra mâle ne pèse pas plus de 140 kg pour 2,3 mètres de longueur totale, tandis qu'un tigre de Sibérie peut atteindre les 300 kg pour 3,3 mètres de long.",
+  "RAG_bge": "Le tigre de Sibérie abattu en 1950 qui détient le record de masse pesait 384 kg.",
+  "RAG_bm25": "Le tigre de Sibérie abattu en 1950 qui détient le record de masse pesait 384 kg."
+ },
+ "D39": {
+  "question": "Quelle vitesse atteint le léopard lors d'un sprint ?",
+  "acceptees": [
+   "60 km/h"
+  ],
+  "source_bge": "Lors d'un sprint, la vitesse du léopard atteint 60 km/h. Le léopard peut sauter sans élan sur six mètres de long et trois mètres de haut. Le guépard parcourt quelque sept ou huit mètres en une seule foulée et accomplit quatre foulées à la seconde. Un sprint l'amène à 70 km/h en deux secondes puis 90 km/h une seconde plus tard. Par ailleurs, un guépard en captivité a atteint la vitesse record de 112 km/h, mais on estime cependant qu'il ne peut maintenir sa vitesse que sur 300 à 400 mètres.",
+  "RAG_bge": "Je ne connais pas la réponse précise à cette question. La source fournie ne fournit pas d'informations sur la vitesse du léopard lors d'un sprint.",
+  "RAG_bm25": "La vitesse du léopard lors d'un sprint est de 60 km/h."
+ },
+ "D40": {
+  "question": "Combien de chromosomes compte le génome du loup ?",
+  "acceptees": [
+   "78"
+  ],
+  "source_bge": "Le génome de l'espèce est composé de 78 chromosomes. Le premier génome de novo de référence d'une sous-espèce naturelle du loup (Canis lupus lupus) a été révélé en 2017 et compte un total de 2,34 milliards de bases d'ADN assemblées. Le génome de la Girafe comporte 2,44 Gb (milliards de paires de bases), et 97,95 % des bases nucléiques ont pu être attribuées à l'un des n = 15 chromosomes différents.",
+  "RAG_bge": "Je n'ai pas trouvé d'information précise sur le nombre de chromosomes dans le génome du loup. La source fournie ne mentionne pas explicitement le nombre de chromosomes.",
+  "RAG_bm25": "D'après la source, le génome du loup compte 78 chromosomes."
+ },
+ "D41": {
+  "question": "Comment s'appelle la femelle du cerf élaphe ?",
+  "acceptees": [
+   "biche"
+  ],
+  "source_bge": "La femelle est la biche, le petit est le faon. Ensuite, de six mois à un an, on l'appelle « hère » s'il s'agit d'un mâle, la femelle conserve le nom de « faon » jusqu'à un an. Le Cerf élaphe (Cervus elaphus) est une espèce de grands cervidés des milieux tempérés d'Europe, d'Afrique du Nord et d'Asie occidentale. Son nom est un pléonasme, car « élaphe » signifie déjà « cerf » en grec.",
+  "RAG_bge": "La femelle du cerf élaphe s'appelle une biche.",
+  "RAG_bm25": "Faon."
+ },
+ "D42": {
+  "question": "Quand est mort Sudan, le dernier mâle du rhinocéros blanc du Nord ?",
+  "acceptees": [
+   "19 mars 2018"
+  ],
+  "source_bge": "Sudan, le dernier individu mâle de la sous-espèce C. s. cottoni, le « Rhinocéros blanc du Nord », est mort le 19 mars 2018. La sous-espèce nominale C. En 2018, on ne compte plus qu'un spécimen mâle de rhinocéros blanc du Nord, Sudan, qui meurt de maladie, euthanasié le 19 mars de cette année-là. En 2018 le dernier mâle de la sous-espèce est mort, âgé de 45 ans, dans la réserve d'Ol Pejeta.",
+  "RAG_bge": "Le dernier mâle du rhinocéros blanc du Nord, Sudan, est mort le 19 mars 2018.",
+  "RAG_bm25": "Le dernier mâle du rhinocéros blanc du Nord, Sudan, est mort le 19 mars 2018."
+ },
+ "D43": {
+  "question": "Combien pèse environ un éléphant de savane d'Afrique mâle ?",
+  "acceptees": [
+   "6 tonnes"
+  ],
+  "source_bge": "L'éléphant de savane d'Afrique est plus grand que l'éléphant d'Asie. Il s'agit du plus grand (en volume, car la girafe est plus grande, en hauteur) des animaux terrestres vivant actuellement, qui mesure en moyenne 4 mètres au garrot et pèse environ 6 tonnes pour le mâle et 4 tonnes pour la femelle. Cette espèce se rencontre en prairie, marécage et bord de fleuve, jusqu'en Afrique du Sud. La taille de la femelle représente environ deux tiers de celle du mâle.",
+  "RAG_bge": "Selon la source, un éléphant de savane d'Afrique mâle pèse environ 6 tonnes.",
+  "RAG_bm25": "6 tonnes."
+ },
+ "D44": {
+  "question": "En quelle année le lapin de garenne a-t-il été introduit en Australie ?",
+  "acceptees": [
+   "1859"
+  ],
+  "source_bge": "À peine un demi-siècle plus tard, la population de lapins de garenne s'élevait à 30 millions d'individus et mettait en danger l'agriculture et l'équilibre écologique local. Parallèlement, le « lapin de garenne » est passé de la garenne au clapier aux environs de l'an 1000, puis du statut d'animal sauvage à celui d'animal domestique : le lapin domestique, qui a donné naissance à de nombreuses races d'élevage par la suite.",
+  "RAG_bge": "Je n'ai pas trouvé d'information sur l'année d'introduction du lapin de garenne en Australie.",
+  "RAG_bm25": "Je n'ai pas trouvé d'information précise sur l'année d'introduction du lapin de garenne en Australie."
+ },
+ "D45": {
+  "question": "Quel est le poids moyen d'un lièvre d'Europe adulte ?",
+  "acceptees": [
+   "3,8 kg"
+  ],
+  "source_bge": "Un poids moyen de 2,5 kg est atteint à l'âge de 2 mois et demi, soit à peu près le poids d'un adulte chétif. son poids moyen (3,8 kg pour l'adulte) est plus élevé que celui d'un lapin de garenne (1,4 kg) ; À 4 mois le jeune lièvre approche la taille et le poids d'un adulte moyen ou le dépasse (jusqu'à 4 kg). Le lièvre d'Europe vit environ 10 ans.",
+  "RAG_bge": "Le poids moyen d'un lièvre d'Europe adulte est de 3,8 kg.",
+  "RAG_bm25": "Le poids moyen d'un lièvre d'Europe adulte est de 3,8 kg."
+ },
+ "D46": {
+  "question": "Quelle masse moyenne a l'écureuil d'Eurasie ?",
+  "acceptees": [
+   "340 grammes"
+  ],
+  "source_bge": "L'Écureuil d'Eurasie pèse en moyenne 340 grammes pour une taille (sans la queue) de 18 à 25 cm, plus 16 à 20 cm pour sa queue aussi longue que le corps. L'Écureuil d'Eurasie cherche sa nourriture d'abord en haut des arbres, surtout en début et en fin de journée. C'est un animal omnivore. L'Écureuil roux ou Écureuil d'Eurasie a pour nom scientifique Sciurus vulgaris.",
+  "RAG_bge": "340 grammes.",
+  "RAG_bm25": "340 grammes."
+ },
+ "D47": {
+  "question": "Jusqu'à quelle fréquence le hérisson d'Europe entend-il les ultrasons ?",
+  "acceptees": [
+   "85 kHz"
+  ],
+  "source_bge": "L'ouïe des hérissons d'Europe leur permet d'entendre des ultrasons inaudibles pour les humains, jusqu'à 85 kHz (pour comparaison, les humains n'entendent que jusqu'à 20 kHz, les chiens jusqu'à 45 kHz et les chats jusqu'à 65 kHz). Son ouïe est particulièrement sensible dans les hautes fréquences : il perçoit des ultrasons jusqu'à 50 000 Hz alors que l'oreille humaine est limitée à 20 000 Hz.",
+  "RAG_bge": "Jusqu'à 85 kHz.",
+  "RAG_bm25": "Jusqu'à 85 kHz."
+ },
+ "D48": {
+  "question": "Combien d'espèces vivantes de cachalots existe-t-il ?",
+  "acceptees": [
+   "trois"
+  ],
+  "source_bge": "L'étude génomique des cachalots a récemment révélé que l'espèce, avant qu'elle ne soit chassée par les baleiniers avait déjà été décimée pour une autre raison. Les douze mille cachalots d'Antarctique contribuent ainsi à permettre l'absorption d'environ quatre cent mille tonnes de carbone (environ deux fois ce que les cachalots émettent en respirant). Ceci a été confirmé par d'autres études.",
+  "RAG_bge": "Je n'ai pas trouvé d'information précise sur le nombre d'espèces de cachalots vivantes. Cependant, il est mentionné que les douze mille cachalots d'Antarctique",
+  "RAG_bm25": "Il existe trois espèces vivantes de cachalots : le grand cachalot, le cachalot pygmée et le cachalot nain."
+ },
+ "D49": {
+  "question": "Quelle est l'envergure de l'aigle royal ?",
+  "acceptees": [
+   "1,8 et 2,34 m"
+  ],
+  "source_bge": "L'Aigle royal est un grand rapace marron foncé, aux larges ailes. Sa taille est variable : il mesure de 66 à 90 cm de longueur, et son envergure est généralement comprise entre 1,8 et 2,34 m. Chez la plus grande des sous-espèces, A. L'œil de l'adulte est brun foncé, et possède une vue huit fois plus perçante que celle de l'humain. L'Aigle royal (Aquila chrysaetos) est une espèce d'oiseaux de la famille des Accipitridae.",
+  "RAG_bge": "L'envergure de l'Aigle royal est généralement comprise entre 1,8 et 2,34 m.",
+  "RAG_bm25": "L'envergure de l'Aigle royal est généralement comprise entre 1,8 et 2,34 m."
+ },
+ "D50": {
+  "question": "Quel poids moyen a un canard colvert mâle ?",
+  "acceptees": [
+   "1,2 kg"
+  ],
+  "source_bge": "Le colvert mesure de 50 à 68 cm de long pour un poids moyen de 1,2 kg pour le mâle et 1,1 kg pour la femelle (valeurs extrêmes : 850 et 1 400 g) et une envergure de 75 à 100 cm. Selon Guillemain et al. (2010) le poids moyen du Canard colvert (comme celui de la Sarcelle d'hiver (Anas crecca)) a augmenté de 12 % en 30 ans (de 1960 à 2000) sans changement de taille, ce qui pourrait en partie être expliqué par le réchauffement climatique.",
+  "RAG_bge": "Le poids moyen d'un canard colvert mâle est de 1,2 kg.",
+  "RAG_bm25": "Le poids moyen d'un canard colvert mâle est de 1,2 kg."
+ },
+ "D51": {
+  "question": "De combien la femelle de la chouette hulotte est-elle plus lourde que le mâle ?",
+  "acceptees": [
+   "25 %"
+  ],
+  "source_bge": "Cette espèce présente un dimorphisme sexuel, la femelle étant plus grande que le mâle d'environ 5 %, et plus lourde de 25 %. À peine plus grande que la chouette effraie des clochers avec qui elle partage une grande partie de son habitat en Europe, la chouette hulotte est d'une envergure légèrement moindre, et elle est nettement plus trapue qu'elle et de silhouette plus ronde, puisqu'elle pèse presque le double. Il existe aussi une variante de plumage rousse.",
+  "RAG_bge": "La femelle de la chouette hulotte est plus lourde que le mâle de 25 %.",
+  "RAG_bm25": "La femelle de la chouette hulotte est plus lourde que le mâle de 25 %."
+ },
+ "D52": {
+  "question": "Comment appelle-t-on la bosse sur le bec du cygne tuberculé ?",
+  "acceptees": [
+   "tubercule"
+  ],
+  "source_bge": "Le Cygne tuberculé ou Cygne muet (Cygnus olor) est une espèce d'oiseaux de la famille des Anatidae. Le premier nom de l'animal provient de la bosse qu'il a sur le bec, appelée tubercule, et le second du fait qu'il émet de rares cris plutôt de faible puissance. Le bec est orange avec un onglet noir au bout. Une bosse noire est présente à la base : le tubercule. Le qualificatif de tuberculé est en rapport avec l'excroissance à la base du bec.",
+  "RAG_bge": "La bosse sur le bec du cygne tuberculé est appelée \"tubercule\".",
+  "RAG_bm25": "La bosse sur le bec du cygne tuberculé s'appelle une tubercule."
+ },
+ "D53": {
+  "question": "En quelle année le mot chlorophylle a-t-il été composé ?",
+  "acceptees": [
+   "1816"
+  ],
+  "source_bge": "Les chlorophylles (mot composé en 1816 à partir du grec ancien χλωρός / khlôrós (« vert ») et φύλλον / phúllon (« feuille ») sont les principaux pigments assimilateurs des végétaux photosynthétiques. Leur nom est introduit par Joseph Bienaimé Caventou et Joseph Pelletier en 1816. la chlorophylle d : identifiée en 1943 chez les cyanobactéries,",
+  "RAG_bge": "La réponse est : 1816.",
+  "RAG_bm25": "Le mot chlorophylle a été composé en 1816."
+ },
+ "D54": {
+  "question": "Combien d'espèces d'arbres compte la planète, selon les estimations ?",
+  "acceptees": [
+   "60 000 et 100 000"
+  ],
+  "source_bge": "Selon les estimations, la planète compte entre 60 000 et 100 000 espèces d'arbres. Selon une étude publiée en 2017 par l'association Botanic Gardens Conservation International (BGCI), il existerait 60 065 espèces d'arbres différentes dans le monde. Selon les estimations, la planète compte entre 60 000 et 100 000 espèces d'arbres. Les forêts tempérées n'hébergent qu'une dizaine à une quinzaine d'espèces d'arbres par hectare.",
+  "RAG_bge": "Selon les estimations, la planète compte entre 60 000 et 100 000 espèces d'arbres.",
+  "RAG_bm25": "Selon les estimations, la planète compte entre 60 000 et 100 000 espèces d'arbres."
+ },
+ "D55": {
+  "question": "Quel botaniste crée la base du système moderne de classification scientifique ?",
+  "acceptees": [
+   "Carl von Linné",
+   "Linné"
+  ],
+  "source_bge": "Enfin, Carl von Linné (1707-1778), botaniste du roi de Suède, crée la base du système moderne de classification scientifique et codifie la nomenclature binominale des végétaux et des animaux. Ces deux groupes deviennent des règnes, végétal et animal. Sa classification des plantes basée sur le « système sexuel » (nombre d'étamines) divise les groupes naturels, et est encore un obstacle au progrès en systématique.",
+  "RAG_bge": "Carl von Linné (1707-1778).",
+  "RAG_bm25": "Carl von Linné (1707-1778)."
+ },
+ "D56": {
+  "question": "Quel gène est nécessaire à la mise en place des ovules ?",
+  "acceptees": [
+   "gène D"
+  ],
+  "source_bge": "Deux gènes supplémentaires ont été découverts ultérieurement, le gène D nécessaire à la mise en place des ovules et le gène E nécessaire au développement des quatre verticilles (calice, corolle, androcée, gynécée) et des ovules. La formation des fleurs est contrôlée par 3 gènes principaux : A, B et C. Le gène A agit sur le développement des sépales et des pétales, le gène B sur le développement des pétales et des étamines et enfin le gène C, sur le développement des étamines et du pistil.",
+  "RAG_bge": "Le gène D est nécessaire à la mise en place des ovules.",
+  "RAG_bm25": "Le gène D est nécessaire à la mise en place des ovules."
+ },
+ "D57": {
+  "question": "Vers quelle année le mot sanglier est-il attesté ?",
+  "acceptees": [
+   "1140"
+  ],
+  "source_bge": "Le substantif masculin sanglier est attesté vers 1140 sous les formes sengler et senglier. Bien qu'assez peu représenté sur les peintures et gravures rupestres, on sait par les archéologues que le sanglier était chassé durant la Préhistoire. Le Moyen Âge européen a repris cette symbolique en héraldique où le sanglier est très représenté (notamment dans les Ardennes), et aussi dans le vocabulaire de l'escrime (garde de la « dent du sanglier »).",
+  "RAG_bge": "Le mot \"sanglier\" est attesté vers 1140.",
+  "RAG_bm25": "Le mot \"sanglier\" est attesté vers 1140."
+ },
+ "D58": {
+  "question": "Comment appelle-t-on les petites bandes de kangourous roux ?",
+  "acceptees": [
+   "mobs"
+  ],
+  "source_bge": "Le kangourou roux (Macropus rufus ; en anglais : Red Kangaroo) est le plus grand de tous les kangourous et le plus grand marsupial vivant. On le retrouve à travers tout le pays australien, évitant seulement les secteurs plus fertiles dans le sud, la côte est et les forêts tropicales nordiques. On le trouve dans la plupart des zones sèches de la partie centrale du continent australien où il vit en petites bandes appelées mobs («foules»).",
+  "RAG_bge": "Les petites bandes de kangourous roux sont appelées des \"mobs\" (ou \"foules\").",
+  "RAG_bm25": "Les petites bandes de kangourous roux sont appelées \"mobs\" (ou \"foules\")."
+ },
+ "D59": {
+  "question": "Quel poids a un rouge-gorge familier ?",
+  "acceptees": [
+   "seize à vingt-deux grammes"
+  ],
+  "source_bge": "Le rouge-gorge est légèrement plus petit qu'un moineau, avec une taille de 12,5 à quatorze centimètres et un poids de seize à vingt-deux grammes. Il est rondelet et haut sur pattes, ses yeux noirs sont également caractéristiques. Sa nature peu farouche et son plumage attractif l'ont rendu populaire chez des générations de jardiniers. Le rouge-gorge fait partie d'une espèce d'oiseau très active, dont les adultes patrouillent et défendent vivement leur territoire.",
+  "RAG_bge": "Le poids d'un rouge-gorge familier est de seize à vingt-deux grammes.",
+  "RAG_bm25": "Le poids d'un rouge-gorge familier est de seize à vingt-deux grammes."
+ },
+ "D60": {
+  "question": "Quel autre nom donne-t-on au grand dauphin ?",
+  "acceptees": [
+   "Souffleur"
+  ],
+  "source_bge": "Noms vulgaires (vulgarisation scientifique) : Grand dauphin, Souffleur, Dauphin à gros nez, Dauphin souffleur, Dauphin nesarnak, Grand souffleur, Tursiops, Tursiops nesarnak, Gros dauphin gris, Grand dauphin commun, Grande dauphin [sic], Souffleur à gros nez, Tursiops soufleur [sic], Tursiops tronqué Il existe deux populations assez distinctes : une côtière et une pélagique.",
+  "RAG_bge": "Selon la source, le grand dauphin est également connu sous le nom de Tursiops.",
+  "RAG_bm25": "Selon la source, le grand dauphin est également connu sous le nom de Tursiops."
+ },
+ "D61": {
+  "question": "Quelle masse peut atteindre un ours brun ?",
+  "acceptees": [
+   "130 à 700 kg"
+  ],
+  "source_bge": "L'Ours brun (Ursus arctos) est une espèce de mammifères de l'ordre des Carnivores et de la famille des Ursidés. Originaire d'Eurasie et d'Amérique du Nord, c'est un animal de grande taille et à la stature imposante, pouvant atteindre une masse corporelle de 130 à 700 kg. Les ours bruns pèsent généralement entre 80 à 600 kg, les mâles étant plus lourds que les femelles.",
+  "RAG_bge": "Une masse corporelle de 130 à 700 kg.",
+  "RAG_bm25": "Selon la source, un ours brun peut atteindre une masse corporelle de 130 à 700 kg."
+ },
+ "D62": {
+  "question": "À quelle famille appartient la loutre d'Europe ?",
+  "acceptees": [
+   "Mustélidés"
+  ],
+  "source_bge": "Lutra lutra, la Loutre, mais plus spécifiquement désignée sous les terminologies de Loutre d'Europe, ou plutôt d'Eurasie, est une espèce de mammifères carnivores de la famille des Mustélidés. Espèce nominale de la sous-famille des Lutrinés, elle est également appelée sous les noms de Loutre commune ou vulgaire, puisque le nom commun « loutre » désigne cette espèce au sens strict. La loutre d'Eurasie est le membre type de la sous-famille des lutrinae.",
+  "RAG_bge": "La loutre d'Europe appartient à la famille des Mustélidés.",
+  "RAG_bm25": "La loutre d'Europe appartient à la famille des Mustélidés."
+ },
+ "D63": {
+  "question": "Combien de kilomètres représente environ une année-lumière ?",
+  "acceptees": [
+   "9 461 milliards"
+  ],
+  "source_bge": "Elle est égale à la distance parcourue par la lumière dans le vide pendant une année julienne, soit environ 9 461 milliards de kilomètres, soit encore, en ordre de grandeur, environ 10 billions de kilomètres (1013 kilomètres), 10 pétamètres ou environ 0,3 parsec. En valeur arrondie, une année-lumière vaut donc 9,461 Pm, soit 9,461 × 1015 m. Par approximation, l'année-lumière est souvent arrondie à 1013 km, soit 10 000 000 000 000 (dix mille milliards) de kilomètres.",
+  "RAG_bge": "Une année-lumière représente environ 9 461 milliards de kilomètres.",
+  "RAG_bm25": "Une année-lumière représente environ 9 461 milliards de kilomètres."
+ },
+ "D66": {
+  "question": "Combien de temps dure en moyenne la rotation de la Terre sur son axe ?",
+  "acceptees": [
+   "23 h 56 min"
+  ],
+  "source_bge": "La rotation de la Terre autour de son axe est un mouvement complexe dont la composante principale est une rotation effectuée en moyenne en 23 h 56 min 4,1 s. L'axe de rotation est incliné sur l'écliptique en moyenne de 23° 26′ ; cette inclinaison est la cause des saisons. C'est parce que la Terre tourne autour du Soleil en même temps qu'elle tourne sur elle-même que le jour solaire dure quelques minutes de plus, soit 24 heures.",
+  "RAG_bge": "La rotation de la Terre sur son axe dure en moyenne 23 h 56 min 4,1 s.",
+  "RAG_bm25": "La rotation de la Terre sur son axe dure en moyenne 23 h 56 min 4,1 s."
+ },
+ "D67": {
+  "question": "À quelle date le télescope spatial James Webb a-t-il été lancé ?",
+  "acceptees": [
+   "25 décembre 2021"
+  ],
+  "source_bge": "Le télescope James Webb a été lancé le 25 décembre 2021 par une fusée Ariane 5, depuis la base de Kourou en Guyane française. Le télescope spatial James Webb est lancé le 25 décembre 2021 depuis le centre spatial de Kourou en Guyane par une fusée Ariane 5 ECA. La fenêtre de lancement de l'observatoire spatial James Webb comporte peu de contraintes et le lancement peut avoir lieu 270 jours par an.",
+  "RAG_bge": "Le télescope spatial James Webb a été lancé le 25 décembre 2021.",
+  "RAG_bm25": "Le télescope spatial James Webb a été lancé le 25 décembre 2021."
+ },
+ "D68": {
+  "question": "Quelle superficie de terres couvre l'Asie ?",
+  "acceptees": [
+   "43 810 582 km2"
+  ],
+  "source_bge": "L'Asie est le plus grand des sept continents ; il peut aussi être considéré comme un sous-continent de l'Eurasie. Sa superficie est de 43 810 582 km2. Avec 43 810 582 km2 de terres et 4,3 milliards d'habitants, l'Asie est le plus grand continent (8,6 % de la surface totale terrestre ou 29,4 % des terres émergées) et le plus peuplé (environ 60 % de la population mondiale).",
+  "RAG_bge": "43 810 582 km2.",
+  "RAG_bm25": "Je n'ai pas trouvé d'information précise sur la superficie de la Terre couverte par l'Asie. Cependant, selon la source fournie, l'Asie est le plus grand continent, mais son"
+ },
+ "D69": {
+  "question": "Quelle est la population de l'Europe, dans son acception la plus commune ?",
+  "acceptees": [
+   "743 millions"
+  ],
+  "source_bge": "Dans son acception la plus commune, le continent européen couvre une superficie d'environ 10 180 000 km2 et a une population d'environ 743 millions d'habitants : les Européens. Il s'agit du deuxième plus petit continent couvrant un peu moins de 4 % des terres émergées. En termes absolus, l'Europe et, a fortiori, l'Union européenne, est cependant un « nain démographique ». Le continent (env. 740 millions d'habitants ; UE env.",
+  "RAG_bge": "La population de l'Europe, dans son acception la plus commune, est d'environ 743 millions d'habitants.",
+  "RAG_bm25": "La population de l'Europe, dans son acception la plus commune, est d'environ 743 millions d'habitants."
+ },
+ "D70": {
+  "question": "Quelle est la profondeur moyenne des océans ?",
+  "acceptees": [
+   "3 682 mètres"
+  ],
+  "source_bge": "Leur volume total atteint 1,37 milliard de kilomètres cubes et leur profondeur moyenne est de l'ordre de 3 700 à 3 800 mètres. Près de la moitié des eaux océaniques dépasse 3 000 m de profondeur ; le point le plus profond est la fosse des Mariannes, avec 10 984 ± 25 m. Avec une profondeur moyenne de 3 682 mètres, les océans représentent 96 % du volume biosphérique. Sa profondeur moyenne est de 3 926 mètres sans les mers bordières et de 3 332 m avec ces dernières.",
+  "RAG_bge": "La profondeur moyenne des océans est de 3 682 mètres.",
+  "RAG_bm25": "La profondeur moyenne des océans est de 3 682 mètres."
+ },
+ "D71": {
+  "question": "Quelle part de sa surface la Terre recouvre-t-elle d'eau liquide ?",
+  "acceptees": [
+   "71 %"
+  ],
+  "source_bge": "Environ 71 % de la surface est couverte d'océans d'eau salée, les 29 % restants étant des continents et des îles. L'eau liquide, nécessaire à la vie telle que nous la connaissons, est très abondante sur Terre, et aucune autre planète n'a encore été découverte avec de telles étendues d'eau liquide (lacs, mers, océans) à sa surface. Environ 70,8 % de la surface du globe est recouverte par de l'eau et une grande partie du plateau continental se trouve sous le niveau de la mer.",
+  "RAG_bge": "Selon la source, environ 70,8 % de la surface du globe est recouverte d'eau liquide.",
+  "RAG_bm25": "D'après la source fournie, il n'est pas précisé quelle part de sa surface la Terre recouvre d'eau liquide. Cependant, on sait que l'eau liquide est très abondante"
+ },
+ "D72": {
+  "question": "Quel pourcentage des étoiles de notre galaxie finiront en naines blanches ?",
+  "acceptees": [
+   "96 %"
+  ],
+  "source_bge": "Début 2009, le projet Research Consortium on Nearby Stars dénombre huit naines blanches dans les cent systèmes stellaires les plus proches du Système solaire, mais étant donné la rareté des étoiles de grande masse, elles représentent le destin de 96 % des étoiles de notre galaxie. À la fin de leur vie, ces étoiles ont fusionné la plus grande partie de leur hydrogène en hélium. La pression et la température du cœur augmentant, la fusion de l'hélium commence, produisant des éléments plus lourds et en particulier le carbone.",
+  "RAG_bge": "Selon la source, 96 % des étoiles de notre galaxie finiront en naines blanches.",
+  "RAG_bm25": "Selon la source, 96 % des étoiles de notre galaxie finiront en naines blanches."
+ },
+ "D74": {
+  "question": "En quelle année a été observée la dernière supernova de la galaxie d'Andromède ?",
+  "acceptees": [
+   "1885"
+  ],
+  "source_bge": "Il s'agit de la première supernova vue depuis l'invention du télescope, et de la seule connue dans la galaxie d'Andromède. Les écrits plus anciens parlant de l'observation de supernovas utilisent le terme de « nova » : c'est, par exemple, le cas des rapports d'observation de la dernière supernova observée, en 1885 dans la galaxie d'Andromède, SN 1885A (voir les références dans l'article correspondant).",
+  "RAG_bge": "La dernière supernova de la galaxie d'Andromède a été observée en 1885.",
+  "RAG_bm25": "La dernière supernova de la galaxie d'Andromède a été observée en 1885."
+ },
+ "D75": {
+  "question": "Quel astronome élabore en 1750 un modèle de la Galaxie ?",
+  "acceptees": [
+   "Thomas Wright"
+  ],
+  "source_bge": "L'astronome Thomas Wright élabore, en 1750, un modèle de la Galaxie, qui est repris par le philosophe Emmanuel Kant, lequel avance que les nébuleuses observées dans le ciel sont des « univers-îles ». Thomas Wright, dans son ouvrage An Original Theory or New Hypothesis of the Universe (1750), étudie la structure de la Galaxie et imagine qu'elle forme un nuage aplati.",
+  "RAG_bge": "Thomas Wright.",
+  "RAG_bm25": "Thomas Wright."
+ },
+ "D76": {
+  "question": "Entre les orbites de quelles planètes se trouve la ceinture d'astéroïdes ?",
+  "acceptees": [
+   "Mars et de Jupiter"
+  ],
+  "source_bge": "La ceinture principale d'astéroïdes (parfois simplement ceinture d'astéroïdes ou ceinture principale) est une formation du système solaire située entre les orbites de Mars et de Jupiter. La découverte d'Astrée en 1845 ainsi que de dizaines d'autres astéroïdes situés entre Mars et Jupiter durant la décennie suivante permit de mettre fin au débat et d'établir définitivement l'existence d'une ceinture d'astéroïdes entre les orbites de Mars et de Jupiter.",
+  "RAG_bge": "La ceinture d'astéroïdes se trouve entre les orbites de Mars et de Jupiter.",
+  "RAG_bm25": "La ceinture d'astéroïdes se trouve entre les orbites de Mars et de Jupiter."
+ },
+ "D77": {
+  "question": "Quel diamètre avait le télescope de l'observatoire du Mont Wilson ?",
+  "acceptees": [
+   "2,53 m"
+  ],
+  "source_bge": "Le pionnier fut le télescope de 2,53 m de diamètre de l'observatoire du Mont Wilson, en Californie : demeuré célèbre pour avoir servi dans les années 1920 aux travaux de l'astronome américain Edwin Hubble, son utilisation cessa progressivement de 1985 à 1992 sous l'effet de pressions financières. C'est un télescope réflecteur à deux miroirs ; le miroir primaire mesure à lui seul environ 2,4 mètres de diamètre et a coûté plus de 350 millions de dollars.",
+  "RAG_bge": "Le télescope de l'observatoire du Mont Wilson avait un diamètre de 2,53 mètres.",
+  "RAG_bm25": "Le télescope de l'observatoire du Mont Wilson avait un diamètre de 2,53 m."
+ },
+ "D78": {
+  "question": "Quelle est la vitesse de la lumière dans le vide ?",
+  "acceptees": [
+   "299 792 458 mètres par seconde"
+  ],
+  "source_bge": "c, la vitesse de la lumière dans le vide, égale à 299 792 458 mètres par seconde ; La vitesse de la lumière dans le vide étant une constante fixée à 299 792 458 m/s (environ 300 000 km/s), une année-lumière est exactement égale à 9 460 730 472 580,8 km, soit environ 9 460,730 milliards de kilomètres, ce qui équivaut à 9,460 730 Pm ou 9 460,730 Tm.",
+  "RAG_bge": "La vitesse de la lumière dans le vide est de 299 792 458 mètres par seconde.",
+  "RAG_bm25": "La vitesse de la lumière dans le vide est de 299 792 458 mètres par seconde."
+ },
+ "C01": {
+  "question": "Combien de temps peut durer au maximum la totalité d'une éclipse lunaire ?",
+  "acceptees": [
+   "107 minutes"
+  ],
+  "source_bge": "La vitesse de la Lune à travers l'ombre est de l'ordre de 1 kilomètre par seconde, et la totalité peut durer jusqu'à près de 107 minutes (un peu plus de 1 h 45). La plus longue éclipse lunaire totale sur la période allant de 1000 av. La distance relative entre la Lune et la Terre durant une éclipse peut en affecter la durée. Des observateurs à bord d'un Concorde étaient capables de suivre la totalité durant 74 minutes en volant le long de la trajectoire de l'ombre lunaire.",
+  "RAG_bge": "La réponse est de 107 minutes.",
+  "RAG_bm25": "Je n'ai pas trouvé d'information précise sur le temps maximum de durée de la totalité d'une éclipse lunaire. Cependant, selon l'Union astronomique internationale (UAI), la durée"
+ },
+ "C02": {
+  "question": "Quelle petite lune orbite autour de l'astéroïde (243) Ida ?",
+  "acceptees": [
+   "Dactyle"
+  ],
+  "source_bge": "Cette observation a été confirmée par d'autres le 3 et le 18 juillet. La petite lune nommée Kerberos (quelquefois francisé en Cerbère ; provisoirement S/2011 (134340) 1 ou P4) et dont la taille doit être comprise entre 13 et 34 km, a une orbite inscrite entre celles de Nix et d'Hydre. En 2013, la dernière lune découverte et la plus petite connue alors est Hippocampe, imagée est obtenue en combinant plusieurs vues d'Hubble.",
+  "RAG_bge": "Kerberos.",
+  "RAG_bm25": "Dactyle."
+ },
+ "C03": {
+  "question": "En quelle année le Conseil privé a-t-il réuni tous ses membres pour la dernière fois ?",
+  "acceptees": [
+   "1981"
+  ],
+  "source_bge": "Ainsi, la dernière fois que le Conseil privé a réuni tous ses membres fut en 1981 afin de consentir officiellement au mariage royal du prince Charles, prince de Galles, et de Lady Diana Spencer. Le Conseil privé du Roi ou de la Reine pour le Canada a été créé par la loi constitutionnelle de 1867 afin d'aider et aviser le gouverneur général en conseil dans l'administration du gouvernement. Le ministre des Affaires intergouvernementales est par tradition le président du Conseil privé.",
+  "RAG_bge": "1981.",
+  "RAG_bm25": "1981."
+ },
+ "C04": {
+  "question": "Combien d'étamines ont les fleurs du pêcher ?",
+  "acceptees": [
+   "vingt à vingt-cinq"
+  ],
+  "source_bge": "Ses fleurs roses apparaissent avant les feuilles à la fin de l'hiver ou début du printemps, voire en été pour les variétés plus tardives (pêche de Nancy). Elles sont hermaphrodites, à cinq pétales, vingt à vingt-cinq étamines et un style. Les fleurs, assez grandes, blanches ou rose pâle, apparaissent avant les feuilles. Les étamines, au nombre de dix, sont dites diadelphes, c'est-à-dire organisées en deux groupes : neuf d'entre elles sont soudées par le filet, la dixième étant libre.",
+  "RAG_bge": "D'après la source, les fleurs du pêche ont 20 à 25 étamines, mais le nombre exact n'est pas précisé.",
+  "RAG_bm25": "Je n'ai pas trouvé d'information sur les fleurs du pêcher (Puccinia horrida) en ce qui concerne leur structure réproductive. La question ne correspond pas à la source fournie."
+ },
+ "C05": {
+  "question": "Depuis quelle date la lentille Verte du Puy bénéficie-t-elle d'une appellation d'origine contrôlée ?",
+  "acceptees": [
+   "7 août 1996"
+  ],
+  "source_bge": "En France, la lentille Verte du Puy, cultivée exclusivement dans la Haute-Loire sur environ 5 000 ha, bénéficie d'une appellation d'origine contrôlée depuis le 7 août 1996. C'est le premier légume AOC. Quant à la lentille verte du Puy, elle bénéficie d'une AOC (1996) et depuis 2008 du label européen AOP (Appellation d'Origine Protégée).",
+  "RAG_bge": "La lentille Verte du Puy bénéficie d'une appellation d'origine contrôlée depuis le 7 août 1996.",
+  "RAG_bm25": "La lentille Verte du Puy bénéficie d'une appellation d'origine contrôlée depuis le 7 août 1996."
+ },
+ "C06": {
+  "question": "Combien de fois Pelé a-t-il gagné la Coupe du monde ?",
+  "acceptees": [
+   "trois fois"
+  ],
+  "source_bge": "Le Brésil compte une multitude de footballeurs mondialement reconnus à travers le monde, comme Pelé, seul joueur de l'histoire à avoir gagné la Coupe du monde trois fois (entre 1958 et 1970), et généralement considéré, de l'avis unanime, comme le ou l'un des plus grands joueurs de tous les temps. Pelé est le seul footballeur à avoir été champion du monde à trois reprises, en 1958, 1962 et 1970.",
+  "RAG_bge": "3 fois (en 1958, 1962 et 1970).",
+  "RAG_bm25": "3 fois (entre 1958 et 1970)."
+ },
+ "C07": {
+  "question": "En quelle année l'océan Austral a-t-il été retiré de la liste des limites des océans ?",
+  "acceptees": [
+   "1953"
+  ],
+  "source_bge": "Cette limite fut proposée en 2000 ; si la ratification du projet venait à terme, les eaux de l'océan Austral couvriraient alors les parties sud des océans Atlantique, Indien et Pacifique. L'océan Austral existait depuis 1928, mais a été retiré de la liste des limites des océans et des mers en 1953. « Quant à l'océan Austral, il n'a pas toujours été reconnu.",
+  "RAG_bge": "L'océan Austral a été retiré de la liste des limites des océans et des mers en 1953.",
+  "RAG_bm25": "1953."
+ },
+ "C08": {
+  "question": "Qui a décrit le poirier commun en 1753 ?",
+  "acceptees": [
+   "Carl Linné"
+  ],
+  "source_bge": "L'espèce a été décrite par Carl Linné en 1753 dans Species plantarum. La première occurrence en grec de « poirier cultivé » (ὄγχνη, ónkhnê) est dans l'Odyssée (VIIIe siècle av. J.-C.), quand Homère décrit les jardins bien soignés d'Alcinoos et Laërte où poiriers, oliviers, figuiers et vignes sont bien entretenus.",
+  "RAG_bge": "Carl Linné.",
+  "RAG_bm25": "Je n'ai pas trouvé d'information sur qui a décrit le poirier commun en 1753."
+ },
+ "C09": {
+  "question": "Quelle est la température moyenne de l'Afrique neuf mois sur douze ?",
+  "acceptees": [
+   "supérieure à 21 °C"
+  ],
+  "source_bge": "Traversée presque en son milieu par l'équateur et comprise pour une majeure partie entre les deux tropiques, l'Afrique est un continent chaud, avec une température moyenne supérieure à 21 °C neuf mois sur douze ; l'intensité du rayonnement solaire y est constamment forte. Les climats et la végétation qui leur correspond se définissent en fonction des variations pluviométriques plutôt que thermiques. Le record officiel de température atmosphérique est de 55 °C mesuré le 7 juillet 1931 à Kébili, Tunisie.",
+  "RAG_bge": "La température moyenne de l'Afrique neuf mois sur douze est supérieure à 21 °C.",
+  "RAG_bm25": "La température moyenne de l'Afrique neuf mois sur douze est supérieure à 21 °C."
+ },
+ "C10": {
+  "question": "Quelle est la hauteur du jaguar au garrot ?",
+  "acceptees": [
+   "68 à 76 cm"
+  ],
+  "source_bge": "La longueur du jaguar varie d'un minimum de 1,12 mètre pour les femelles et 1,4 mètre pour les mâles à un maximum de 1,7 mètre pour les femelles et 1,85 mètre pour les mâles. L'animal fait environ 68 à 76 cm de hauteur au garrot. La hauteur au garrot varie de 45 à 78 cm. La taille au garrot peut varier de 100 à 128 cm (en moyenne, 123 cm pour les mâles et 107 cm pour les femelles).",
+  "RAG_bge": "La hauteur du jaguar au garrot varie de 45 à 78 cm.",
+  "RAG_bm25": "La hauteur du jaguar au garrot est de 68 à 76 cm."
+ },
+ "C11": {
+  "question": "Quel affluent aux eaux noires rencontre le rio Solimões ?",
+  "acceptees": [
+   "rio Negro"
+  ],
+  "source_bge": "Le mélange finit quand même par se faire car le rio Solimões est beaucoup plus profond et rapide que le rio Negro. Il est en réalité trois fois plus puissant (103 000 m3/s contre 29 300), ses eaux passent sous les eaux noires du rio Negro et finissent par les absorber. Le confluent du rio Solimões (aux eaux boueuses) et du rio Negro (aux eaux noires) est remarquable au point que le fleuve prenne définitivement le nom d'Amazone à cet endroit précis.",
+  "RAG_bge": "Le rio Negro.",
+  "RAG_bm25": "Le rio Negro."
+ },
+ "C12": {
+  "question": "Quelle était l'inflation globale en juin 2023 ?",
+  "acceptees": [
+   "11,3 %"
+  ],
+  "source_bge": "La croissance devrait poursuivre son redressement et se stabiliser à 4 % en 2023, avant de s'accélérer pour atteindre environ 4,7 % en 2024-25. Les pressions inflationnistes se sont intensifiées, l'inflation globale passant de 6,9 % en juin 2022 à 11,3 % en juin 2023. L'inflation devrait se maintenir à 10,5 % en 2023, avant de se modérer pour atteindre environ 8,5 % en 2024-25. En 2025, Londres est également la ville européenne comptant le plus grand nombre de grandes fortunes.",
+  "RAG_bge": "L'inflation globale en juin 2023 était de 11,3 %.",
+  "RAG_bm25": "L'inflation globale en juin 2023 était de 11,3 %."
+ },
+ "C13": {
+  "question": "Quelle sonde est la seule à avoir exploré des objets transneptuniens ?",
+  "acceptees": [
+   "New Horizons"
+  ],
+  "source_bge": "La sonde New Horizons est la première et à ce jour (2025) la seule à avoir exploré des objets transneptuniens (surlignés en jaune dans le tableau). Voyager 2 est la première et unique sonde spatiale à avoir visité Neptune et source de la majorité des connaissances actuelles sur la planète. La planète n'a été visitée et étudiée à courte distance que par une seule sonde spatiale : Voyager 2 (NASA) en 1986, qui est donc la source de la majorité des informations connues sur la planète.",
+  "RAG_bge": "La sonde New Horizons.",
+  "RAG_bm25": "La sonde New Horizons."
+ },
+ "C14": {
+  "question": "Quelle entreprise a racheté le constructeur tchèque Skoda ?",
+  "acceptees": [
+   "Volkswagen"
+  ],
+  "source_bge": "Depuis le début des années 1990, une partie de la production allemande a été délocalisée vers ces pays, si bien que 830 000 personnes travaillaient pour des entreprises allemandes dans les anciens pays communistes en 2002, contre presque aucune avant 1990. Des entreprises allemandes ont aussi absorbé des entreprises locales comme Volkswagen qui a racheté le constructeur tchèque Skoda. Au total, plus de 10 % des exportations allemandes se font vers ces pays, soit autant que vers les États-Unis.",
+  "RAG_bge": "Volkswagen.",
+  "RAG_bm25": "Volkswagen."
+ },
+ "C15": {
+  "question": "En quelle année Paul Verlaine s'est-il installé à Londres ?",
+  "acceptees": [
+   "1875"
+  ],
+  "source_bge": "Peter Ackroyd est un écrivain moderne qui a également été influencé par la ville, notamment dans London: The Biography, The Lambs of London et Hawksmoor. Bloomsbury et le quartier d'Hampstead ont traditionnellement été au cœur du courant de littérature de Londres. Le poète Paul Verlaine s'y installa en 1875 durant deux ans et y séjourna à plusieurs reprises.",
+  "RAG_bge": "En 1875.",
+  "RAG_bm25": "1875."
+ },
+ "C16": {
+  "question": "À quelle température chauffer l'eau pour dégrader la cuticule des graines dures ?",
+  "acceptees": [
+   "80 °C"
+  ],
+  "source_bge": "On peut provoquer une dégradation de la cuticule des graines dures en faisant chauffer de l'eau jusqu'à apparition des premières bulles (80 °C) puis en versant l'eau chaude sur les graines placées dans un autre récipient (afin de ne pas trop chauffer les graines par le contact avec le fond de la casserole chaude), laisser tremper 6 à 24 heures avant de semer dans un substrat léger (sable + terre + terreau). Certaines graines nécessitent des protocoles plus complexes.",
+  "RAG_bge": "80 °C.",
+  "RAG_bm25": "D'après la source fournie, il n'est pas spécifié à quelle température exactement chauffer l'eau pour dégrader la cuticule des graines dures. Cependant, il est mentionné"
+ },
+ "C17": {
+  "question": "Quelle longueur mesurent les aiguilles de l'épicéa commun ?",
+  "acceptees": [
+   "entre 15 et 25 mm"
+  ],
+  "source_bge": "Les aiguilles, solitaires, sont disposées en brosse sur le rameau. De couleur vert foncé sur toutes les faces, elles mesurent entre 15 et 25 mm de longueur. Les stomates, blancs, sont uniformément répartis. Ces aiguilles sont persistantes et peuvent durer environ 5 à 7 ans. De plus, les aiguilles de l'Épicéa commun poussent tout autour des rameaux, en brosse, tandis que sur les rameaux stériles du Sapin blanc elles poussent dans un même plan, en peigne.",
+  "RAG_bge": "Les aiguilles de l'Épicéa commun mesurent entre 15 et 25 mm de longueur.",
+  "RAG_bm25": "15 à 25 mm."
+ },
+ "C18": {
+  "question": "Dans combien de temps le Soleil s'éteindra-t-il ?",
+  "acceptees": [
+   "5 à 7 milliards d'années"
+  ],
+  "source_bge": "Le Soleil, par exemple, s'éteindra dans 5 à 7 milliards d'années, lorsqu'il aura consumé tout son combustible. À terme, les autres étoiles évolueront elles aussi dans des cataclysmes cosmologiques (explosions, effondrements). Déjà les naissances d'étoiles ralentissent faute de matière, qui se raréfie au fil du temps. Une étoile comme le Soleil a une durée de vie dans la séquence principale estimée entre 9 et 10 Ga tandis que son âge actuel est de 4,567 Ga.",
+  "RAG_bge": "Selon Le Soleil, le Soleil s'éteindra dans 5 à 7 milliards d'années.",
+  "RAG_bm25": "Le Soleil s'éteindra dans 5 à 7 milliards d'années."
+ },
+ "C19": {
+  "question": "Comment s'appellent les résidus de l'évolution des étoiles de faible masse ?",
+  "acceptees": [
+   "naines blanches"
+  ],
+  "source_bge": "L'effondrement s'accompagne d'une explosion des couches externes de l'étoile, qui sont complètement disloquées et rendues au milieu interstellaire, phénomène appelé supernova. Les naines blanches sont les résidus de l'évolution des étoiles de faible masse (entre ~0,8 et 5 à 8 masses solaires). Les naines blanches sont des étoiles « mortes » puisqu'elles ne sont plus le lieu de réactions thermonucléaires produisant de la chaleur.",
+  "RAG_bge": "Les résidus de l'évolution des étoiles de faible masse s'appellent des naines blanches.",
+  "RAG_bm25": "Les résidus de l'évolution des étoiles de faible masse s'appellent des naines blanches."
+ },
+ "C20": {
+  "question": "Combien d'hectares la viticulture occupe-t-elle dans le monde ?",
+  "acceptees": [
+   "environ 8 millions"
+  ],
+  "source_bge": "La surface totale du vignoble mondial représentait 7,4 millions d'hectares en 2018. Des cépages ont été introduits sur tous les continents et la viticulture a pris de l'importance en Amérique du Nord (Californie), du sud (Argentine, Chili), en Australie, en Afrique du Sud et en Chine. La viticulture occupe environ 8 millions d'hectares dans le monde et produit près de 300 millions d'hectolitres de vin.",
+  "RAG_bge": "La viticulture occupe environ 8 millions d'hectares dans le monde.",
+  "RAG_bm25": "La viticulture occupe environ 8 millions d'hectares dans le monde."
+ }
+}

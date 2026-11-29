@@ -1,0 +1,22 @@
+ÉTAPE 1 — modèle de départ et exemples
+  appareil : cuda ; 17,836,800 paramètres ; 3000 exemples d'apprentissage, 300 de validation
+  3 époques de 188 pas = 564 pas ; batch 16 ; LR 0.0001 -> 1e-05
+
+ÉTAPE 2 — mesures AVANT le fine-tuning (le modèle de départ)
+  perte sur la réponse (validation) : 3.196 ; réponse exacte : 0.0% ; perte livres : 3.010
+
+ÉTAPE 3 — fine-tuning
+  époque 1 : perte d'apprentissage 1.170 ; perte de validation 0.988 ; 0.5 min
+  époque 2 : perte d'apprentissage 0.578 ; perte de validation 0.844 ; 0.9 min
+  époque 3 : perte d'apprentissage 0.294 ; perte de validation 0.809 ; 1.4 min
+
+ÉTAPE 4 — mesures APRÈS le fine-tuning
+  perte sur la réponse (validation) : 3.196 -> 0.809
+  réponse exacte (validation)       : 0.0% -> 39.3%
+        nom_propre : 51/151
+            nombre : 19/89
+      sans_reponse : 48/60
+  perte sur les livres              : 3.010 -> 3.215 (variation +0.206 ; seuil d'oubli +0,150)
+  Tâche apprise (> 50 %) : non ; oubli notable : oui
+
+  Checkpoint écrit : models/checkpoints/lecture_n3000.pt (P4 + théâtre n'est pas modifié).

@@ -4,13 +4,13 @@
 
     .venv/bin/python src/07_sudoku_rl/scripts/07_evaluation_B.py hasard hasard_facto mrv \\
         sudoku_reference_g0 sudoku_reference_g1 sudoku_reference_g2 sudoku_reference_g3 \\
-        | tee logs/sudoku_reference_B_sortie.txt
+        | tee logs/07_sudoku_rl/sudoku_reference_B_sortie.txt
 
 Spécification : src/07_sudoku_rl/specifications/environnement_B.md.
 Dans B, tout coup légal est inscrit dans la grille, une contradiction termine la partie en échec,
 aucun retour arrière. Les agents ne reçoivent que la grille et le masque légal.
 
-Mêmes 512 grilles que pour A (logs/sudoku_test_ids.csv), mêmes checkpoints (10 canaux ; un
+Mêmes 512 grilles que pour A (logs/07_sudoku_rl/sudoku_test_ids.csv), mêmes checkpoints (10 canaux ; un
 checkpoint qui voit les refus est refusé). Les réseaux sont joués de deux façons, rapportées
 séparément : « tirage » (4 tirages d'échantillonnage) et « argmax » (déterministe, 1 passage).
 Les agents sans apprentissage n'ont que le tirage.
@@ -19,7 +19,7 @@ La solution n'est lue qu'APRÈS la partie, par bilan_evaluateur : succès, contr
 dépendent pas ; cases correctes, première erreur et latence supposent une solution UNIQUE (colonne
 solution_unique du CSV, vérifiée ici par un compteur de solutions).
 
-Les résultats de A et de B ne sont jamais agrégés : fichiers séparés (logs/sudoku_reference_B_*).
+Les résultats de A et de B ne sont jamais agrégés : fichiers séparés (logs/07_sudoku_rl/sudoku_reference_B_*).
 """
 import argparse
 import csv
@@ -45,7 +45,7 @@ p.add_argument("agents", nargs="+", help="hasard, hasard_facto, mrv, ou nom d'un
 p.add_argument("--tirages", type=int, default=4)
 p.add_argument("--n-coups-max", type=int, default=81)
 p.add_argument("--appareil", default="cpu")
-p.add_argument("--csv", default=str(RACINE / "logs" / "sudoku_reference_B_par_grille.csv"))
+p.add_argument("--csv", default=str(RACINE / "logs" / "07_sudoku_rl" / "sudoku_reference_B_par_grille.csv"))
 args = p.parse_args()
 
 

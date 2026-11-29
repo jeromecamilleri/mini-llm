@@ -1,0 +1,52 @@
+ÉTAPE 1 — modèle et tokenizer, sur CPU, sans entraînement
+  Checkpoint : models/checkpoints/livres_P4_theatre_meilleur.pt
+  SHA-256 : 5d0abbf485ddecd6450fa6a5a0f9aaa4a6ae56fd2c4e924abac4b26a42b7714c
+  Tokenizer : datasets/tokenized/bpe_4000.json
+  SHA-256 : 4256b3550620c1e4f8f37db85367ff0c49db38004b59dfb221ce620be3174b51
+  PyTorch : 2.14.1+cu126 ; threads CPU : 2
+  Configuration : {'taille_vocab': 4612, 'd': 384, 'n_tetes': 6, 'n_blocs': 8, 'T_max': 256}
+  Paramètres : 17,836,800
+  Dimensions compatibles ; identité historique du BPE non certifiée par le checkpoint.
+
+ÉTAPE 2 — un document écrit à la main, pas un article Wikipédia
+  Source : le chat dort dans la cuisine.
+  Question : Où dort le chat ?
+  Réponse attendue (pour notre lecture seulement) : dans la cuisine.
+  L'information est fournie dans la source ; le corrigé n'est pas ajouté au prompt.
+
+ÉTAPE 3 — entrée sans document
+--- début du prompt ---
+Réponds brièvement à la question. Utilise la source si elle est fournie.
+Si tu ne sais pas, indique-le.
+Question : Où dort le chat ?
+Réponse :
+--- fin du prompt ---
+  Identifiants BPE : [52, 1285, 851, 85, 663, 687, 3083, 668, 654, 641, 1549, 16, 933, 86, 640, 981, 641, 4555, 775, 798, 771, 3277, 724, 16, 1, 4219, 924, 708, 1200, 683, 14, 2175, 703, 15, 631, 16, 1, 51, 1237, 686, 2, 28, 3731, 612, 777, 645, 697, 721, 2, 33, 1, 52, 1285, 2192, 2, 28]
+  Entrée : 56 tokens ; réponse réservée : 24 tokens
+  Total : 80 / 256 ; aucun <inc>, aucune troncature.
+
+ÉTAPE 3 — entrée avec document
+--- début du prompt ---
+Réponds brièvement à la question. Utilise la source si elle est fournie.
+Si tu ne sais pas, indique-le.
+Source : le chat dort dans la cuisine.
+Question : Où dort le chat ?
+Réponse :
+--- fin du prompt ---
+  Identifiants BPE : [52, 1285, 851, 85, 663, 687, 3083, 668, 654, 641, 1549, 16, 933, 86, 640, 981, 641, 4555, 775, 798, 771, 3277, 724, 16, 1, 4219, 924, 708, 1200, 683, 14, 2175, 703, 15, 631, 16, 1, 53, 655, 672, 2, 28, 645, 697, 721, 612, 777, 696, 641, 3163, 16, 1, 51, 1237, 686, 2, 28, 3731, 612, 777, 645, 697, 721, 2, 33, 1, 52, 1285, 2192, 2, 28]
+  Entrée : 71 tokens ; réponse réservée : 24 tokens
+  Total : 95 / 256 ; aucun <inc>, aucune troncature.
+
+ÉTAPE 4 — choix du token le plus probable, sans tirage ni filtre
+
+  sans document — uniquement les 24 nouveaux tokens :
+' Je ne sais pas.\nRéponse : Je ne sais pas.\nRéponse : Je ne'
+
+  avec document — uniquement les 24 nouveaux tokens :
+'\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.'
+
+ÉTAPE 5 — ce qu'il faut regarder
+  La suite produite répond-elle à « où » ? Est-elle appuyée par la source ?
+  Une suite différente ne prouve pas que le document est utilisé correctement.
+  La génération s'arrête au budget fixé, pas nécessairement à la fin d'une phrase.
+  Aucun poids modifié, aucun document recherché : ce n'est pas encore un RAG complet.

@@ -1,0 +1,227 @@
+ÉTAPE 1 — sélection fixe, source externe et absence d'entraînement
+  200 titres demandés ; liste pédagogique, non représentative de Wikipédia.
+  Destination locale : datasets/wikipedia_fr/pilote_200_v1
+  Réseau autorisé : True
+
+ÉTAPE 2 — conserver les réponses originales de Wikipédia
+  Export 1/200 : Chat
+  Export 2/200 : Chien
+  Export 3/200 : Cheval
+  Export 4/200 : Âne commun
+  Export 5/200 : Zèbre
+  Export 6/200 : Lion
+  Export 7/200 : Tigre
+  Export 8/200 : Léopard
+  Export 9/200 : Guépard
+  Export 10/200 : Jaguar
+  Export 11/200 : Loup gris
+  Export 12/200 : Renard roux
+  Export 13/200 : Ours brun
+  Export 14/200 : Ours blanc
+  Export 15/200 : Panda géant
+  Export 16/200 : Koala
+  Export 17/200 : Kangourou roux
+  Export 18/200 : Éléphant de savane d'Afrique
+  Export 19/200 : Girafe
+  Export 20/200 : Hippopotame commun
+  Export 21/200 : Rhinocéros blanc
+  Export 22/200 : Sanglier
+  Export 23/200 : Cerf élaphe
+  Export 24/200 : Chevreuil
+  Export 25/200 : Lapin de garenne
+  Export 26/200 : Lièvre d'Europe
+  Export 27/200 : Écureuil roux
+  Export 28/200 : Castor d'Europe
+  Export 29/200 : Hérisson commun
+  Export 30/200 : Taupe d'Europe
+  Export 31/200 : Loutre d'Europe
+  Export 32/200 : Phoque commun
+  Export 33/200 : Morse
+  Export 34/200 : Baleine bleue
+  Export 35/200 : Grand dauphin
+  Export 36/200 : Orque
+  Export 37/200 : Cachalot
+  Export 38/200 : Manchot empereur
+  Export 39/200 : Autruche d'Afrique
+  Export 40/200 : Aigle royal
+  Export 41/200 : Faucon pèlerin
+  Export 42/200 : Hirondelle rustique
+  Export 43/200 : Moineau domestique
+  Export 44/200 : Merle noir
+  Export 45/200 : Rouge-gorge familier
+  Export 46/200 : Chouette hulotte
+  Export 47/200 : Canard colvert
+  Export 48/200 : Cygne tuberculé
+  Export 49/200 : Abeille européenne
+  Export 50/200 : Fourmi
+  Export 51/200 : Photosynthèse
+  Export 52/200 : Chlorophylle
+  Export 53/200 : Plante
+  Export 54/200 : Arbre
+  Export 55/200 : Feuille
+  Export 56/200 : Racine
+  Export 57/200 : Fleur
+  Export 58/200 : Fruit
+  Export 59/200 : Graine
+  Export 60/200 : Pollen
+  Export 61/200 : Pollinisation
+  Export 62/200 : Germination
+  Export 63/200 : Chêne pédonculé
+  Export 64/200 : Hêtre commun
+  Export 65/200 : Bouleau verruqueux
+  Export 66/200 : Érable sycomore
+  Export 67/200 : Pin sylvestre
+  Export 68/200 : Sapin blanc
+  Export 69/200 : Épicéa commun
+  Export 70/200 : Olivier
+  Export 71/200 : Pommier domestique
+  Export 72/200 : Poirier commun
+  Export 73/200 : Cerise
+  Export 74/200 : Pêcher
+  Export 75/200 : Abricotier
+  Export 76/200 : Amandier
+  Export 77/200 : Noyer commun
+  Export 78/200 : Châtaignier commun
+  Export 79/200 : Noisetier
+  Export 80/200 : Figuier commun
+  Export 81/200 : Vigne
+  Export 82/200 : Blé
+  Export 83/200 : Riz
+  Export 84/200 : Maïs
+  Export 85/200 : Orge commune
+  Export 86/200 : Avoine cultivée
+  Export 87/200 : Seigle
+  Export 88/200 : Tournesol
+  Export 89/200 : Pomme de terre
+  Export 90/200 : Tomate
+  Export 91/200 : Carotte
+  Export 92/200 : Oignon
+  Export 93/200 : Lentille cultivée
+  Export 94/200 : Pois cultivé
+  Export 95/200 : Haricot commun
+  Export 96/200 : Caféier
+  Export 97/200 : Cacaoyer
+  Export 98/200 : Théier
+  Export 99/200 : Bananier
+  Export 100/200 : Palmier dattier
+  Export 101/200 : Astronomie
+  Export 102/200 : Univers
+  Export 103/200 : Big Bang
+  Export 104/200 : Galaxie
+  Export 105/200 : Voie lactée
+  Export 106/200 : Galaxie d'Andromède
+  Export 107/200 : Étoile
+  Export 108/200 : Soleil
+  Export 109/200 : Système solaire
+  Export 110/200 : Planète
+  Export 111/200 : Mercure (planète)
+  Export 112/200 : Vénus (planète)
+  Export 113/200 : Terre
+  Export 114/200 : Mars (planète)
+  Export 115/200 : Jupiter (planète)
+  Export 116/200 : Saturne (planète)
+  Export 117/200 : Uranus (planète)
+  Export 118/200 : Neptune (planète)
+  Export 119/200 : Pluton (planète naine)
+  Export 120/200 : Lune
+  Export 121/200 : Satellite naturel
+  Export 122/200 : Astéroïde
+  Export 123/200 : Comète
+  Export 124/200 : Météorite
+  Export 125/200 : Ceinture d'astéroïdes
+  Export 126/200 : Ceinture de Kuiper
+  Export 127/200 : Nuage d'Oort
+  Export 128/200 : Année-lumière
+  Export 129/200 : Unité astronomique
+  Export 130/200 : Gravitation
+  Export 131/200 : Orbite
+  Export 132/200 : Rotation de la Terre
+  Export 133/200 : Éclipse solaire
+  Export 134/200 : Éclipse lunaire
+  Export 135/200 : Phase de la Lune
+  Export 136/200 : Marée
+  Export 137/200 : Constellation
+  Export 138/200 : Grande Ourse
+  Export 139/200 : Orion (constellation)
+  Export 140/200 : Étoile polaire
+  Export 141/200 : Supernova
+  Export 142/200 : Trou noir
+  Export 143/200 : Naine blanche
+  Export 144/200 : Étoile à neutrons
+  Export 145/200 : Nébuleuse
+  Export 146/200 : Télescope
+  Export 147/200 : Hubble (télescope spatial)
+  Export 148/200 : James-Webb (télescope spatial)
+  Export 149/200 : Station spatiale internationale
+  Export 150/200 : Apollo 11
+  Export 151/200 : Géographie
+  Export 152/200 : Continent
+  Export 153/200 : Océan
+  Export 154/200 : Afrique
+  Export 155/200 : Europe
+  Export 156/200 : Asie
+  Export 157/200 : Amérique du Nord
+  Export 158/200 : Amérique du Sud
+  Export 159/200 : Antarctique
+  Export 160/200 : Océanie
+  Export 161/200 : Océan Atlantique
+  Export 162/200 : Océan Pacifique
+  Export 163/200 : Océan Indien
+  Export 164/200 : Océan Arctique
+  Export 165/200 : Océan Austral
+  Export 166/200 : Mer Méditerranée
+  Export 167/200 : Mer Rouge
+  Export 168/200 : Mer Noire
+  Export 169/200 : Mer du Nord
+  Export 170/200 : Mer Baltique
+  Export 171/200 : France
+  Export 172/200 : Allemagne
+  Export 173/200 : Italie
+  Export 174/200 : Espagne
+  Export 175/200 : Portugal
+  Export 176/200 : Belgique
+  Export 177/200 : Suisse
+  Export 178/200 : Canada
+  Export 179/200 : Brésil
+  Export 180/200 : Japon
+  Export 181/200 : Australie
+  Export 182/200 : Madagascar
+  Export 183/200 : Islande
+  Export 184/200 : Nouvelle-Zélande
+  Export 185/200 : Paris
+  Export 186/200 : Londres
+  Export 187/200 : Rome
+  Export 188/200 : Tokyo
+  Export 189/200 : Mont Everest
+  Export 190/200 : Mont Blanc
+  Export 191/200 : Alpes
+  Export 192/200 : Himalaya
+  Export 193/200 : Cordillère des Andes
+  Export 194/200 : Sahara
+  Export 195/200 : Amazonie
+  Export 196/200 : Nil
+  Export 197/200 : Amazone (fleuve)
+  Export 198/200 : Loire
+  Export 199/200 : Seine
+  Export 200/200 : Danube
+
+ÉTAPE 3 — nettoyer, découper et garder la provenance
+  Articles retenus : 196 / 200
+  Passages : 28377
+  Phrases dépassant la cible de 600 caractères : 176
+  Doublons intra-article retirés : 5
+  Exclu : Hippopotame commun — page absente ou titre invalide
+  Exclu : Morse — homonymie
+  Exclu : Racine — homonymie
+  Exclu : Fruit — homonymie
+
+ÉTAPE 4 — un export réutilisable et vérifiable
+  SHA-256 sélection : 8ddc8807f9798babd35b4679dc744ea79808834f03e5e019c936ffb0f1fb4c59
+  preparation_v1/ : articles.jsonl, passages.jsonl, manifeste.json, rapport.json
+  Les empreintes du manifeste identifient toutes les sources utilisées.
+  Les liens d'historique et la licence accompagnent chaque passage.
+
+ÉTAPE 5 — ce qu'on en déduit
+  Compter des passages ne prouve ni leur pertinence ni la capacité du GPT à répondre.
+  Un contrôle de lecture reste nécessaire ; aucune évaluation RAG n'a encore eu lieu.
+  Relancer sans --telecharger reconstruit les mêmes fichiers, sans réseau ni écrasement.

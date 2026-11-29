@@ -1,0 +1,61 @@
+ÉTAPE 1 — charger les passages préparés à la leçon 02
+  28377 passages ; texte seul indexé (titre et section ne le sont pas).
+
+ÉTAPE 2 — construire l'index inversé (comptage des mots)
+  65716 mots distincts ; longueur moyenne 55.6 mots ; index construit en 1.8 s
+  Réglages : k1 = 1.5 (saturation), b = 0.75 (pénalité de longueur)
+  « de » : dans 24578 passages, IDF = 0.14
+  « photosynthese » : dans 84 passages, IDF = 5.82
+  « chlorophylle » : dans 34 passages, IDF = 6.71
+
+ÉTAPE 3 — chercher, puis expliquer chaque score
+
+  Question : Quel gaz les plantes absorbent-elles pendant la photosynthèse ?   (44.5 ms)
+    1. [19.33] Nébuleuse — Types de nébuleuses / Nébuleuses obscures (254 car.)
+       Constituées de poussières et de gaz nobles, elles absorbent en partie la lumière qui les traverse et voilent donc ce qui se trouve derrière elles. Dans le spectre visible, on ne peut les détecter que par contraste sur un…
+       mots qui expliquent le score : absorbent 7.97, gaz 5.20, elles 5.05, les 0.79, la 0.32
+    2. [17.19] Chlorophylle — Spectre d’absorption et origine de la couleur verte des végétaux (374 car.)
+       Le fait que les chlorophylles absorbent très peu la lumière verte laisse supposer à tort que les radiations vertes ont peu d'importance dans la photosynthèse. Or les valeurs d'absorption des feuilles dans le vert (valeur…
+       mots qui expliquent le score : absorbent 7.03, photosynthese 5.62, elles 3.21, les 0.93, la 0.41
+    3. [17.16] Photosynthèse — Réactions non directement dépendantes de la lumière / Métabolisme acide crassulacéen (CAM) (240 car.)
+       Ce mécanisme existe également chez un certain nombre de plantes aquatiques. Il répond cette fois à la limitation de la disponibilité en CO2 pendant la journée, par exemple du fait de la consommation de ce gaz dissous par…
+       mots qui expliquent le score : plantes 6.46, gaz 5.39, pendant 4.15, les 0.59, la 0.57
+
+  Question : Où vit le chat domestique ?   (28.3 ms)
+    1. [16.87] Chat — Histoire / Évolution de l'espèce (535 car.)
+       Il est impossible d'établir précisément le moment où le chat, ou du moins l'un de ces félins, a été domestiqué, alors même que sa classification en espèces et sous-espèces reste controversée, et compliquée par la domesti…
+       mots qui expliquent le score : chat 7.99, domestique 6.37, ou 1.83, le 0.69
+    2. [16.64] Chat — Dénomination (129 car.)
+       Le chat domestique mâle est couramment appelé un « chat » tandis que la femelle est appelée « chatte » et le jeune un « chaton ».
+       mots qui expliquent le score : chat 8.63, domestique 7.17, le 0.83
+    3. [16.51] Chat — Histoire / Domestication (230 car.)
+       La domestication du chat domestique (Felis catus ou Felis silvestris catus) trouve sa source génétique dans le chat sauvage africain (Felis silvestris lybica ), qui constitue l’ancêtre direct de tous les chats domestique…
+       mots qui expliquent le score : chat 7.89, domestique 6.26, ou 1.79, le 0.56
+
+  Question : Quelle est la température à la surface du Soleil ?   (64.0 ms)
+    1. [15.52] Pluton (planète naine) — Géographie physique et caractéristiques géologiques / Atmosphère (526 car.)
+       Cette atmosphère pourrait n'exister que lorsque la planète est proche de son périhélie, et geler lorsqu'elle s'éloigne du Soleil. En effet, l'énergie du Soleil reçue par Pluton varie assez fortement entre le périhélie et…
+       mots qui expliquent le score : temperature 4.91, surface 4.10, soleil 3.96, du 1.10, est 0.59, la 0.51, a 0.35
+    2. [15.44] Soleil — Structure et fonctionnement / Photosphère (474 car.)
+       La lumière qui y est produite contient toutes les informations sur la température, la gravité de surface et la composition chimique de l’étoile. Pour le Soleil, la photosphère a une épaisseur d’environ 400 kilomètres. Sa…
+       mots qui expliquent le score : temperature 6.19, soleil 4.16, surface 2.86, est 1.26, la 0.59, a 0.37
+    3. [15.19] Naine blanche — Caractéristiques physiques / Atmosphère et spectre (587 car.)
+       La spectroscopie permet, à partir de la forme générale du spectre, de déterminer la température de surface de l'étoile, ou plutôt sa température effective, puisque l'émission de la surface ne correspond pas exactement à …
+       mots qui expliquent le score : temperature 7.46, surface 4.86, du 0.88, est 0.87, la 0.59, a 0.52
+
+  Question : À quoi sert la sève des arbres ?   (51.8 ms)
+    1. [12.69] Léopard — Caractéristiques / Biométrie (332 car.)
+       Le léopard a un corps long et musclé avec des pattes larges. Les muscles pectoraux sont développés, ce qui lui permet de grimper aux arbres. La queue est longue, recourbée vers le haut lorsqu'il marche et sert de balanci…
+       mots qui expliquent le score : arbres 6.09, sert 5.22, des 0.55, a 0.43, la 0.41
+    2. [12.16] Arbre — Morphologie (422 car.)
+       La morphologie générale de l'arbre résulte ainsi de plusieurs facteurs, essentiellement : la maximisation de la performance hydraulique dans la conduction de la sève des racines vers les feuilles ; la portée mécanique ma…
+       mots qui expliquent le score : seve 6.18, arbres 4.13, des 0.78, la 0.63, a 0.42
+    3. [11.05] Abies alba — Pathologies / Insectes (392 car.)
+       Le premier affecte des arbres de plus de 25 ans : c’est un insecte piqueur-suceur qui se nourrit de la sève élaborée de l’arbre et dont les enzymes digestives simultanément injectées ont un effet phytotoxique. Les insect…
+       mots qui expliquent le score : seve 6.14, arbres 4.10, des 0.53, la 0.27
+
+ÉTAPE 4 — ce qu'on en déduit
+  BM25 retrouve les passages qui partagent des mots RARES avec la question.
+  Il ne prouve pas qu'un passage contient la réponse : lire les extraits reste nécessaire.
+  Les questions peu lexicales ou paraphrasées sont sa faiblesse connue.
+  Leçon 04 : mesurer à quelle fréquence un passage justificatif arrive dans les premiers rangs.

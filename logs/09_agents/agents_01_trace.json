@@ -1,0 +1,90 @@
+[
+ {
+  "question": "Quelle est la planète la plus proche du Soleil ?",
+  "reponse": "Mercure est la planète la plus proche du Soleil.",
+  "arret": "réponse",
+  "trace": [
+   {
+    "pas": 1,
+    "sortie": "{\"outil\": \"chercher\", \"argument\": \"planète la plus proche du Soleil\"}",
+    "genre": "outil",
+    "outil": "chercher",
+    "argument": "planète la plus proche du Soleil",
+    "observation": "[1] Système solaire : Vénus (0,7 au) est la planète la plus proche de la Terre en taille (0,95 rayon terrestre) et en masse (0,815 masse terrestre), qui lui valent d'être parfois appelée sa « planète sœur ». Comme elle, Vénus possède un épais manteau de silicate entourant un noyau métallique, une atmosphère significative et une activité géologique interne. Cependant, elle est beaucoup plus sèche et la pression de son a\n[2] Système solaire : Mercure (0,4 au) est la planète la plus proche du Soleil, ainsi que la plus petite (4 878 km de diamètre) et la moins massive avec un peu plus du vingtième de la masse terrestre.\n[3] Mercure (planète) : Mercure est la planète la plus proche du Soleil et la moins massive du Système solaire. Son éloignement du Soleil est compris entre 0,31 et 0,47 unité astronomique (soit 46 et 70 millions de kilomètres), ce qui correspond à une excentricité orbitale de 0,2 — plus de douze fois supérieure à celle de la Terre, et de loin la plus élevée pour une planète du Système solaire."
+   },
+   {
+    "pas": 2,
+    "sortie": "{\"reponse\": \"Mercure est la planète la plus proche du Soleil.\"}",
+    "genre": "reponse"
+   }
+  ]
+ },
+ {
+  "question": "Combien font 17 fois 23 ?",
+  "reponse": "391",
+  "arret": "réponse",
+  "trace": [
+   {
+    "pas": 1,
+    "sortie": "{\"outil\": \"calculer\", \"argument\": \"17*23\"}",
+    "genre": "outil",
+    "outil": "calculer",
+    "argument": "17*23",
+    "observation": "391"
+   },
+   {
+    "pas": 2,
+    "sortie": "{\"reponse\": \"391\"}",
+    "genre": "reponse"
+   }
+  ]
+ },
+ {
+  "question": "Quel est le diamètre de Mercure en mètres ?",
+  "reponse": "Le diamètre de Mercure est d'environ 4 879 km.",
+  "arret": "réponse",
+  "trace": [
+   {
+    "pas": 1,
+    "sortie": "{\"outil\": \"chercher\", \"argument\": \"diamètre de mercure\"}",
+    "genre": "outil",
+    "outil": "chercher",
+    "argument": "diamètre de mercure",
+    "observation": "[1] Télescope : Le diamètre du télescope, c'est-à-dire celui du miroir primaire, est la caractéristique la plus importante de l'instrument car la plupart de ses propriétés optiques en dépendent. En effet, plus celui-ci est grand, et plus il collecte de lumière et permet d'affiner les détails des structures observées en planétaire et en ciel profond des objets peu lumineux et de petite taille apparente. Le diamètr\n[2] Merle noir : Le Merle noir de la sous-espèce type (Turdus merula merula) a une longue queue (95 à 110 mm pour le mâle et 100 à 105 mm pour la femelle), mesure entre 23,5 et 29 cm de long pour une envergure de 34 à 38 cm, et pèse entre 80 et 125 g. Cette masse varie en fonction du sexe mais aussi des saisons et des contraintes physiologiques qui leur sont liées.\n[3] Merle noir : Les mâles (118 à 135 mm d'aile pliée, 28 à 33 mm de tarse et 20 à 23 mm de bec) tendent à être plus grands que les femelles (118 à 129 mm d'aile pliée, 28 à 29 mm de tarse et 20 à 21 mm de bec)."
+   },
+   {
+    "pas": 2,
+    "sortie": "{\"outil\": \"chercher\", \"argument\": \"diamètre de mercure planète\"}",
+    "genre": "outil",
+    "outil": "chercher",
+    "argument": "diamètre de mercure planète",
+    "observation": "[1] Mercure (planète) : Mercure est l'une des quatre planètes telluriques du Système solaire, et possède un corps rocheux comme la Terre. C'est également la plus petite, avec un rayon équatorial de 2 439,7 km. Mercure est également plus petite — bien que plus massive — que deux satellites naturels du Système solaire, Ganymède et Titan. Mercure est composée d'environ 70 % de métaux (principalement dans le noyau) et de 30 \n[2] Mercure (planète) : Lors de son deuxième survol de la planète le 6 octobre 2008, MESSENGER découvre que le champ magnétique de Mercure peut être extrêmement perméable. L'engin spatial rencontre en effet des « tornades » magnétiques (des faisceaux tordus de champs magnétiques reliant le champ magnétique planétaire à l'espace interplanétaire) mesurant jusqu'à 800 km de large, soit un tiers du rayon de la planète.\n[3] Mercure (planète) : Mercure est une planète tellurique, comme le sont également Vénus, la Terre et Mars. Elle est près de trois fois plus petite et presque vingt fois moins massive que la Terre mais presque aussi dense qu'elle. Sa densité remarquable — dépassée seulement par celle de la Terre, qui lui serait d'ailleurs inférieure sans l'effet de la compression gravitationnelle — est due à l'importance de son noyau mé"
+   },
+   {
+    "pas": 3,
+    "sortie": "{\"reponse\": \"Le diamètre de Mercure est d'environ 4 879 km.\"}",
+    "genre": "reponse"
+   }
+  ]
+ },
+ {
+  "question": "Qui a inventé le téléphone ?",
+  "reponse": "Le téléphone a été inventé par Alexander Graham Bell en 1876.",
+  "arret": "réponse",
+  "trace": [
+   {
+    "pas": 1,
+    "sortie": "{\"outil\": \"chercher\", \"argument\": \"inventeur téléphone\"}",
+    "genre": "outil",
+    "outil": "chercher",
+    "argument": "inventeur téléphone",
+    "observation": "[1] Télescope : Précurseur du télescope, la lunette d'approche aurait été conçue en Italie vers 1586 très probablement par l’opticien italien Giambattista della Porta, ou peut-être dès les alentours de 1550 par Leonard Digges, en Angleterre. Le télescope apparaît en Hollande où les États Généraux de 1608 reçoivent successivement la demande de brevet de Hans Lippershey le 2 octobre puis quelques semaines après cel\n[2] Télescope : Le mathématicien et physicien anglais Isaac Newton en construisit une première version en 1668. Dans ce type d’instrument, la lumière réfléchie par le miroir primaire concave doit être amenée à une position d’observation, en dessous ou sur le côté de l’instrument. Henry Draper, l’un des tout premiers astronomes américains à construire un télescope, utilisera deux siècles plus tard un prisme à réfl\n[3] Télescope : Son confrère allemand Johannes Kepler en perfectionna le principe, en proposant une formule optique à deux lentilles convexes."
+   },
+   {
+    "pas": 2,
+    "sortie": "{\"reponse\": \"Le téléphone a été inventé par Alexander Graham Bell en 1876.\"}",
+    "genre": "reponse"
+   }
+  ]
+ }
+]

@@ -39,7 +39,7 @@ SANS, AVEC = "sudoku_reinforce_complet_lr3e3_g0", "sudoku_reinforce_complet_refu
 
 
 def lire(nom):
-    with open(RACINE / "logs" / f"{nom}.csv") as f:
+    with open(RACINE / "logs" / "07_sudoku_rl" / f"{nom}.csv") as f:
         return list(csv.DictReader(f))
 
 

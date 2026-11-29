@@ -1,7 +1,7 @@
 # 06c — Où le réseau se trompe-t-il ?
 
 Script : [`../scripts/06c_diagnostic.py`](../scripts/06c_diagnostic.py)
-Sortie archivée : `logs/sudoku_diagnostic_lot256_sortie.txt`
+Sortie archivée : `logs/07_sudoku_rl/sudoku_diagnostic_lot256_sortie.txt`
 
 ## L'essentiel en 30 secondes
 

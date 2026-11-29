@@ -1,0 +1,48 @@
+ÉTAPE 1 — passages et questions
+  28377 passages ; 73 questions développement (décision) ; 20 questions confirmation (contrôle)
+
+ÉTAPE 2 — vecteurs bge-m3 des passages (calculés une fois)
+  0/28377 (2 s)
+  3200/28377 (148 s)
+  6400/28377 (289 s)
+  9600/28377 (424 s)
+  12800/28377 (563 s)
+  16000/28377 (709 s)
+  19200/28377 (854 s)
+  22400/28377 (996 s)
+  25600/28377 (1137 s)
+  Écrits dans datasets/wikipedia_fr/pilote_200_v1/embeddings_bge_m3.npy (1254 s).
+
+ÉTAPE 3 — contrôle : un passage se retrouve-t-il lui-même ?
+  200/200 au rang 1 ; cosinus moyen passage/passage : 0.351
+
+ÉTAPE 4 — développement (décision) : la preuve annotée est-elle aux rangs 1, 3, 10 ?
+                             @1                 @3                @10
+        BM25    34/73 (36%-58%)    47/73 (53%-74%)    59/73 (70%-88%)
+         bge    44/73 (49%-71%)    60/73 (72%-89%)    70/73 (89%-99%)
+     hybride    42/73 (46%-68%)    59/73 (70%-88%)    64/73 (78%-93%)
+  rang 3 : union BM25 ∪ bge = 63/73 ; trouvées seulement par bge : 16 ; seulement par BM25 : 3 ; par aucune : 10
+  rang 10 : union BM25 ∪ bge = 70/73 ; trouvées seulement par bge : 11 ; seulement par BM25 : 0 ; par aucune : 3
+
+ÉTAPE 5 — confirmation (contrôle) : la preuve annotée est-elle aux rangs 1, 3, 10 ?
+                             @1                 @3                @10
+        BM25    14/20 (48%-85%)    18/20 (70%-97%)    19/20 (76%-99%)
+         bge    16/20 (58%-92%)    19/20 (76%-99%)   20/20 (84%-100%)
+     hybride    16/20 (58%-92%)    19/20 (76%-99%)    19/20 (76%-99%)
+  rang 3 : union BM25 ∪ bge = 20/20 ; trouvées seulement par bge : 2 ; seulement par BM25 : 1 ; par aucune : 0
+  rang 10 : union BM25 ∪ bge = 20/20 ; trouvées seulement par bge : 1 ; seulement par BM25 : 0 ; par aucune : 0
+
+ÉTAPE 6 — tests des signes contre BM25 au rang 3 (développement)
+       bge : 60/73 contre BM25 47/73 ; 16 gagnées, 3 perdues, p = 0.004
+    gagnées : D04, D05, D06, D08, D10, D23, D26, D29, D31, D33, D37, D41, D43, D59, D60, D68 ; perdues : D12, D30, D48
+   hybride : 59/73 contre BM25 47/73 ; 12 gagnées, 0 perdues, p = 0.000
+    gagnées : D04, D10, D23, D26, D27, D31, D41, D43, D59, D60, D68, D71 ; perdues : —
+
+ÉTAPE 7 — décision (règles du docstring)
+  Méthode retenue : bge (60/73 au rang 3 contre 47 pour BM25).
+
+  Questions que ni BM25 ni bge ne trouvent au rang 10 (développement) :
+    D07 — Quels animaux assurent la majorité de la pollinisation des plantes à fleurs ?
+    D44 — En quelle année le lapin de garenne a-t-il été introduit en Australie ?
+    D67 — À quelle date le télescope spatial James Webb a-t-il été lancé ?
+  Le test fermé n'a pas été utilisé.

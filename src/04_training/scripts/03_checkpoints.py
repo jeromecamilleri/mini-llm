@@ -19,7 +19,7 @@ L'ESSENTIEL
   2. MEILLEUR MODÈLE : on mesure la validation souvent ; chaque fois qu'elle bat
      son record, on SAUVE. À la fin, on garde le meilleur, pas le dernier (c'est
      l'ARRÊT ANTICIPÉ de 01_fundamentals, leçon 11, mais appliqué au GPT).
-  3. MÉTRIQUES : on écrit les pertes dans un fichier (logs/) pour tracer la courbe
+  3. MÉTRIQUES : on écrit les pertes dans un fichier (logs/04_training/) pour tracer la courbe
      après coup, sans relancer l'entraînement.
 
 Un checkpoint contient :
@@ -30,7 +30,7 @@ Un checkpoint contient :
   optimiseur  (optionnel) l'état d'AdamW, pour REPRENDRE l'entraînement où il s'était arrêté
 
 Fichiers écrits : models/checkpoints/animaux_meilleur.pt, animaux_dernier.pt,
-logs/entrainement_animaux.csv, et les figures fiches/03_checkpoints.png et
+logs/04_training/entrainement_animaux.csv, et les figures fiches/03_checkpoints.png et
 03_paysage.png (ÉTAPE 6 : un jouet à UN poids pour distinguer minimum LOCAL, trouvé
 par la descente, et MEILLEUR CHECKPOINT, choisi par la validation).
 """
@@ -94,12 +94,13 @@ sauver(chemin_dernier, modele, config, 600, historique[-1][2], optimiseur)
 print(f"  fin : dernier modèle sauvé aussi (val {historique[-1][2]:.3f}), meilleur val {meilleure:.3f}")
 
 print("\nÉTAPE 2 : les métriques dans un fichier")
-DOSSIER_LOGS.mkdir(exist_ok=True)
-with open(DOSSIER_LOGS / "entrainement_animaux.csv", "w", newline="") as f:
+DOSSIER_LOGS_CHAPITRE = DOSSIER_LOGS / "04_training"
+DOSSIER_LOGS_CHAPITRE.mkdir(parents=True, exist_ok=True)
+with open(DOSSIER_LOGS_CHAPITRE / "entrainement_animaux.csv", "w", newline="") as f:
     ecrivain = csv.writer(f)
     ecrivain.writerow(["etape", "perte_train", "perte_val"])
     ecrivain.writerows(historique)
-print(f"  logs/entrainement_animaux.csv : {len(historique)} lignes (étape, perte train, perte val)")
+print(f"  logs/04_training/entrainement_animaux.csv : {len(historique)} lignes (étape, perte train, perte val)")
 
 print("\nÉTAPE 3 : recharger le meilleur modèle depuis le fichier")
 meilleur, contenu = charger(chemin_meilleur, GPT)

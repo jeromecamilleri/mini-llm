@@ -18,7 +18,7 @@ Cette leçon regarde ce qui a été appris :
      d dimensions sur une feuille. Elle perd de l'information : une carte
      n'est pas le territoire.
 
-Tout tourne sur le CPU, en quelques secondes. Figure : logs/embeddings_acp.png.
+Tout tourne sur le CPU, en quelques secondes. Figure : logs/06_corpus/embeddings_acp.png.
 """
 
 import sys
@@ -109,6 +109,6 @@ ax.set_title(f"Embeddings des {N_POINTS} tokens les plus fréquents (ACP, {part:
 ax.set_xlabel("axe 1")
 ax.set_ylabel("axe 2")
 fig.tight_layout()
-sortie = RACINE / "logs" / "embeddings_acp.png"
+sortie = RACINE / "logs" / "06_corpus" / "embeddings_acp.png"
 fig.savefig(sortie, dpi=110)
 print(f"  figure : {sortie.relative_to(RACINE)}")

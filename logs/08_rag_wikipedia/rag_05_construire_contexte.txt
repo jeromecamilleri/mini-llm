@@ -1,0 +1,36 @@
+ÉTAPE 1 — modèle (configuration seulement), tokenizer, passages, questions
+  T_max = 256 ; réponse réservée = 24 ; 93 questions répondables.
+
+ÉTAPE 2 — le budget et la taille des passages, en tokens
+  Place pour la source : de 142 à 166 tokens (selon la longueur de la question).
+  Premier passage : 19 à 213 tokens ; tient en entier pour 73/93.
+  Premier passage contenant un caractère inconnu du BPE (<inc>) : 17/93.
+  Le BPE vient des livres : il ne connaît pas tous les caractères de Wikipédia.
+
+ÉTAPE 3 — la phrase de preuve est-elle dans le contexte ?
+                                    preuve dans le contexte   tokens du prompt (max)
+   plafond : premier passage  59/93 =  63%
+        plafond : 3 premiers  69/93 =  74%
+                       debut  55/93 =  59% (49%-69%)        226/232
+                   phrases_1  57/93 =  61% (51%-71%)        226/232
+                   phrases_3  62/93 =  67% (57%-75%)        229/232
+
+ÉTAPE 4 — test des signes entre stratégies
+  debut -> phrases_1 : 2 gagnées, 0 perdues, p = 0.500
+  phrases_1 -> phrases_3 : 7 gagnées, 2 perdues, p = 0.180
+
+ÉTAPE 5 — un contexte complet (C06, stratégie phrases_3)
+--- début du prompt ---
+Réponds brièvement à la question. Utilise la source si elle est fournie.
+Si tu ne sais pas, indique-le.
+Source : Le Brésil compte une multitude de footballeurs mondialement reconnus à travers le monde, comme Pelé, seul joueur de l'histoire à avoir gagné la Coupe du monde trois fois (entre 1958 et 1970), et généralement considéré, de l'avis unanime, comme le ou l'un des plus grands joueurs de tous les temps. La sélection féminine a gagné la Coupe du monde de football féminin 2011 en battant en finale les États-Unis sur le score de 2-2 et 3-1 aux tirs au but.
+Question : Combien de fois Pelé a-t-il gagné la Coupe du monde ?
+Réponse :
+--- fin du prompt ---
+  225 tokens + 24 de réponse = 249 / 256 ; aucun <inc>, aucune coupure silencieuse.
+  Preuve annotée : 'avoir gagné la Coupe du monde trois fois' -> présente : True
+
+ÉTAPE 6 — ce qu'on en déduit
+  Le contexte ne peut pas contenir plus de preuves que la recherche n'en trouve : plafond 59/93 (rang 1), 69/93 (rang 3).
+  Avec phrases_1, 57/93 contextes contiennent la preuve ; avec phrases_3, 62/93.
+  Reste à voir à la leçon 06 si le GPT sait la lire. Le test fermé n'a pas été ouvert.

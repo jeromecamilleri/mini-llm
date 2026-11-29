@@ -171,7 +171,7 @@ Même boucle que `04_training` (AdamW, validation régulière, meilleur checkpoi
 - Perte d'un modèle au hasard : ln(4612) = 8,44. Perplexité = exp(perte).
 - Toutes les 500 étapes : perte train et validation, temps restant, texte généré à partir de « Il était une fois ».
 - `MAX_MINUTES` fixe un budget de temps ; Ctrl-C sauve l'état ; `REPRENDRE = True` repart de `livres_dernier.pt`.
-- Sorties : `models/checkpoints/livres_meilleur.pt`, `livres_dernier.pt`, `logs/entrainement_livres.csv`.
+- Sorties : `models/checkpoints/livres_meilleur.pt`, `livres_dernier.pt`, `logs/06_corpus/entrainement_livres.csv`.
 - Test de vérification du code (40 étapes) : validation 8,32 puis 7,51, texte encore en charabia, ce qui est normal au début.
 
 ## 10. Générer avec le modèle (leçon 8)
@@ -183,8 +183,8 @@ Même boucle que `04_training` (AdamW, validation régulière, meilleur checkpoi
 - Recharge `livres_meilleur.pt` et le BPE de 4 000 fusions, sur le CPU (le GPU reste libre).
 - Utilise les fonctions de `src/05_inference/tools/generation.py` : température, Top-K, Top-P. Même graine pour tous les réglages : seul le réglage change.
 - Étape 2 : « Il était une fois » avec 5 réglages (T 0,3 / 0,8 / 1,2, Top-K 40, Top-P 0,9). Étape 3 : trois débuts différents.
-- Lancée par Jérôme le 10 novembre 2026. Sortie complète : `logs/generation_livres_sortie.txt`.
-- Courbe de perte : `09_courbe_perte.py`, lancée par Jérôme. Résultat : 40 mesures, validation 4,794 → 3,321, écart validation − train de 0,180 à la fin, gain par tranche de 500 étapes de 0,519 au début et 0,001 à la fin. Image : `logs/courbe_entrainement_livres.png`. Fiches `08` et `09` écrites, README à jour.
+- Lancée par Jérôme le 10 novembre 2026. Sortie complète : `logs/06_corpus/generation_livres_sortie.txt`.
+- Courbe de perte : `09_courbe_perte.py`, lancée par Jérôme. Résultat : 40 mesures, validation 4,794 → 3,321, écart validation − train de 0,180 à la fin, gain par tranche de 500 étapes de 0,519 au début et 0,001 à la fin. Image : `logs/06_corpus/courbe_entrainement_livres.png`. Fiches `08` et `09` écrites, README à jour.
 
 Ce que montrent les réglages (même graine, 120 tokens, début « Il était une fois ») :
 
@@ -242,7 +242,7 @@ Texte à comparer plus tard avec les modèles plus gros : garder le même début
 
 ### Résultat final du premier entraînement (20 000 étapes, 14 minutes)
 
-Sortie complète du script, sans modification : `logs/entrainement_livres_sortie.txt`.
+Sortie complète du script, sans modification : `logs/06_corpus/entrainement_livres_sortie.txt`.
 
 | Étape | Train | Validation | Perplexité |
 |---|---|---|---|

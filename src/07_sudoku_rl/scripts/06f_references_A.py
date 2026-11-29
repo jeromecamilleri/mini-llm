@@ -4,12 +4,12 @@ RÉFÉRENCES A (guide de décision, Phase 1) : environnement AVEC oracle, résul
 
     .venv/bin/python src/07_sudoku_rl/scripts/06f_references_A.py hasard hasard_facto mrv \\
         sudoku_reference_g0 sudoku_reference_g1 sudoku_reference_g2 sudoku_reference_g3 \\
-        | tee logs/sudoku_reference_A_sortie.txt
+        | tee logs/07_sudoku_rl/sudoku_reference_A_sortie.txt
 
 Reprend le protocole de 06e (512 grilles de test hors pool, 4 tirages par agent, horizon 150, sans
 mémoire des refus) et ajoute :
     - le « hasard factorisé » (case uniforme, puis chiffre légal uniforme) ;
-    - les résultats grille par grille et tirage par tirage : logs/sudoku_reference_A_par_grille.csv ;
+    - les résultats grille par grille et tirage par tirage : logs/07_sudoku_rl/sudoku_reference_A_par_grille.csv ;
     - des diagnostics selon k (nombre de chiffres légaux dans la case jouée) : part des coups,
       taux de coups faux, choix d'une case à chiffre unique quand il en existe une, entropie jointe ;
     - la configuration (commit, appareil, empreintes SHA-256 des données et des checkpoints).
@@ -43,7 +43,7 @@ p.add_argument("agents", nargs="+", help="hasard, hasard_facto, mrv, ou nom d'un
 p.add_argument("--horizon", type=int, default=150)
 p.add_argument("--tirages", type=int, default=4)
 p.add_argument("--appareil", default="cpu")
-p.add_argument("--csv", default=str(RACINE / "logs" / "sudoku_reference_A_par_grille.csv"))
+p.add_argument("--csv", default=str(RACINE / "logs" / "07_sudoku_rl" / "sudoku_reference_A_par_grille.csv"))
 args = p.parse_args()
 
 

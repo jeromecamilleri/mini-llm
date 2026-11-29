@@ -2,7 +2,7 @@
 
     .venv/bin/python src/06_corpus/scripts/09_courbe_perte.py
 
-On relit logs/entrainement_livres.csv (écrit par la leçon 7 : étape, perte train,
+On relit logs/06_corpus/entrainement_livres.csv (écrit par la leçon 7 : étape, perte train,
 perte validation, taux d'apprentissage) et on trace deux graphiques :
 
   1. La perte d'entraînement et de validation. Elle descend vite au début, puis
@@ -14,7 +14,7 @@ perte validation, taux d'apprentissage) et on trace deux graphiques :
 L'écart entre les deux courbes de perte indique si le modèle est limité par sa
 taille (courbes proches, comme ici) ou par le manque de données (écart qui grandit).
 
-Écrit : logs/courbe_entrainement_livres.png
+Écrit : logs/06_corpus/courbe_entrainement_livres.png
 """
 
 import csv
@@ -27,8 +27,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 RACINE = Path(__file__).resolve().parents[3]
-CSV = RACINE / "logs" / "entrainement_livres.csv"
-IMAGE = RACINE / "logs" / "courbe_entrainement_livres.png"
+CSV = RACINE / "logs" / "06_corpus" / "entrainement_livres.csv"
+IMAGE = RACINE / "logs" / "06_corpus" / "courbe_entrainement_livres.png"
 
 with open(CSV, newline="") as f:
     lignes = list(csv.DictReader(f))

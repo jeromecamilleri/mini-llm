@@ -1,0 +1,117 @@
+ÉTAPE 1 — PIAF, questions annotées, tokenizer
+  3835 lignes PIAF ; 191 articles ; 123 articles exclus de notre côté.
+
+ÉTAPE 2 — convertir (déterministe, graine 0)
+  Lignes retenues avant tirage : 3617 dans 188 articles (25 pour la validation)
+  Rejets : {'article_exclu': 155, 'preuve': 0, 'question_courte': 17, 'reponse_hors_contexte': 46, 'inconnu': 442, 'budget': 1468}
+  Apprentissage : 2565 exemples ; validation : 300 exemples.
+
+ÉTAPE 3 — composition
+  apprentissage : {'piaf': 2052, 'sans_reponse': 513} ; 163 articles
+  validation : {'piaf': 240, 'sans_reponse': 60} ; 24 articles
+  Articles communs apprentissage/validation : 0 (doit être 0)
+  Longueur prompt + réponse : min 84, moyenne 199, max 256 tokens ; total ≈ 0,51 million
+  Exemples contenant une phrase de preuve annotée : 0 (doit être 0)
+
+ÉTAPE 4 — douze exemples à lire (dix réguliers et deux « sans réponse »)
+
+  [00000] type=piaf article=Hans Herrmann
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Herrmann quitte Porsche au début de la saison 1962 car il estime être moins privilégié chez Porsche par rapport au californien Dan Gurney et au suédois Joakim Bonnier. Gurney obtient 2 victoires en Grand Prix avec la Porsche 804, mais Porsche se retire de la Formule 1 à la fin de la saison 1962.
+  Question : Quand Porsche quitte le circuit de Formule 1 ?
+  Réponse :
+   -> 'à la fin de la saison 1962'
+
+  [00256] type=piaf article=Hongrie
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Au début du XXe siècle, des colonies d'artistes comme celle de Nagybánya, menée par Károly Ferenczy, ont pris de l'ampleur le plus souvent dans une peinture romantique d'après nature aux couleurs réalistes. Le style du réalisme socialiste et de la peinture historique était privilégié dans les années 1950 et 1960.
+  Question : Qui est le chef de file de Nagybánya ?
+  Réponse :
+   -> 'Károly Ferenczy'
+
+  [00512] type=piaf article=Couleur du Web
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : De meilleurs résultats étaient obtenus en fournissant une image avec une plus large gamme de couleurs et permettant au navigateur de quantifier l'espace de couleur si nécessaire, plutôt que de subir la perte de qualité d'une double quantification.
+  Question : Pourquoi augmenter la gamme de couleur solutionne t-elle le problème du tramage des systèmes X11 par exemple ?
+  Réponse :
+   -> "quantifier l'espace de couleur"
+
+  [00768] type=piaf article=Système d'information marketing
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : On a aussi besoin d'information sur les ressources qu'exigeront les produits en voie de développement en matière de fabrication et de distribution. Par ailleurs, on peut se servir des modèles informatisés pour évaluer la rentabilité des produits existants et les possibilités de réussite de nouveaux produits.
+  Question : A quoi servent les modèles informatisés ?
+  Réponse :
+   -> 'évaluer la rentabilité des produits'
+
+  [01024] type=sans_reponse article=Solliciteur
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : d'autre part, les apnées diminuent la pression partielle en oxygène dans le sang et provoquent une désaturation en oxygène. L'hypoxémie chronique qui en résulte est elle-même responsable d'une hypertension artérielle et de l'apparition d'autres troubles cardiovasculaires.La prévalence du SAS est estimée entre 0,5 et 5 %. Ce syndrome est souvent méconnu, bien que son diagnostic soit maintenant bien codifié et obéisse à des critères précis.
+  Question : que ce passe t'il après le stage
+  Réponse :
+   -> 'Je ne sais pas.'
+
+  [01280] type=piaf article=Guerre anglo-zouloue
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Pendant ce temps la colonne du flanc gauche à Utrecht, commandée par le colonel Evelyn Wood, avait été chargée d'occuper les tribus zoulous du nord-ouest du Zoulouland et de les empêcher d'interférer avec l'avance de la colonne centrale britannique sur Ulundi. À cette fin Wood met en place un camp au kraal de Tinta, à seulement 10 miles au sud de la Montagne Hlobane, où une force de 4 000 Zoulous est repérée.
+  Question : Quelle la cible de la force principale britannique?
+  Réponse :
+   -> 'Ulundi'
+
+  [01536] type=piaf article=Concept (philosophie)
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Ces concepts auraient une composante indexicale au sens où leur contenu dépend pour partie du contexte de leur énonciation. Ainsi, le concept « pièce d'or » dans la proposition « ceci est une pièce d'or » implique une référence à un objet particulier et dépend causalement de l'existence de cet objet dans un contexte relatif au locuteur de la proposition.
+  Question : Comment comprendre la notion pièce d'or dans la phrase ceci est une pièce d'or?
+  Réponse :
+   -> "dépend causalement de l'existence de cet objet dans un contexte relatif au locuteur"
+
+  [01792] type=piaf article=<i>Les Guignols de l'info</i>
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Initialement prévue le 31 août, puis pour le mois d'octobre, la chaîne annonce officiellement en novembre le retour du programme pour le 14 décembre. L'émission est diffusée à 20 h 50 en crypté dans une nouvelle formule. Dans un communiqué, la chaine annonce l'apparition de sketchs « en anglais et en espagnol », de nouvelles marionnettes et une alternance entre le format de JT et les coulisses au sein d'une salle de rédaction en passant par la machine à café.
+  Question : Comment l'émission est elle diffusée ?
+  Réponse :
+   -> 'en crypté'
+
+  [02048] type=piaf article=Histoire de l'Acadie
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Celle-ci sont d'ailleurs très bonnes, notamment grâce à la présences des missionnaires et parce que les Acadiens n'habitent pas dans le territoire de chasse ; l'usage d'aboiteaux améliore l'accès au gibier et à la mer, et ce pour toute la population. Le métissage est assez fréquent, même chez la noblesse. Les relations ont aussi une influence linguistique : les Acadiens utilisent fréquemment les toponymes originaux, alors que les Amérindiens empruntent des mots français pour parler de religion.
+  Question : Le métissage est-il présent ?
+  Réponse :
+   -> 'assez fréquent'
+
+  [02304] type=sans_reponse article=Calendrier hégirien
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Le 14 décembre 1953, le SSFA prend le nom de Service de sécurité de la Défense nationale et des forces armées (SSDNFA). Le 5 avril 1961, le SSDNFA devient la Direction de la sécurité militaire (DSM), « Service spécialisé dont disposent les différents échelons du commandement pour leur permettre d'assurer la protection du personnel, des documents, des matériels et des établissements contre les ingérences et menées subversives de tous ordres. » Le dernier directeur de la DSM fut le général Michel Jorant.
+  Question : Combien de jours séparent deux nouvelles lunes au moment du solstice d'été en moyenne ?
+  Réponse :
+   -> 'Je ne sais pas.'
+
+  [00004] type=sans_reponse article=Institut d'études politiques
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Mais selon une enquête menée en mars 2018, la perception qu'ont les Français de LREM s'est déplacée vers la droite depuis mars 2017 : désormais, 45 % des Français le classent à droite ou au centre droit, 21 % au centre et 14 % au centre gauche ou à gauche,,,,. En février 2019, le politologue Jérôme Fourquet, de l'IFOP, indique que « les pertes à gauche sont compensées par le ralliement d'une partie de la droite. ».
+  Question : Quel lien statutaire ont-ils ?
+  Réponse :
+   -> 'Je ne sais pas.'
+
+  [00009] type=sans_reponse article=Jean Stablinski
+  Réponds brièvement à la question. Utilise la source si elle est fournie.
+  Si tu ne sais pas, indique-le.
+  Source : Au milieu du XVIIIe siècle, le gouverneur Weatherby Swann et sa fille Elizabeth, alors âgée de douze ans, sont en route vers Port Royal (en Jamaïque) à bord de l'Intrépide en compagnie du lieutenant de la Royal Navy James Norrington. Ils rencontrent un naufrage dans lequel ils trouvent un survivant, Will Turner. Il s'agit d'un enfant, qui porte sur lui un médaillon en or.
+  Question : Combien de fois Stablinski a t il fini premier ?
+  Réponse :
+   -> 'Je ne sais pas.'
+
+ÉTAPE 5 — écriture des fichiers (ignorés par Git)
+  datasets/wikipedia_fr/piaf/lecture_piaf_v1/apprentissage.jsonl : 2565 lignes
+  datasets/wikipedia_fr/piaf/lecture_piaf_v1/validation.jsonl : 300 lignes
+  Aucun entraînement lancé.

@@ -1,0 +1,15 @@
+ÉTAPE 1 — réussites sur 88 questions (phrase de preuve)
+        à trous v1, 3 000, 3 ép. :  6/88 ;  564 pas ; oubli +0.206
+    à trous v2, 7 999, 1,128 ép. : 12/88 ;  564 pas ; oubli +0.238
+               PIAF 2 500, 3 ép. : 10/88 ;  471 pas ; oubli +0.350
+              cumul 5 000, 3 ép. : 16/88 ;  939 pas ; oubli +0.460
+              cumul 5 000, 6 ép. : 18/88 ; 1878 pas ; oubli +0.762
+      cumul v2 10 564, 1,424 ép. : 15/88 ;  940 pas ; oubli voir journal 07b
+
+ÉTAPE 2 — essai contre le cumul 5 000 (3 ép.)
+  4 gagnées, 5 perdues, p = 1.000
+  Décision : ambigu (15/88 contre 16)
+
+ÉTAPE 3 — réglage à garder
+  Finalistes (<= 2 réussites du meilleur, 18/88) : cumul 5 000, 3 ép., cumul 5 000, 6 ép.
+  À égalité de capacité, on garde celui qui oublie le moins (voir étape 1 et le journal du cumul v2).

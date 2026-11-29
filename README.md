@@ -6,6 +6,8 @@ Laboratoire pédagogique : construire un petit modèle de langage de type GPT **
 
 **État au 28 novembre 2026.** Le parcours du neurone au mini-GPT est réalisé et ses expériences pédagogiques sont documentées. Les modèles sur les livres et le théâtre ont été entraînés et évalués. Le Sudoku a permis d'étudier l'apprentissage avec oracle, mais l'objectif de résolution autonome n'est pas atteint : les essais sont arrêtés à ce stade.
 
+La suite est [`08_rag_wikipedia`](src/08_rag_wikipedia/README.md) : apporter des documents au mini-GPT sans augmenter sa taille. **Les leçons 01 à 04 sont réalisées : essai avec un document écrit à la main, préparation de 196 articles Wikipédia, recherche BM25 construite à la main, puis mesure sur 73 questions de développement : la bonne preuve est au rang 3 dans 47 cas sur 73.**
+
 **Un chapitre = un endroit.** Son README donne accès aux leçons, au code, au bilan et, lorsqu'il y en a, aux expériences détaillées.
 
 ## Parcours
@@ -19,6 +21,8 @@ Laboratoire pédagogique : construire un petit modèle de langage de type GPT **
 | [`05_inference`](src/05_inference/README.md) | 3 leçons : génération, température, Top-K/Top-P ; validation et grammaire ne classent pas les checkpoints de la même façon | [Bilan](src/05_inference/bilan.md) |
 | [`06_corpus`](src/06_corpus/README.md) | 17 leçons : 346 livres, préparation, entraînement et expériences, puis théâtre ; texte plausible, mais pas d'assistant fiable | [Bilan](src/06_corpus/bilan.md) |
 | [`07_sudoku_rl`](src/07_sudoku_rl/README.md) | Environnements, réseau et évaluations A/B réalisés ; progrès avec oracle, autonomie presque nulle, essais arrêtés | [Conclusion](src/07_sudoku_rl/conclusion.md) |
+| [`08_rag_wikipedia`](src/08_rag_wikipedia/README.md) | Leçons 01–11 réalisées : 196 articles, 28 377 passages, BM25 puis bge-m3, fine-tuning, test fermé, modèles ouverts ; le goulot passe de la lecture à la recherche | [Bilan](src/08_rag_wikipedia/bilan.md) |
+| [`09_agents`](src/09_agents/README.md) | Leçon 01 réalisée : boucle d'agent et harnais faits à la main, deux outils, quatre questions ; la suite n'est pas commencée | [Fiche 01](src/09_agents/fiches/01_boucle_minimale.md) |
 
 **Implémenté ne signifie pas objectif atteint.** Les bilans distinguent les mécanismes construits, les observations consignées et leurs limites. Les prolongements proposés ne sont pas des travaux engagés ; les chiffres viennent des fiches et suivis, pas de nouvelles mesures.
 
@@ -37,7 +41,7 @@ Les chapitres qui en ont besoin regroupent aussi leur `suivi_experiences.md`, le
 
 `docs/` contient seulement les documents transversaux : [installation PyTorch](docs/installation_pytorch.md) et [programme initial](docs/programme_initial.md). Ce programme est une archive ; ses « À faire » et ses lettres A–D ne décrivent pas l'avancement actuel.
 
-Les mesures brutes restent dans `logs/`, les illustrations dans `img/`. Les données et modèles ne sont pas déplacés.
+Les mesures brutes restent dans `logs/<chapitre>/` (un sous-dossier par chapitre, au nom identique à celui de `src/`), les illustrations dans `img/`. Les données et modèles ne sont pas déplacés.
 
 ## Lancer une leçon
 

@@ -102,7 +102,7 @@ print(f"  résolues {avant['resolues']:.0%} | retour {avant['retour']:+.1f} | co
 
 # ──────────────────────────────────────────────────────────────
 print("\n" + "=" * 60 + "\nÉTAPE 2 : entraînement\n" + "=" * 60)
-journal = RACINE / "logs" / f"{args.nom}.csv"
+journal = RACINE / "logs" / "07_sudoku_rl" / f"{args.nom}.csv"
 t_jeu = t_app = 0.0
 env = None
 with open(journal, "w", newline="") as f:

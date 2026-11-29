@@ -4,7 +4,7 @@ Script : [`../scripts/09_courbe_perte.py`](../scripts/09_courbe_perte.py)
 
 ## L'essentiel en 30 secondes
 
-- On relit `logs/entrainement_livres.csv` et on trace la perte (train et validation) et le taux d'apprentissage dans `logs/courbe_entrainement_livres.png`.
+- On relit `logs/06_corpus/entrainement_livres.csv` et on trace la perte (train et validation) et le taux d'apprentissage dans `logs/06_corpus/courbe_entrainement_livres.png`.
 - La courbe montre ce qu'on ressentait à l'écran : le modèle progresse vite, puis de plus en plus lentement.
 
 ## Les chiffres du premier entraînement

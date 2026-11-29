@@ -2,7 +2,7 @@
 
 Script : [`../scripts/06e_reference.py`](../scripts/06e_reference.py)
 Outil : [`protocole.py`](../tools/protocole.py)
-Sorties archivées : `logs/sudoku_reference_baselines_sortie.txt`, `logs/sudoku_reference_sortie.txt`, `logs/sudoku_test_ids.csv`
+Sorties archivées : `logs/07_sudoku_rl/sudoku_reference_baselines_sortie.txt`, `logs/07_sudoku_rl/sudoku_reference_sortie.txt`, `logs/07_sudoku_rl/sudoku_test_ids.csv`
 
 ## L'essentiel en 30 secondes
 

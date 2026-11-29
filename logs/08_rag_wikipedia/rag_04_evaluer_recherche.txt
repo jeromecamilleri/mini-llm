@@ -1,0 +1,369 @@
+ÉTAPE 1 — charger les passages et les questions de développement
+  78 questions de développement : 73 répondables, 5 sans réponse.
+  40 questions de test : fermées, non lues par cette leçon.
+
+ÉTAPE 2 — contrôler l'annotation avant de mesurer
+  Passages justificatifs par question : de 1 à 3 (88 au total ; questions sans preuve trouvée : aucune).
+  Termes « absents » pourtant présents : aucun.
+
+ÉTAPE 3 — chercher avec BM25 et chercher au hasard
+        preuve annotée    bon article   réponse en clair   preuve au hasard
+  @1     34/73 =  47%     57/73 =  78%      43/73 =  59%     0.003/73 = 0.00%
+  @3     47/73 =  64%     66/73 =  90%      60/73 =  82%     0.009/73 = 0.01%
+  @10    59/73 =  81%     73/73 = 100%      71/73 =  97%     0.031/73 = 0.04%
+  preuve annotée @1  :  47%, plage probable à 95 % de 36% à 58%
+  preuve annotée @3  :  64%, plage probable à 95 % de 53% à 74%
+  preuve annotée @10 :  81%, plage probable à 95 % de 70% à 88%
+  « preuve annotée » : mesure principale. « réponse en clair » : une réponse acceptée est écrite dans
+  un des k passages, sans garantie qu'il réponde à la question (« Lune » peut apparaître partout).
+  « hasard » : espérance exacte d'un tirage sans remise de k passages parmi 28377, pas une simulation.
+
+ÉTAPE 4 — détail par question (rang du premier passage justificatif)
+  D01 hors des 10 premiers   Quelle sorte d'étoile est notre Soleil, selon sa couleur ?
+      1er résultat : Maïs (score 17.4)
+  D02 hors des 10 premiers   Quel gaz les plantes absorbent-elles pendant la photosynthèse ?
+      1er résultat : Nébuleuse (score 19.3)
+  D03 rang 1                 Quelle est l'altitude officielle du plus haut sommet des Alpes ?
+  D04 hors des 10 premiers   De quelle région du globe l'ours polaire est-il originaire ?
+      1er résultat : Ours blanc (score 18.4)
+  D05 hors des 10 premiers   Comment appelle-t-on les colonies de fourmis ?
+      1er résultat : Big Bang (score 16.4)
+  D06 hors des 10 premiers   Quelle altitude atteint le plus haut sommet du monde ?
+      1er résultat : Mont Blanc (score 20.6)
+  D07 hors des 10 premiers   Quels animaux assurent la majorité de la pollinisation des plantes à fleurs ?
+      1er résultat : Pollinisation (score 22.4)
+  D08 hors des 10 premiers   Quels astres provoquent les marées ?
+      1er résultat : James Webb (télescope spatial) (score 12.4)
+  D09 rang 1                 Quel produit alimentaire majeur extrait-on des olives ?
+  D10 rang 6                 De quelles feuilles le koala se nourrit-il presque exclusivement ?
+      1er résultat : Baleine bleue (score 18.6)
+  D11 rang 2                 Dans quelle mer la Seine se jette-t-elle ?
+      1er résultat : Europe (score 23.4)
+  D12 rang 3                 Dans quelle région du monde la pomme de terre cultivée est-elle native ?
+      1er résultat : Pomme de terre (score 21.2)
+  D13 rang 5                 Quel canal permet de relier la mer Rouge à la Méditerranée ?
+      1er résultat : Mer Méditerranée (score 31.3)
+  D14 rang 9                 À quelle distance de nous se trouve la galaxie d'Andromède ?
+      1er résultat : Galaxie d'Andromède (score 22.9)
+  D15 rang 1                 Sur quel continent vivent les manchots empereurs ?
+  D21 rang 1                 De quel petit crustacé la baleine bleue se nourrit-elle surtout ?
+  D22 rang 1                 Qui a proposé le concept du Big Bang en 1927 ?
+  D23 rang 5                 Combien de lunes connaît-on à Uranus ?
+      1er résultat : Satellite naturel (score 21.5)
+  D24 hors des 10 premiers   Quelle sonde spatiale a survolé Neptune en 1989 ?
+      1er résultat : Système solaire (score 19.4)
+  D25 rang 1                 Quelle est la longueur de la Loire ?
+  D26 rang 6                 Sur combien de kilomètres le Sahara s'étend-il d'ouest en est ?
+      1er résultat : Sahara (score 24.0)
+  D27 rang 8                 Quel pourcentage de la surface de l'Antarctique est recouvert de glace ?
+      1er résultat : Antarctique (score 16.0)
+  D28 rang 1                 Avec quelle mer la mer Noire communique-t-elle par le détroit du Bosphore ?
+  D29 hors des 10 premiers   Pour quelle capacité le faucon pèlerin est-il réputé ?
+      1er résultat : Faucon pèlerin (score 23.2)
+  D30 rang 2                 Quel astronome américain a découvert Pluton en 1930 ?
+      1er résultat : Ceinture de Kuiper (score 21.5)
+  D31 rang 5                 Quelle part de la graine de tournesol est de l'huile ?
+      1er résultat : Tournesol (score 22.4)
+  D32 rang 1                 Quel félidé est plus grand que le lion ?
+  D33 hors des 10 premiers   Quel est le point culminant de la cordillère des Andes ?
+      1er résultat : Himalaya (score 24.4)
+  D34 rang 1                 Quel chroniqueur allemand cite pour la première fois le nom de mer Baltique ?
+  D35 rang 1                 De quelle famille l'orque est-elle la plus grande espèce ?
+  D36 rang 1                 Quel est le nom du plus vieux cheval connu ?
+  D37 hors des 10 premiers   Comment appelle-t-on le petit de l'ânesse ?
+      1er résultat : Âne commun (score 20.0)
+  D38 rang 1                 Combien pesait le tigre de Sibérie abattu en 1950 qui détient le record de masse ?
+  D39 rang 1                 Quelle vitesse atteint le léopard lors d'un sprint ?
+  D40 rang 1                 Combien de chromosomes compte le génome du loup ?
+  D41 hors des 10 premiers   Comment s'appelle la femelle du cerf élaphe ?
+      1er résultat : Cerf élaphe (score 27.8)
+  D42 rang 1                 Quand est mort Sudan, le dernier mâle du rhinocéros blanc du Nord ?
+  D43 rang 8                 Combien pèse environ un éléphant de savane d'Afrique mâle ?
+      1er résultat : Éléphant de savane d'Afrique (score 31.5)
+  D44 hors des 10 premiers   En quelle année le lapin de garenne a-t-il été introduit en Australie ?
+      1er résultat : Oryctolagus cuniculus (score 25.5)
+  D45 rang 3                 Quel est le poids moyen d'un lièvre d'Europe adulte ?
+      1er résultat : Lièvre d'Europe (score 32.3)
+  D46 rang 2                 Quelle masse moyenne a l'écureuil d'Eurasie ?
+      1er résultat : Écureuil roux (score 23.4)
+  D47 rang 3                 Jusqu'à quelle fréquence le hérisson d'Europe entend-il les ultrasons ?
+      1er résultat : Erinaceus europaeus (score 22.8)
+  D48 rang 1                 Combien d'espèces vivantes de cachalots existe-t-il ?
+  D49 rang 3                 Quelle est l'envergure de l'aigle royal ?
+      1er résultat : Aigle royal (score 19.8)
+  D50 rang 3                 Quel poids moyen a un canard colvert mâle ?
+      1er résultat : Canard colvert (score 27.7)
+  D51 rang 1                 De combien la femelle de la chouette hulotte est-elle plus lourde que le mâle ?
+  D52 rang 1                 Comment appelle-t-on la bosse sur le bec du cygne tuberculé ?
+  D53 rang 2                 En quelle année le mot chlorophylle a-t-il été composé ?
+      1er résultat : Léopard (score 14.3)
+  D54 rang 1                 Combien d'espèces d'arbres compte la planète, selon les estimations ?
+  D55 rang 1                 Quel botaniste crée la base du système moderne de classification scientifique ?
+  D56 rang 1                 Quel gène est nécessaire à la mise en place des ovules ?
+  D57 rang 1                 Vers quelle année le mot sanglier est-il attesté ?
+  D58 rang 2                 Comment appelle-t-on les petites bandes de kangourous roux ?
+      1er résultat : Kangourou roux (score 17.3)
+  D59 rang 6                 Quel poids a un rouge-gorge familier ?
+      1er résultat : Rouge-gorge familier (score 24.4)
+  D60 rang 6                 Quel autre nom donne-t-on au grand dauphin ?
+      1er résultat : Tursiops truncatus (score 19.8)
+  D61 rang 3                 Quelle masse peut atteindre un ours brun ?
+      1er résultat : Ours brun (score 18.3)
+  D62 rang 1                 À quelle famille appartient la loutre d'Europe ?
+  D63 rang 1                 Combien de kilomètres représente environ une année-lumière ?
+  D64 rang 3                 Entre quelles distances s'étend la ceinture de Kuiper ?
+      1er résultat : Ceinture de Kuiper (score 23.5)
+  D65 rang 1                 À quelle distance le nuage de Oort est-il situé ?
+  D66 rang 1                 Combien de temps dure en moyenne la rotation de la Terre sur son axe ?
+  D67 hors des 10 premiers   À quelle date le télescope spatial James Webb a-t-il été lancé ?
+      1er résultat : James Webb (télescope spatial) (score 34.4)
+  D68 rang 8                 Quelle superficie de terres couvre l'Asie ?
+      1er résultat : Europe (score 17.1)
+  D69 rang 1                 Quelle est la population de l'Europe, dans son acception la plus commune ?
+  D70 rang 1                 Quelle est la profondeur moyenne des océans ?
+  D71 rang 5                 Quelle part de sa surface la Terre recouvre-t-elle d'eau liquide ?
+      1er résultat : Terre (score 23.1)
+  D72 rang 1                 Quel pourcentage des étoiles de notre galaxie finiront en naines blanches ?
+  D73 rang 1                 Combien d'étoiles à neutrons étaient connues en 2019 ?
+  D74 rang 3                 En quelle année a été observée la dernière supernova de la galaxie d'Andromède ?
+      1er résultat : Nébuleuse (score 32.7)
+  D75 rang 1                 Quel astronome élabore en 1750 un modèle de la Galaxie ?
+  D76 rang 1                 Entre les orbites de quelles planètes se trouve la ceinture d'astéroïdes ?
+  D77 rang 1                 Quel diamètre avait le télescope de l'observatoire du Mont Wilson ?
+  D78 rang 1                 Quelle est la vitesse de la lumière dans le vide ?
+
+ÉTAPE 5 — lire les échecs au rang 3 : la preuve manque-t-elle vraiment ?
+
+  D01 Quelle sorte d'étoile est notre Soleil, selon sa couleur ?  (réponse attendue : naine jaune)
+    1. [17.4] Maïs — contient une réponse acceptée : non
+       Mais tous les maïs, quelle que soit leur couleur, sont comestibles.…
+    2. [16.4] Étoile — contient une réponse acceptée : non
+       Mais il ne suffit pas de caractériser une étoile par sa couleur (son type spectral), il faut aussi mesurer sa luminosité. En fait, pour un type spectral donné, la taille …
+    3. [15.4] Terre — contient une réponse acceptée : non
+       La Lune est aujourd'hui à une distance de la Terre telle que, vue depuis celle-ci, notre satellite a à peu près la même taille apparente (taille angulaire) que le Soleil.…
+
+  D02 Quel gaz les plantes absorbent-elles pendant la photosynthèse ?  (réponse attendue : dioxyde de carbone / CO2)
+    1. [19.3] Nébuleuse — contient une réponse acceptée : non
+       Constituées de poussières et de gaz nobles, elles absorbent en partie la lumière qui les traverse et voilent donc ce qui se trouve derrière elles. Dans le spectre visible…
+    2. [17.2] Chlorophylle — contient une réponse acceptée : non
+       Le fait que les chlorophylles absorbent très peu la lumière verte laisse supposer à tort que les radiations vertes ont peu d'importance dans la photosynthèse. Or les vale…
+    3. [17.2] Photosynthèse — contient une réponse acceptée : oui
+       Ce mécanisme existe également chez un certain nombre de plantes aquatiques. Il répond cette fois à la limitation de la disponibilité en CO2 pendant la journée, par exempl…
+
+  D04 De quelle région du globe l'ours polaire est-il originaire ?  (réponse attendue : Arctique)
+    1. [18.4] Ours blanc — contient une réponse acceptée : non
+       Les études sur l'ADN mitochondrial menées dans les années 1990 et 2000 confortent l'idée que l'ours polaire dérive de l'ours brun, révélant que certaines populations d'ou…
+    2. [18.0] Ours blanc — contient une réponse acceptée : non
+       L'ours polaire est l'une des huit espèces actuelles de la famille des ursidés et l'une des six espèces actuelles de la sous-famille des Ursinés et est considérée comme un…
+    3. [17.8] Ours brun — contient une réponse acceptée : non
+       L'espèce avec laquelle l'Ours brun s'est le plus hybridée au cours de son histoire évolutive est sans conteste l'Ours polaire (Ursus maritimus), avec lequel il partage le…
+
+  D05 Comment appelle-t-on les colonies de fourmis ?  (réponse attendue : fourmilière / fourmilières)
+    1. [16.4] Big Bang — contient une réponse acceptée : non
+       L’on sait expliquer comment, dans certaines circonstances, une petite hétérogénéité dans la distribution de matière peut croître jusqu’à former un objet astrophysique sig…
+    2. [16.0] Fourmi — contient une réponse acceptée : non
+       Le changement d'environnement de ces fourmis serait à l'origine de l'échelle de leurs colonies. En effet, dans leur pays natal, les colonies de Linepithema humile forment…
+    3. [15.9] Fourmi — contient une réponse acceptée : oui
+       Les techniques utilisées avec succès par les colonies de fourmis ont été étudiées en informatique et en robotique afin de produire des systèmes distribués et tolérants au…
+
+  D06 Quelle altitude atteint le plus haut sommet du monde ?  (réponse attendue : 8 849 / 8 848)
+    1. [20.6] Mont Blanc — contient une réponse acceptée : non
+       Depuis le lever topographique du capitaine Jean-Joseph Mieulet en 1863, l'altitude officielle du plus haut sommet des Alpes est longtemps demeurée définie à 4 807 mètres …
+    2. [20.0] Mont Blanc — contient une réponse acceptée : non
+       Le mont Blanc (en italien : Monte Bianco), dans le massif du Mont-Blanc, est le point culminant de la chaîne des Alpes. Avec une altitude de 4 807 mètres, il est le plus …
+    3. [19.2] Everest — contient une réponse acceptée : non
+       L'Everest est le plus haut sommet du monde depuis le niveau de la mer. Toutefois, d'autres montagnes peuvent prétendre au titre de plus haute montagne de la Terre suivant…
+
+  D07 Quels animaux assurent la majorité de la pollinisation des plantes à fleurs ?  (réponse attendue : insectes)
+    1. [22.4] Pollinisation — contient une réponse acceptée : non
+       La pollinisation correspond, chez les plantes à fleurs, au transport du pollen des organes de reproduction mâle vers le (ou les) organes de reproduction femelles pour per…
+    2. [20.7] Fleur — contient une réponse acceptée : oui
+       Chez les angiospermes, ou plantes à fleurs, la fleur est le siège des organes de la reproduction. La reproduction a lieu par pollinisation des carpelles par le pollen émi…
+    3. [19.6] Pollinisation — contient une réponse acceptée : non
+       Dans la plupart des espèces de plantes à fleurs, la pollinisation suivie d'une fécondation est indispensable à la formation des graines et des fruits. Si la pollinisation…
+
+  D08 Quels astres provoquent les marées ?  (réponse attendue : Lune et Soleil / Lune / Soleil)
+    1. [12.4] James Webb (télescope spatial) — contient une réponse acceptée : non
+       quels sont les composants des disques protoplanétaires qui contribuent à la formation des planètes ?…
+    2. [11.7] Océan — contient une réponse acceptée : oui
+       L'amplitude des marées varie aussi avec les lunaisons : les marées sont plus fortes aux nouvelles lunes et aux pleines lunes, lors des syzygies, ce sont les marées de viv…
+    3. [10.5] Marée — contient une réponse acceptée : oui
+       Les grandes marées ou marées de vives-eaux se produisent lorsque la Lune et le Soleil se trouvent en conjonction ou opposition (on parle de syzygie) par rapport à la Terr…
+
+  D10 De quelles feuilles le koala se nourrit-il presque exclusivement ?  (réponse attendue : eucalyptus)
+    1. [18.6] Baleine bleue — contient une réponse acceptée : non
+       La baleine bleue se nourrit presque exclusivement de krill, bien qu’elle consomme également des copépodes, mais dans des proportions moindres. Les espèces d'euphausiacés …
+    2. [18.5] Cerf élaphe — contient une réponse acceptée : non
+       en hiver, il se nourrit de bois, feuilles de ronces, feuilles mortes et de ce qui reste à sa disposition. Son régime varie selon la présence de neige et selon la glandée …
+    3. [18.3] Cygne tuberculé — contient une réponse acceptée : non
+       Le Cygne tuberculé se nourrit aussi au sol de plantes terrestres, de graminées et de quelques invertébrés (petits escargots, limaces ou insectes mangés avec les feuilles …
+
+  D13 Quel canal permet de relier la mer Rouge à la Méditerranée ?  (réponse attendue : Suez)
+    1. [31.3] Mer Méditerranée — contient une réponse acceptée : oui
+       Le percement du canal de Suez en 1869 a créé le premier passage d’eau de mer entre la mer Méditerranée et la mer Rouge. Cette dernière étant plus haute que la partie orie…
+    2. [23.7] Mer Méditerranée — contient une réponse acceptée : oui
+       La Méditerranée est reliée à l’océan Atlantique par le détroit de Gibraltar à l’ouest et à la mer de Marmara à l'est-nord-est. À l'est-sud-est, le canal de Suez la relie …
+    3. [22.0] Afrique — contient une réponse acceptée : oui
+       Le continent est bordé par la mer Méditerranée au nord, par le golfe de Suez, la mer Rouge et le golfe d'Aden au nord-est, par la mer d'Arabie et l’océan Indien à l'est, …
+
+  D14 À quelle distance de nous se trouve la galaxie d'Andromède ?  (réponse attendue : 2,5 millions d'années-lumière)
+    1. [22.9] Galaxie d'Andromède — contient une réponse acceptée : non
+       Les étoiles les plus éloignées des halos de la Voie lactée et de la galaxie d'Andromède se trouvent peut-être jusqu'au tiers de la distance séparant ces deux galaxies.…
+    2. [20.7] Année-lumière — contient une réponse acceptée : oui
+       Par exemple, Proxima Centauri, l'étoile la plus proche du Système solaire, se trouve à 4,22 années-lumière, la galaxie d'Andromède se situe à environ 2,5 millions d'année…
+    3. [20.3] Galaxie — contient une réponse acceptée : non
+       En 1917, Herber Curtis observa des clichés de la supernova SN 1885A dans la « grande nébuleuse d'Andromède » (M31, dans le catalogue de Messier). En cherchant dans la pho…
+
+  D23 Combien de lunes connaît-on à Uranus ?  (réponse attendue : 29)
+    1. [21.5] Satellite naturel — contient une réponse acceptée : non
+       À la mi-novembre 2020, on connaît plus de 620 satellites naturels dans le Système solaire dont au moins 416 autour d'un astéroïde et 205 satellites confirmés autour des p…
+    2. [17.2] Système solaire — contient une réponse acceptée : non
+       Première planète découverte à l’époque moderne avec un télescope — par William Herschel en 1781 — et non connue depuis l'Antiquité, Uranus possède un système d’anneaux et…
+    3. [14.5] Neptune (planète) — contient une réponse acceptée : non
+       Les anneaux de Neptune, comme ceux d'Uranus, sont considérés comme relativement jeunes ; leur âge est sans doute nettement inférieur à celui du Système solaire. D'autre p…
+
+  D24 Quelle sonde spatiale a survolé Neptune en 1989 ?  (réponse attendue : Voyager 2)
+    1. [19.4] Système solaire — contient une réponse acceptée : oui
+       La première sonde à explorer les planètes externes et leur système de satellites est Pioneer 10, qui survole Jupiter en 1973, tandis que Pioneer 11 visite Saturne pour la…
+    2. [18.7] Comète — contient une réponse acceptée : non
+       Enfin, alors que les scientifiques s'attendaient à ce que le noyau présente une surface pratiquement dépourvue de relief, les photos prises par la sonde spatiale durant l…
+    3. [18.6] Soleil — contient une réponse acceptée : non
+       En 1994 et 1995, Ulysses (sonde lancée par la navette Discovery en 1990) survole les régions polaires du Soleil.…
+
+  D26 Sur combien de kilomètres le Sahara s'étend-il d'ouest en est ?  (réponse attendue : 5 000 km / 5 000)
+    1. [24.0] Sahara — contient une réponse acceptée : non
+       Plus vaste désert chaud du monde, il divise le continent d'est en ouest. Il couvre d'immenses étendues et s'étend sur le territoire de dix États : l'Algérie, l'Égypte, le…
+    2. [22.9] Sahara — contient une réponse acceptée : non
+       Le Ténéré, ou « désert des déserts », est la partie centrale du Sahara qui s'étend au nord du Niger. Le terme vient du berbère touareg et signifie simplement « désert ». …
+    3. [20.5] Danube — contient une réponse acceptée : non
+       Il s'écoule ensuite dans cette direction sur près de 500 kilomètres, au lieu d'ouest en est comme ce fut le cas jusqu'à cet endroit.…
+
+  D27 Quel pourcentage de la surface de l'Antarctique est recouvert de glace ?  (réponse attendue : 98 %)
+    1. [16.0] Antarctique — contient une réponse acceptée : non
+       Cette épaisseur de glace fait de l’Antarctique le continent dont l'altitude moyenne est la plus élevée.…
+    2. [15.4] Antarctique — contient une réponse acceptée : non
+       L'Est-Antarctique serait lui, soumis à trois grands phénomènes complexes et parfois contradictoires, dont l'évolution est encore imprévisible. Tout d'abord, la fonte de l…
+    3. [14.9] Antarctique — contient une réponse acceptée : non
+       L'Antarctique est une zone particulièrement étudiée vis-à-vis du changement climatique, en raison de la quantité de glace qu'il contient. Une fonte théorique de la totali…
+
+  D29 Pour quelle capacité le faucon pèlerin est-il réputé ?  (réponse attendue : le plus rapide du monde en piqué / rapide)
+    1. [23.2] Faucon pèlerin — contient une réponse acceptée : non
+       Le Faucon pèlerin est à la fois un prédateur et un animal domestiqué, deux types d’animaux qui ont toujours attiré l’attention des cultures humaines. Il existe cependant …
+    2. [22.5] Faucon pèlerin — contient une réponse acceptée : oui
+       Quoi qu'il en soit, le Faucon pèlerin est considéré comme l'oiseau le plus rapide du monde, du moins en piqué. Malgré ses attaques foudroyantes, le faucon rate assez régu…
+    3. [21.4] Faucon pèlerin — contient une réponse acceptée : non
+       Le Canada a émis une pièce de 25 cents représentant le Faucon pèlerin.…
+
+  D31 Quelle part de la graine de tournesol est de l'huile ?  (réponse attendue : 40 %)
+    1. [22.4] Tournesol — contient une réponse acceptée : non
+       Le tournesol oléique aussi appelé tournesol haut oléique est un tournesol sélectionné dont la composition des acides gras a été modifiée pour obtenir un taux d'acide oléi…
+    2. [19.1] Tournesol — contient une réponse acceptée : non
+       L'huile de tournesol, comme l'huile de colza, peut être utilisée comme agrocarburant pour les moteurs diesel, soit directement en tant qu'huile végétale pure (HVP), ou ap…
+    3. [18.9] Olivier — contient une réponse acceptée : non
+       La production mondiale d’huile d’olive ne représente cependant qu'environ 3 % de la production d’huile végétale comestible du monde, et est largement dépassée par celle d…
+
+  D33 Quel est le point culminant de la cordillère des Andes ?  (réponse attendue : Aconcagua)
+    1. [24.4] Himalaya — contient une réponse acceptée : oui
+       Elle s'élève à plus de 8 000 mètres d'altitude et comporte un grand nombre des plus hauts sommets du monde, dont les trois premiers sont l'Everest, le K2, et le Kangchenj…
+    2. [20.9] Cordillère des Andes — contient une réponse acceptée : non
+       La cordillère des Andes est parfois considérée comme le plus grand relief tectonique sur Terre en termes de dénivelé (environ 13 km).…
+    3. [20.8] Cordillère des Andes — contient une réponse acceptée : oui
+       La cordillère constitue sur 5 308 kilomètres une frontière naturelle entre le Chili et l'Argentine, où se situe l'Aconcagua, point culminant de cette chaîne montagneuse e…
+
+  D37 Comment appelle-t-on le petit de l'ânesse ?  (réponse attendue : ânon)
+    1. [20.0] Âne commun — contient une réponse acceptée : oui
+       « Âne » est le nom vernaculaire généralement donné aux animaux mâles. La femelle porte le nom d'ânesse et le petit, d'ânon. Un mâle reproducteur s'appelle un baudet. Le t…
+    2. [19.6] Zèbre — contient une réponse acceptée : non
+       Le petit du zèbre s'appelle le zébreau et la femelle du zèbre s'appelle la zébrelle. On rencontre aussi le terme zébresse ou zebrette.…
+    3. [18.5] Âne commun — contient une réponse acceptée : non
+       L'ânesse, quant à elle, « mâche » et couche ses oreilles en arrière à chaque chevauchée. Plusieurs périodes se succèdent espacées par des pauses ou le mâle broute dans so…
+
+  D41 Comment s'appelle la femelle du cerf élaphe ?  (réponse attendue : biche)
+    1. [27.8] Cerf élaphe — contient une réponse acceptée : non
+       Noms vulgaires (vulgarisation scientifique) : Cerf élaphe, Cerf rouge, Cerf, Cerf noble, Wapiti, Cerf commun, Cerf d'Europe, Élaphe, Gros cerf, Élan d'Amérique, Élaphe d'…
+    2. [21.9] Cerf élaphe — contient une réponse acceptée : non
+       Le Cerf élaphe (Cervus elaphus) est une espèce de grands cervidés des milieux tempérés d'Europe, d'Afrique du Nord et d'Asie occidentale. Son nom est un pléonasme, car « …
+    3. [20.9] Zèbre — contient une réponse acceptée : non
+       Le petit du zèbre s'appelle le zébreau et la femelle du zèbre s'appelle la zébrelle. On rencontre aussi le terme zébresse ou zebrette.…
+
+  D43 Combien pèse environ un éléphant de savane d'Afrique mâle ?  (réponse attendue : 6 tonnes)
+    1. [31.5] Éléphant de savane d'Afrique — contient une réponse acceptée : non
+       L'Éléphant de savane d'Afrique ou simplement Éléphant de savane (Loxodonta africana) est une espèce de mammifères de la famille des Éléphantidés.…
+    2. [20.1] Éléphant de savane d'Afrique — contient une réponse acceptée : non
+       Les différents éléphants africains ont longtemps été considérés comme des représentants de sous-espèces du taxon Loxodonta africana. De récentes études génétiques ont per…
+    3. [20.1] Éléphant de savane d'Afrique — contient une réponse acceptée : non
+       Les différents éléphants africains ont longtemps été considérés comme des représentants de sous-espèces du taxon Loxodonta africana. De récentes études génétiques ont per…
+
+  D44 En quelle année le lapin de garenne a-t-il été introduit en Australie ?  (réponse attendue : 1859)
+    1. [25.5] Oryctolagus cuniculus — contient une réponse acceptée : non
+       Noms vulgaires (vulgarisation scientifique) : Lapin de garenne, Lapin, Lapin commun, Lapin des bois, Lapin domestique, Lapin ordinaire, Lapin sauvage, Lapin vulgaire, Liè…
+    2. [21.2] Oryctolagus cuniculus — contient une réponse acceptée : non
+       Le Lapin de garenne ou Lapin commun (Oryctolagus cuniculus) est une espèce de mammifères lagomorphes de la famille des Léporidés.…
+    3. [21.2] Oryctolagus cuniculus — contient une réponse acceptée : non
+       Parallèlement, le « lapin de garenne » est passé de la garenne au clapier aux environs de l'an 1000, puis du statut d'animal sauvage à celui d'animal domestique : le lapi…
+
+  D59 Quel poids a un rouge-gorge familier ?  (réponse attendue : seize à vingt-deux grammes)
+    1. [24.4] Rouge-gorge familier — contient une réponse acceptée : non
+       En Belgique, le Rouge-gorge familier figure sur le logo de la Ligue royale belge pour la protection des oiseaux (LRBPO).…
+    2. [23.4] Rouge-gorge familier — contient une réponse acceptée : non
+       Le mâle et la femelle sont presque identiques, avec une couronne, des ailes, le dessus et la queue de couleur brune, une bande grise sur les côtés de la gorge, un ventre …
+    3. [22.2] Rouge-gorge familier — contient une réponse acceptée : non
+       Le Rouge-gorge familier est présent sur une grande partie du continent eurasien ainsi qu'en Afrique du Nord et Amérique du Nord. Il est totalement absent de l'Océanie.…
+
+  D60 Quel autre nom donne-t-on au grand dauphin ?  (réponse attendue : Souffleur)
+    1. [19.8] Tursiops truncatus — contient une réponse acceptée : oui
+       Noms vulgaires (vulgarisation scientifique) : Grand dauphin, Souffleur, Dauphin à gros nez, Dauphin souffleur, Dauphin nesarnak, Grand souffleur, Tursiops, Tursiops nesar…
+    2. [18.0] Tursiops truncatus — contient une réponse acceptée : non
+       T. aduncus (grand dauphin de l'océan Indien), vivant à proximité de l'Inde, de l'Australie et de la Chine méridionale. Son dos est gris foncé et son ventre blanc avec des…
+    3. [17.2] Tursiops truncatus — contient une réponse acceptée : non
+       Selon une étude publiée dans la revue scientifique Proceedings of the National Academy of Sciences en juillet 2013, chaque Grand dauphin possède un sifflement unique, qu'…
+
+  D67 À quelle date le télescope spatial James Webb a-t-il été lancé ?  (réponse attendue : 25 décembre 2021)
+    1. [34.4] James Webb (télescope spatial) — contient une réponse acceptée : non
+       Pour l'astronomie infrarouge, le télescope James Webb prend la suite de Spitzer, grand télescope spatial de la NASA qui a été placé en orbite en 2003 et dont la mission s…
+    2. [32.8] Hubble (télescope spatial) — contient une réponse acceptée : non
+       Pour les observations dans l'infrarouge, il est remplacé en 2022 par le télescope spatial James-Webb, aux capacités supérieures.…
+    3. [32.3] James Webb (télescope spatial) — contient une réponse acceptée : oui
+       Le télescope spatial James Webb est lancé le 25 décembre 2021 depuis le centre spatial de Kourou en Guyane par une fusée Ariane 5 ECA. La campagne de préparation du lance…
+
+  D68 Quelle superficie de terres couvre l'Asie ?  (réponse attendue : 43 810 582 km2)
+    1. [17.1] Europe — contient une réponse acceptée : non
+       Dans son acception la plus commune, le continent européen couvre une superficie d'environ 10 180 000 km2 et a une population d’environ 743 millions d’habitants : les Euro…
+    2. [16.7] Amérique du Sud — contient une réponse acceptée : non
+       L'Amérique du Sud a une superficie de 17 840 000 km2, soit 11,9 % de la surface des terres émergées de la Terre. En 2015, sa population est d'environ 410 millions d'habit…
+    3. [16.4] Nil — contient une réponse acceptée : non
+       Le bassin hydrographique du Nil couvre 3 254 555 km2, à peu près 10 % de la superficie de l'Afrique.…
+
+  D71 Quelle part de sa surface la Terre recouvre-t-elle d'eau liquide ?  (réponse attendue : 71 %)
+    1. [23.1] Terre — contient une réponse acceptée : oui
+       La surface externe de la Terre est divisée en plusieurs segments rigides — appelés plaques tectoniques — qui migrent de quelques centimètres par an et connaissent ainsi d…
+    2. [21.3] Soleil — contient une réponse acceptée : non
+       L'énergie solaire transmise par le rayonnement solaire rend possible la vie sur Terre. Sa lumière permet la photosynthèse et l'énergie thermique qu'il apporte maintient u…
+    3. [20.8] Vénus (planète) — contient une réponse acceptée : non
+       Toutefois, en 2021, une nouvelle étude indique que les conditions climatiques de Vénus n'auraient jamais permis la formation d'océans d'eau liquide à sa surface.…
+
+ÉTAPE 6 — scores des questions sans réponse, comparés aux autres
+  Meilleur score, questions répondables : de 12.4 à 63.5 (médiane 23.4).
+  D16 meilleur score 11.4 — Quelle est la capitale de la Mongolie ?
+  D17 meilleur score 13.9 — Quelle est la formule chimique du sel de table ?
+  D18 meilleur score 14.5 — Qui a créé le langage de programmation Python ?
+  D19 meilleur score 13.1 — Qui a inventé le téléphone ?
+  D20 meilleur score 13.9 — Comment prépare-t-on une mayonnaise ?
+  3/73 questions répondables ont un meilleur score inférieur ou égal au plus haut score d'une question sans réponse (14.5).
+
+ÉTAPE 7 — ce qu'on en déduit
+  Preuve annotée au rang 1 : 34/73 ; au rang 3 : 47/73 ; au rang 10 : 59/73.
+  Bon article au rang 10 : 73/73, mais bonne preuve : 59/73 : retrouver l'article ne suffit pas.
+  Le hasard est négligeable : BM25 trouve bien des preuves, mais trop peu pour fournir seul un contexte fiable.
+  Les mots de la question (« quels », « comment », « les ») attirent des passages sans rapport (voir D01, D05, D08).
+  Abstention : 3/73 question(s) répondable(s) ont un meilleur score sous le plus haut score d'une question
+  sans réponse. Séparation encourageante, mais 5 questions sans réponse choisies avec des mots absents du corpus
+  forment un cas facile : aucun seuil n'est choisi ici ; ce sera à décider sur le développement, jamais sur le test.
+  Règle de décision : une modification de BM25 n'est retenue que si le test des signes la valide, c'est-à-dire
+  si elle gagne beaucoup plus de questions qu'elle n'en perd. Avec ces questions, il faut au moins :
+    0 perdue(s) : au moins 6 gagnées (p = 0.031).
+    1 perdue(s) : au moins 8 gagnées (p = 0.039).
+    2 perdue(s) : au moins 10 gagnées (p = 0.039).
+    3 perdue(s) : au moins 12 gagnées (p = 0.035).
+  Un gain de 1 à 3 questions ne se distingue pas du hasard : il ne justifie aucun réglage.
+  Prochaine étape : choisir UNE amélioration sur le développement, la remesurer, puis ouvrir le test une seule fois.

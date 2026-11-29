@@ -1,7 +1,7 @@
 # 06d — Étude de cas : une divergence
 
 Script : [`../scripts/06d_divergence.py`](../scripts/06d_divergence.py)
-Sortie archivée : `logs/sudoku_divergence_refus_sortie.txt`
+Sortie archivée : `logs/07_sudoku_rl/sudoku_divergence_refus_sortie.txt`
 Détail : section « Étude de cas : la divergence de l'essai 14 » de [`src/07_sudoku_rl/suivi_experiences.md`](../suivi_experiences.md)
 
 ## L'essentiel en 30 secondes

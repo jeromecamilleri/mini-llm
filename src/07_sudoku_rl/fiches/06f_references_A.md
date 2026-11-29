@@ -2,7 +2,7 @@
 
 Script : [`../scripts/06f_references_A.py`](../scripts/06f_references_A.py)
 Outil : [`protocole.py`](../tools/protocole.py)
-Sorties archivées : `logs/sudoku_reference_A_sortie.txt`, `logs/sudoku_reference_A_par_grille.csv`
+Sorties archivées : `logs/07_sudoku_rl/sudoku_reference_A_sortie.txt`, `logs/07_sudoku_rl/sudoku_reference_A_par_grille.csv`
 
 ## L'essentiel en 30 secondes
 

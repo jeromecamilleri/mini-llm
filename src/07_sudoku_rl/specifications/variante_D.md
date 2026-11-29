@@ -54,9 +54,9 @@ Identique à la référence (essai 10) : grilles complètes (`--vides 0`), horiz
   - **Séparation des générateurs : non recommandée maintenant.** Les grilles sont déjà isolées. Séparer les flux des actions et des permutations changerait les nombres tirés de tous les entraînements, donc la référence ne serait plus reproductible avec le même code. À reconsidérer pour une expérience future, avec une nouvelle référence.
 - Coût estimé (non mesuré pour D) : ≈ 6 min par graine seule sur le GPU, ≈ 25 à 30 min pour quatre en parallèle.
 - Suivi de l'entropie dans le CSV (voir §4 bis).
-- Évaluation après entraînement, sans réentraîner, avec des **fichiers de sortie distincts** pour ne pas écraser ceux de la référence (les scripts écrivent par défaut `logs/sudoku_reference_A_par_grille.csv` et `logs/sudoku_reference_B_par_grille.csv`) :
-  - A : `06f_references_A.py sudoku_varianteD_g0 … g3 --csv logs/sudoku_varianteD_A_par_grille.csv`, sortie dans `logs/sudoku_varianteD_A_sortie.txt` ;
-  - B : `07_evaluation_B.py sudoku_varianteD_g0 … g3 --csv logs/sudoku_varianteD_B_par_grille.csv`, sortie dans `logs/sudoku_varianteD_B_sortie.txt`.
+- Évaluation après entraînement, sans réentraîner, avec des **fichiers de sortie distincts** pour ne pas écraser ceux de la référence (les scripts écrivent par défaut `logs/07_sudoku_rl/sudoku_reference_A_par_grille.csv` et `logs/07_sudoku_rl/sudoku_reference_B_par_grille.csv`) :
+  - A : `06f_references_A.py sudoku_varianteD_g0 … g3 --csv logs/07_sudoku_rl/sudoku_varianteD_A_par_grille.csv`, sortie dans `logs/07_sudoku_rl/sudoku_varianteD_A_sortie.txt` ;
+  - B : `07_evaluation_B.py sudoku_varianteD_g0 … g3 --csv logs/07_sudoku_rl/sudoku_varianteD_B_par_grille.csv`, sortie dans `logs/07_sudoku_rl/sudoku_varianteD_B_sortie.txt`.
   Mêmes 512 grilles, mêmes graines de tirage (0 à 3) que pour la référence. A et B ne sont jamais agrégés.
 
 ## 4 bis. Entropie : définition et alerte
@@ -95,7 +95,7 @@ Identique à la référence (essai 10) : grilles complètes (`--vides 0`), horiz
 - **Différences appariées** `d_s = D_s − A_s` pour s = 0 à 3, où `A_s` est le checkpoint `sudoku_reference_g<s>` (mêmes grilles d'entraînement et mêmes poids initiaux, §4) et les 512 grilles de test avec les mêmes 4 tirages d'évaluation. À rapporter **séparément pour A et pour B** : les 4 valeurs, leur moyenne, leur écart-type (n−1), le minimum et le maximum, et le nombre de graines où D fait mieux.
 - La moyenne des 4 différences est égale à `moyenne(D) − moyenne(A)`, donc **le seuil de décision du tableau ci-dessus (≤ 77,1 coups, soit un gain ≥ 3 sur 80,1) reste inchangé** ; l'appariement apporte seulement le détail par graine et l'incertitude.
 - Avec 4 graines, **aucune valeur p n'est présentée comme preuve** ; un intervalle de confiance à 95 % (loi de Student, 3 degrés de liberté, facteur 3,18) est donné à titre indicatif. L'appariement ne fixe pas les trajectoires (§4) : il réduit la variance sans l'éliminer.
-- **Résultats détaillés conservés** : `logs/sudoku_varianteD_A_par_grille.csv` et `logs/sudoku_varianteD_B_par_grille.csv` (une ligne par agent, tirage et grille), avec les empreintes des checkpoints dans les sorties. Un script d'analyse appariée (jointure par graine, par grille et par tirage) est à écrire **après** les évaluations ; il ne modifiera ni les seuils ni les données.
+- **Résultats détaillés conservés** : `logs/07_sudoku_rl/sudoku_varianteD_A_par_grille.csv` et `logs/07_sudoku_rl/sudoku_varianteD_B_par_grille.csv` (une ligne par agent, tirage et grille), avec les empreintes des checkpoints dans les sorties. Un script d'analyse appariée (jointure par graine, par grille et par tirage) est à écrire **après** les évaluations ; il ne modifiera ni les seuils ni les données.
 - Si l'effet moyen tombe entre 1,5 et 3 coups, passer à 8 graines (consigne déjà posée) ; ce seuil de 1,5 est **indicatif** et reste à valider.
 
 Le seuil de 3 coups est **indicatif** : il doit être validé par le porteur du projet avant les essais. Si l'effet observé tombe entre 1,5 et 3 coups, passer à 8 graines.

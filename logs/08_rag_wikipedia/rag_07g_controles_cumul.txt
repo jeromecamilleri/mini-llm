@@ -1,0 +1,13 @@
+ÉTAPE 1 — réussites sur 88 questions
+    référence (3 ép., LR 1e-4) : preuve 16/88 ; RAG 6/88
+         A pas égaux (1,5 ép.) : preuve 10/88 ; RAG 6/88
+             B LR 3e-5 (3 ép.) : preuve 8/88 ; RAG 4/88
+
+ÉTAPE 2 — test des signes contre la référence (phrase de preuve)
+         A pas égaux (1,5 ép.) : 1 gagnées, 7 perdues, p = 0.070
+             B LR 3e-5 (3 ép.) : 0 gagnées, 8 perdues, p = 0.008
+
+ÉTAPE 3 — décision
+  A : surtout le nombre de pas (10/88)
+  B : le gain disparaît (8/88)
+  (oubli : lire rag_07b_fine_tuning_mixte_n5000_e*.txt)

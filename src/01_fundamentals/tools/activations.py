@@ -60,5 +60,5 @@ if __name__ == "__main__":
     for ax in (ax1, ax2):
         ax.axhline(0, color="gray", lw=0.5)
         ax.legend()
-    plt.savefig("logs/activations.png")
-    print("Courbes enregistrées dans logs/activations.png")
+    plt.savefig("logs/01_fundamentals/activations.png")
+    print("Courbes enregistrées dans logs/01_fundamentals/activations.png")

@@ -34,7 +34,7 @@ from reseau import charger_modele
 
 p = argparse.ArgumentParser()
 p.add_argument("agents", nargs="*", help="hasard, mrv, ou nom d'un checkpoint (sans .pt)")
-p.add_argument("--construire", action="store_true", help="tire le jeu de test et écrit logs/sudoku_test_ids.csv")
+p.add_argument("--construire", action="store_true", help="tire le jeu de test et écrit logs/07_sudoku_rl/sudoku_test_ids.csv")
 p.add_argument("--horizon", type=int, default=150)
 p.add_argument("--appareil", default="cuda")
 args = p.parse_args()

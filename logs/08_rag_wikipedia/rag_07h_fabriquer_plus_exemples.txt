@@ -1,0 +1,13 @@
+ÉTAPE 1 — fabriquer 8000 exemples (même fonction et même graine que 07a)
+  Apprentissage : 8000 exemples ; rejets {'preuve': 0, 'inconnu': 422, 'budget': 1995, 'autre': 0}
+  {'nom_propre': 4306, 'nombre': 2094, 'sans_reponse': 1600} ; 68 articles
+
+ÉTAPE 2 — vérifications
+  Articles communs apprentissage/validation : 0 (doit être 0)
+  Exemples contenant une phrase de preuve : 1 (doit être 0)
+  Prompts identiques à la validation : 0 (doit être 0)
+  1 exemple(s) écarté(s) : il contenait une phrase de preuve ; reste 7999 exemples.
+  ATTENTION : seulement 7999 exemples possibles sur 8000 demandés.
+
+ÉTAPE 3 — écriture (ignorée par Git)
+  datasets/wikipedia_fr/pilote_200_v1/lecture_v2 : 7999 exemples d'apprentissage + validation v1 recopiée

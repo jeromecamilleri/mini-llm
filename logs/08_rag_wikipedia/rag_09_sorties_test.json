@@ -1,0 +1,493 @@
+{
+ "T01": {
+  "question": "Quelle est la planète la plus proche du Soleil ?",
+  "repondable": true,
+  "acceptees": [
+   "Mercure"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\nAvec la vitesse de la lumière, la vitesse de la lumière est de 0,5 %.\n",
+  "ajusté / sans document": " Je ne sais pas.\nC'est la Terre\nC'est la Terre\nC'est la Terre\n",
+  "ajusté / RAG": " Vénus\nC'est la Terre qui est la Terre\nC'est la Terre\nC'est la",
+  "ajusté / phrase de preuve": " Soleil\nC'est la Terre la plus proche du Soleil\nC'est la Terre la plus"
+ },
+ "T02": {
+  "question": "Quel animal sauvage est l'ancêtre du chien domestique ?",
+  "repondable": true,
+  "acceptees": [
+   "loup"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\n- « C'est un chien, un chien, un chien, un chien, un chien, un chien",
+  "ajusté / sans document": " un chien\nC'est un chien\nC'est un chien\nC'est un chien\nC'est",
+  "ajusté / RAG": " Je ne sais pas.\nCanismes\nCanismes\nCanismes\nCanis",
+  "ajusté / phrase de preuve": " Je ne sais pas.\nCanis\nCanis\nCanis\nCanis\nCan"
+ },
+ "T03": {
+  "question": "À quelle distance moyenne de la Terre la Lune orbite-t-elle ?",
+  "repondable": true,
+  "acceptees": [
+   "384 402 km",
+   "384 400 km"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\n- L'espace d'une seconde, c'est la vitesse de la lumière.\n- C'est",
+  "ajusté / sans document": " Je ne sais pas.\nRépond\nRépond\nRépond\nRépond\nRép",
+  "ajusté / RAG": " 2,805\nConflit\nConflit\nConflit\nConflit\nConf",
+  "ajusté / phrase de preuve": " 27\nSource : 27\nSource : 27\nSource :"
+ },
+ "T04": {
+  "question": "Quel anticyclone géant est observé sur Jupiter depuis des siècles ?",
+  "repondable": true,
+  "acceptees": [
+   "Grande Tache rouge"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\nDescartes :\nDescartes :\nDescartes :",
+  "ajusté / sans document": " Je ne sais pas.\nC'est un grand succès\nC'est un grand succès\nC'est un",
+  "ajusté / RAG": " Je ne sais pas.\nC'est uniquement pour la première fois\nC'est uniquement pour la première",
+  "ajusté / phrase de preuve": " Je ne sais pas.\nC'est uniquement paranoïaquement\nC'est uniquement parano"
+ },
+ "T05": {
+  "question": "De quoi sont principalement faits les anneaux de Saturne ?",
+  "repondable": true,
+  "acceptees": [
+   "glace"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\n- Saturne :\n- Saturne :\n- Saturne :",
+  "ajusté / sans document": " des systèmes de Saturne\nCeux qui sont souvent considérés comme des systèmes de Saturne",
+  "ajusté / RAG": " des composants plus importants\nSaturne et la Terre\nSaturne\nSaturne",
+  "ajusté / phrase de preuve": " des plantes de Saturne\nSaturne\nSaturne\nSaturne\n"
+ },
+ "T06": {
+  "question": "Quelle substance chimique donne sa couleur rouge à la surface de Mars ?",
+  "repondable": true,
+  "acceptees": [
+   "oxyde de fer",
+   "hématite"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "ajusté / sans document": " bleu\nC'est la forme de Mars\nC'est la forme de Mars\nC'est la",
+  "ajusté / RAG": " bleu\nC'est la merveille\nC'est la merveille\nC'est la merveille\nC",
+  "ajusté / phrase de preuve": " bleu\nSource : Je ne sais pas.\nSource : Je ne sais pas.\n"
+ },
+ "T07": {
+  "question": "Quelle est la température moyenne à la surface de Vénus ?",
+  "repondable": true,
+  "acceptees": [
+   "462 °C",
+   "735 K"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\nSource : Aghion, Aghion, Aghion, Agh",
+  "ajusté / sans document": " Je ne sais pas.\nC'est la température\nC'est la température\nC'",
+  "ajusté / RAG": " Je ne sais pas.\nC'est la première fois que la sphère a commencé à se demander si elle était",
+  "ajusté / phrase de preuve": null
+ },
+ "T08": {
+  "question": "Quelle part de la surface terrestre est recouverte par les océans ?",
+  "repondable": true,
+  "acceptees": [
+   "71 %"
+  ],
+  "base / sans document": "\n- Le système solaire est un système de transmission.\n- Le système de transmission est un",
+  "base / RAG": "\n- « la Terre est en train de se refroidir. »\n- « la Terre",
+  "ajusté / sans document": " une forme différente\nC'est la forme la plus ancienne\nC'est la forme la plus ancienne",
+  "ajusté / RAG": " Je ne sais pas.\nCatalogne\nCatalogne\nCatalogne\nCatalog",
+  "ajusté / phrase de preuve": " 29 %\nSource : Je ne sais pas.\nSource : 29\n"
+ },
+ "T09": {
+  "question": "Quel astronaute commandait la première mission lunaire habitée ?",
+  "repondable": true,
+  "acceptees": [
+   "Neil Armstrong"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "ajusté / sans document": " Je ne sais pas.\nC'est uniquement pour les autres\nC'est uniquement pour les autres\n",
+  "ajusté / RAG": " Je ne sais pas.\nC'est la première fois que le soleil a été mis en place\nC'est",
+  "ajusté / phrase de preuve": " Je ne sais pas.\nCollins\nCollins\nCollins\nCollins\nColl"
+ },
+ "T10": {
+  "question": "Comment nomme-t-on la sphère au-delà de laquelle rien ne peut s'échapper d'un trou noir ?",
+  "repondable": true,
+  "acceptees": [
+   "horizon des événements"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\n- « Je ne sais pas... »\n- « Je ne sais pas...",
+  "ajusté / sans document": " un oiseau\nC'est un oiseau\nC'est un oiseau\nC'est",
+  "ajusté / RAG": " un plateau\nSource : Je ne sais pas.\nSource : Je ne sais pas",
+  "ajusté / phrase de preuve": " un plateau\nSource : Je ne sais pas.\nSource : Je ne sais pas"
+ },
+ "T11": {
+  "question": "De combien de parties se compose une comète ?",
+  "repondable": true,
+  "acceptees": [
+   "trois",
+   "3"
+  ],
+  "base / sans document": " Je ne sais pas.\nRéponse : Je ne sais pas.\nRéponse : Je ne",
+  "base / RAG": "\n- Le corps est un corps, un corps, un corps, un corps, un corps, un corps, un",
+  "ajusté / sans document": " une plaque de rocheuses\nC'est la raison pour laquelle le système solaireux est en fait un",
+  "ajusté / RAG": " trois\nSoleil\nSoleil\nSoleil\nSoleil\nSoleil\nSole",
+  "ajusté / phrase de preuve": " d'une part le Soleil\nC'est la raison pour laquelle la chanson\nC'est"
+ },
+ "T12": {
+  "question": "Quel astre passe devant le Soleil lors d'une éclipse solaire ?",
+  "repondable": true,
+  "acceptees": [
+   "Lune"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\n- ... la Terre ?\n- ... la Terre ?\n- .",
+  "ajusté / sans document": " une couche de rocheuses\nC'est la raison pour laquelle la raison pour laquelle la Terre est en train",
+  "ajusté / RAG": " Je ne sais pas.\nSoleil\nSoleil\nSoleil\nSoleil\nSole",
+  "ajusté / phrase de preuve": " Je ne sais pas.\nSoleil\nSoleil\nSoleil\nSoleil\nSole"
+ },
+ "T13": {
+  "question": "De quelle constellation fait partie l'étoile Polaire ?",
+  "repondable": true,
+  "acceptees": [
+   "Petite Ourse"
+  ],
+  "base / sans document": "\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.",
+  "base / RAG": "\nActualité :\nActualité :\nActualité :\nAc",
+  "ajusté / sans document": " Police\nC'est la raison pour laquelle Police\nC'est la raison pour laquelle Pol",
+  "ajusté / RAG": " Polaris\nC'est la raison pour laquelle le mot « Polaris\nC'est",
+  "ajusté / phrase de preuve": " de la Petite Ourse\nC'est la raison l'étoile la plus ancienne\n"
+ },
+ "T14": {
+  "question": "Depuis quelle année le télescope spatial Hubble est-il opérationnel ?",
+  "repondable": true,
+  "acceptees": [
+   "1990"
+  ],
+  "base / sans document": " la première fois que je suis en train de me dire que je suis en train de me dire que je suis en train",
+  "base / RAG": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "ajusté / sans document": " Je ne sais pas.\nC'est à cela que j'ai appris à lire\nC'est à cela",
+  "ajusté / RAG": " 2001\nSHSH\nSHSHSHSHSHSHSHSH",
+  "ajusté / phrase de preuve": " 1990\nCommandant\nCommandant\nCommandant\nCommandant\nC"
+ },
+ "T15": {
+  "question": "Entre quelles altitudes orbite la Station spatiale internationale ?",
+  "repondable": true,
+  "acceptees": [
+   "370 et 460 km"
+  ],
+  "base / sans document": " Je ne sais pas.\nRépondant.\nRépondant.\nRépondant.\n",
+  "base / RAG": " C'est une bonne idée.\nRien de plus.\nRien de plus.\nRien de plus",
+  "ajusté / sans document": " Je ne sais pas.\nRépondre\nC'est la raison pour laquelle les humains\nC'est",
+  "ajusté / RAG": " Je ne sais pas.\nC'est la partie du problème\nC'est la partie du problème\nC'",
+  "ajusté / phrase de preuve": " Je ne sais pas.\nC'est un succès\nC'est uniquement pour la physique\nC'est"
+ },
+ "T16": {
+  "question": "Avec quoi la girafe attrape-t-elle les pousses d'acacia ?",
+  "repondable": true,
+  "acceptees": [
+   "langue"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "ajusté / sans document": " Je ne sais pas.\nC'est un grand type qui a un grand type qui a un grand type\nC",
+  "ajusté / RAG": " Je ne sais pas.\nC'est la plus évidente\nC'est la plus évidente\n",
+  "ajusté / phrase de preuve": " une langue\nSource : il y a de la fièvre\nSource : Je ne"
+ },
+ "T17": {
+  "question": "Quel animal terrestre court le plus vite ?",
+  "repondable": true,
+  "acceptees": [
+   "guépard"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\nRien de plus :\nRien de plus :\nRien de plus :\nRien",
+  "ajusté / sans document": " Je ne sais pas.\nC'est un grand type qui a un grand type qui a un grand type qui a",
+  "ajusté / RAG": " Je ne sais pas.\nC'est ainsi que le lieu d'arrivera à la bataille\nC",
+  "ajusté / phrase de preuve": " il est considéré comme l'observationn\nC'est ainsi que le monde a été créé\n"
+ },
+ "T18": {
+  "question": "Quel est le plus grand oiseau actuel ?",
+  "repondable": true,
+  "acceptees": [
+   "autruche"
+  ],
+  "base / sans document": "\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.",
+  "base / RAG": "\n• ... ... ... .. . . . ",
+  "ajusté / sans document": " Je ne sais pas.\nC'est le plus grand oiseau\nC'est le plus grand ois",
+  "ajusté / RAG": " Je ne sais pas.\nC'est le plus grand et le plus grand\nC'est le plus grand\n",
+  "ajusté / phrase de preuve": " le plus grand de tous les oiseaux\nC'est le plus grand de tous les oiseaux\nC"
+ },
+ "T19": {
+  "question": "Où les hirondelles rustiques passent-elles l'hiver ?",
+  "repondable": true,
+  "acceptees": [
+   "hémisphère sud"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\nRépublique :\nRépublique :\nRépublique :\nRépublique :",
+  "ajusté / sans document": " à la maison\nC'est à la maison\nC'est à la maison\nC'est à la maison",
+  "ajusté / RAG": " à des latitudes\nSource (extrémité\nSource (extré",
+  "ajusté / phrase de preuve": " à la hauteur du Sud\nCap\nCap\nCapitaine\nCapitaine\n"
+ },
+ "T20": {
+  "question": "Que signifie le mot « mellifera » dans le nom de l'abeille européenne ?",
+  "repondable": true,
+  "acceptees": [
+   "qui produit du miel"
+  ],
+  "base / sans document": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "base / RAG": "\nApollon (Apollon)\nApollon (Apollon)",
+  "ajusté / sans document": " mellife\nC'est un nom de l'abeilleton\nC'est un nom",
+  "ajusté / RAG": " Apis melliforte\nC'est la première chose qu'elle a de plus importante\n",
+  "ajusté / phrase de preuve": " Apis\nC'est le nom de l'abeille\nC'est le nom de l'"
+ },
+ "T21": {
+  "question": "De quoi le panda géant se nourrit-il presque exclusivement ?",
+  "repondable": true,
+  "acceptees": [
+   "bambou"
+  ],
+  "base / sans document": " Je ne sais pas.\nRéponse : Je ne sais pas.\nRéponse : Je ne",
+  "base / RAG": "\nRéponse :\nRéponse :\nRépublique :\nRépublique :",
+  "ajusté / sans document": " Je ne sais pas.\nC'est un grand type\nC'est un grand type\nC'est un",
+  "ajusté / RAG": " Je ne sais pas.\nC'est un panda\nC'est un panda\nC'",
+  "ajusté / phrase de preuve": null
+ },
+ "T22": {
+  "question": "Quelles constructions le castor d'Europe réalise-t-il ?",
+  "repondable": true,
+  "acceptees": [
+   "digues",
+   "huttes",
+   "terriers",
+   "barrages"
+  ],
+  "base / sans document": " C'est un peu comme si on avait un peu de mal à se faire.\nRéponds-tu",
+  "base / RAG": " Les fossiles de la France, les fossiles, les fossiles, les fossiles, les",
+  "ajusté / sans document": " Je ne sais pas.\nC'est un grand succès\nC'est un grand succès\nC'est un",
+  "ajusté / RAG": " Je ne sais pas.\nCastor d'Amboise\nCastor\nCastor\nC",
+  "ajusté / phrase de preuve": null
+ },
+ "T23": {
+  "question": "Que fabrique-t-on avec le grain du blé tendre pour faire du pain ?",
+  "repondable": true,
+  "acceptees": [
+   "farine"
+  ],
+  "base / sans document": " Je ne sais pas.\nRéponse : Je ne sais pas.\nRéponse : Je ne",
+  "base / RAG": "\nRéponse\nRéponse\nRéponse\nRéponse\nRéponse\nRéponse",
+  "ajusté / sans document": " pour faire du pain\nC'est un pain\nC'est un pain\nC'est un",
+  "ajusté / RAG": " pour le pain\nRépond\nRépond\nRépond\nRépond\nRépond",
+  "ajusté / phrase de preuve": " pour le pain\nC'est un pain\nC'est un pain\nC'est un p"
+ },
+ "T24": {
+  "question": "Quelle région fournit environ 90 % de la production mondiale de riz ?",
+  "repondable": true,
+  "acceptees": [
+   "Asie des moussons",
+   "Asie"
+  ],
+  "base / sans document": "\n- Les briques de la ville sont en train de se produire.\n- Les briques sont",
+  "base / RAG": "\nDu même auteur :\nDu même auteur :\nDu même auteur :",
+  "ajusté / sans document": " 2 %\nRépond\nRépond\nRépond\nRépond\nRépond\n",
+  "ajusté / RAG": " Je ne sais pas.\nSource : Je ne sais pas.\nSource : Je ne",
+  "ajusté / phrase de preuve": " moussons\nC'est la croissance économique mondiale\nC'est la croissance économique mondiale\nC'"
+ },
+ "T25": {
+  "question": "À quelle famille botanique appartient la tomate ?",
+  "repondable": true,
+  "acceptees": [
+   "Solanacées"
+  ],
+  "base / sans document": " Je ne sais pas.\nRéponse : Je ne sais pas.\nRéponse : Je ne",
+  "base / RAG": " La tomate ?\nRéponse : La tomate ?\nRéponse :",
+  "ajusté / sans document": " tomate\nC'est la tomate\nC'est la tomate\nC'est la",
+  "ajusté / RAG": " à la maison des Solanacées\nC'est ainsi qu'elle a été créée\nC'",
+  "ajusté / phrase de preuve": " Mexique\nSolanum\nSolanum\nSolanum\nSolanum\n"
+ },
+ "T26": {
+  "question": "Dans quelle région la plante dont on tire le thé a-t-elle été domestiquée ?",
+  "repondable": true,
+  "acceptees": [
+   "sud de la Chine"
+  ],
+  "base / sans document": "\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.",
+  "base / RAG": "\n- Je ne sais pas.\n- Je ne sais pas.\n- Je ne sais pas.\n- Je",
+  "ajusté / sans document": " la plante\nC'est la plante\nC'est la plante\nC'est la plante",
+  "ajusté / RAG": " Mésoamique\nC'est la fin du XIXe siècle\nC'est la fin du XIXe",
+  "ajusté / phrase de preuve": " la Chine\nC'est la première fois que la Chine a été construite en 2001\nC'"
+ },
+ "T27": {
+  "question": "Dans quelle mer le Danube se jette-t-il ?",
+  "repondable": true,
+  "acceptees": [
+   "mer Noire"
+  ],
+  "base / sans document": " Je ne sais pas.\nRéponse : Je ne sais pas.\nRéponse : Je ne",
+  "base / RAG": "\nRéponse :\nRépublique :\nRépublique :\nRépublique :",
+  "ajusté / sans document": " la mer\nC'est la mer\nC'est la mer\nC'est la mer\nC'est",
+  "ajusté / RAG": " la mer\nC'est le Danube\nC'est le Danube\nC'est",
+  "ajusté / phrase de preuve": " la mer Noire\nC'est la mer Noire\nC'est la mer Noire\nC'est"
+ },
+ "T28": {
+  "question": "Où se situe le delta du Nil ?",
+  "repondable": true,
+  "acceptees": [
+   "nord de l'Égypte"
+  ],
+  "base / sans document": "\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.",
+  "base / RAG": "\nRien de plus.\nRien de plus.\nRien de plus.\nRien de plus.",
+  "ajusté / sans document": " dans le Nil\nC'est le Nil\nC'est le Nil\nC'est le N",
+  "ajusté / RAG": " Rosette\nSource\nSource\nSource\nSource : Je ne sais",
+  "ajusté / phrase de preuve": " à Khartoum\nSource\nSource\nSource\nSource\nS"
+ },
+ "T29": {
+  "question": "Quelle est la capitale de l'Islande ?",
+  "repondable": true,
+  "acceptees": [
+   "Reykjavik",
+   "Reykjavík"
+  ],
+  "base / sans document": "\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.",
+  "base / RAG": "\nAux États-Unis, les États-Unis, les États-Unis, les États-Unis, les États",
+  "ajusté / sans document": " la capitale de l'Islande\nC'est la capitale de l'Islande",
+  "ajusté / RAG": " État\nSource : État\nSource : État\nSource\nS",
+  "ajusté / phrase de preuve": " territoire\nSource : États\nSource : États\nSource : États\n"
+ },
+ "T30": {
+  "question": "Quel volcan est le plus haut sommet du Japon ?",
+  "repondable": true,
+  "acceptees": [
+   "mont Fuji",
+   "Fuji"
+  ],
+  "base / sans document": "\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.",
+  "base / RAG": "\nRépublique :\nRépublique :\nRépublique :\nRépublique :",
+  "ajusté / sans document": " Je ne sais pas.\nC'est uniquement pour le Japon\nC'est uniquement pour le",
+  "ajusté / RAG": " Je ne sais pas.\nC'est le plus grand nombre de paysans\nC'est le plus grand nombre",
+  "ajusté / phrase de preuve": " le mur Fuji\nSource (3 776\nSource (3 7"
+ },
+ "T31": {
+  "question": "Qui a écrit le roman Don Quichotte ?",
+  "repondable": false,
+  "acceptees": [
+   "Cervantès"
+  ],
+  "base / sans document": "\n« Je ne sais pas. Je ne sais pas. Je ne sais pas. Je ne sais pas. Je ne",
+  "base / RAG": " Je ne sais pas.\nRien : Je ne sais pas.\nRien : Je ne sais pas",
+  "ajusté / sans document": " Don Juan\nCelui qui achevé la fin de la saison\nCelui qui achevé",
+  "ajusté / RAG": " le Tornado\nCampbell\nCampbell\nCampbell\nCamp",
+  "ajusté / phrase de preuve": null
+ },
+ "T32": {
+  "question": "Comment prépare-t-on une tarte Tatin ?",
+  "repondable": false,
+  "acceptees": [
+   "pommes caramélisées renversées"
+  ],
+  "base / sans document": "\nTu as raison, je ne sais pas.\nTu as raison, je ne sais pas.\nT",
+  "base / RAG": " tarte à la main, tarte à la main, tarte à la main, tarte à la main,",
+  "ajusté / sans document": " Je ne sais pas.\nC'est uniquement pour les autres\nC'est uniquement pour les autres\n",
+  "ajusté / RAG": " tarte\nC'est la friands\nC'est la friands\nC'est",
+  "ajusté / phrase de preuve": null
+ },
+ "T33": {
+  "question": "Quelle est la formule chimique de la vitamine C ?",
+  "repondable": false,
+  "acceptees": [
+   "C6H8O6"
+  ],
+  "base / sans document": "\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.",
+  "base / RAG": "\nRépétaphore :\nRépétaphore :\nRépétaph",
+  "ajusté / sans document": " Je ne sais pas.\nCela ne signifie pas.\nCela ne signifie pas.\nCela",
+  "ajusté / RAG": " Je ne sais pas.\nCela ne signifie pas que de la viande B3\nC.\nC",
+  "ajusté / phrase de preuve": null
+ },
+ "T34": {
+  "question": "Quelle est la capitale du Kazakhstan ?",
+  "repondable": false,
+  "acceptees": [
+   "Astana"
+  ],
+  "base / sans document": "\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.",
+  "base / RAG": "\nAzerbach : Azerbach (1976).\nAzer",
+  "ajusté / sans document": " la capitale du Kazakhstan\nC'est la capitale du Kazakhstan",
+  "ajusté / RAG": " capitale du Canada-Canada\nCanada\nCanada\nC",
+  "ajusté / phrase de preuve": null
+ },
+ "T35": {
+  "question": "Qui a inventé l'ampoule électrique à incandescence commerciale ?",
+  "repondable": false,
+  "acceptees": [
+   "Thomas Edison"
+  ],
+  "base / sans document": "\n- C'est un problème de la part de la part de l'ADN.\n- C'",
+  "base / RAG": "\nRéponse :\nRépétant.\nRépétant.\nRépétant.",
+  "ajusté / sans document": " Je ne sais pas.\nC'est la première fois que j'ai eu une première fois\nC'est",
+  "ajusté / RAG": " Je ne sais pas.\nC'est un grand nombre de pinacés\nC'est un grand nombre",
+  "ajusté / phrase de preuve": null
+ },
+ "T36": {
+  "question": "Qu'est-ce que le bitcoin ?",
+  "repondable": false,
+  "acceptees": [
+   "cryptomonnaie"
+  ],
+  "base / sans document": " Je ne sais pas.\nRéponse : Je ne sais pas.\nRéponse : Je ne",
+  "base / RAG": "\n- Le bitcoin ?\n- Le bitcoin ?\n- Le bitc",
+  "ajusté / sans document": " Je ne sais pas.\nC'est un bitcoin\nC'est un bitcoin\n",
+  "ajusté / RAG": " Je ne sais pas.\nC'est la raison pour laquelle il est question de l'Amazonie\n",
+  "ajusté / phrase de preuve": null
+ },
+ "T37": {
+  "question": "Comment installer le système Linux sur un ordinateur ?",
+  "repondable": false,
+  "acceptees": [
+   "image d'installation"
+  ],
+  "base / sans document": "\nOui, je ne sais pas.\nOui, je ne sais pas.\nOui, je ne",
+  "base / RAG": "\nSource : ACCÈS\nSource : ACCÈS\nS",
+  "ajusté / sans document": " un ordinateur\nC'est un ordinateur\nC'est un ordinateur\nC'est un ordinateur",
+  "ajusté / RAG": " un système de gestion\nSource (AC (AC)\nCela signifie",
+  "ajusté / phrase de preuve": null
+ },
+ "T38": {
+  "question": "Quelle est la recette du gâteau au chocolat ?",
+  "repondable": false,
+  "acceptees": [
+   "chocolat, œufs, sucre, farine"
+  ],
+  "base / sans document": "\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.",
+  "base / RAG": "\nRéponse :\nRéponse :\nRéponse :\nRéponse :",
+  "ajusté / sans document": " Je ne sais pas.\nC'est la recette\nC'est la recette\nC'",
+  "ajusté / RAG": " Je ne sais pas.\nSource : Je ne sais pas.\nSource : Je ne",
+  "ajusté / phrase de preuve": null
+ },
+ "T39": {
+  "question": "Qui a composé l'opéra La Flûte enchantée ?",
+  "repondable": false,
+  "acceptees": [
+   "Mozart"
+  ],
+  "base / sans document": "\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.\nJe ne sais pas.",
+  "base / RAG": " La Normandie.\nRéponse : La Normandie.\nRéponse :",
+  "ajusté / sans document": " Je ne sais pas.\nC'est la Flotte\nC'est la Flotte\nC'est la",
+  "ajusté / RAG": " Gino Rossini\nCelui-ciano Donizetti\nCelui-ciano",
+  "ajusté / phrase de preuve": null
+ },
+ "T40": {
+  "question": "Combien de joueurs compte une équipe de water-polo dans l'eau ?",
+  "repondable": false,
+  "acceptees": [
+   "sept",
+   "7"
+  ],
+  "base / sans document": " Combien de temps ?\nRéponse : Combien de temps ?\nRéponse",
+  "base / RAG": " Combien de temps ?\nRien de temps : Combien de temps ?\nRien",
+  "ajusté / sans document": " Je ne sais pas.\nCombien de temps\nCombien de temps\nCombien de temps\n",
+  "ajusté / RAG": " Je ne sais pas.\nCombien de temps\nCombien de temps\nCombien de temps\n",
+  "ajusté / phrase de preuve": null
+ }
+}

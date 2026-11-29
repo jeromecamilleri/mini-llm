@@ -1,0 +1,205 @@
+# Sélection pédagogique : 200 titres, pas un échantillon représentatif.
+# Animaux
+Chat
+Chien
+Cheval
+Âne commun
+Zèbre
+Lion
+Tigre
+Léopard
+Guépard
+Jaguar
+Loup gris
+Renard roux
+Ours brun
+Ours blanc
+Panda géant
+Koala
+Kangourou roux
+Éléphant de savane d'Afrique
+Girafe
+Hippopotame commun
+Rhinocéros blanc
+Sanglier
+Cerf élaphe
+Chevreuil
+Lapin de garenne
+Lièvre d'Europe
+Écureuil roux
+Castor d'Europe
+Hérisson commun
+Taupe d'Europe
+Loutre d'Europe
+Phoque commun
+Morse
+Baleine bleue
+Grand dauphin
+Orque
+Cachalot
+Manchot empereur
+Autruche d'Afrique
+Aigle royal
+Faucon pèlerin
+Hirondelle rustique
+Moineau domestique
+Merle noir
+Rouge-gorge familier
+Chouette hulotte
+Canard colvert
+Cygne tuberculé
+Abeille européenne
+Fourmi
+# Plantes et biologie
+Photosynthèse
+Chlorophylle
+Plante
+Arbre
+Feuille
+Racine
+Fleur
+Fruit
+Graine
+Pollen
+Pollinisation
+Germination
+Chêne pédonculé
+Hêtre commun
+Bouleau verruqueux
+Érable sycomore
+Pin sylvestre
+Sapin blanc
+Épicéa commun
+Olivier
+Pommier domestique
+Poirier commun
+Cerise
+Pêcher
+Abricotier
+Amandier
+Noyer commun
+Châtaignier commun
+Noisetier
+Figuier commun
+Vigne
+Blé
+Riz
+Maïs
+Orge commune
+Avoine cultivée
+Seigle
+Tournesol
+Pomme de terre
+Tomate
+Carotte
+Oignon
+Lentille cultivée
+Pois cultivé
+Haricot commun
+Caféier
+Cacaoyer
+Théier
+Bananier
+Palmier dattier
+# Astronomie
+Astronomie
+Univers
+Big Bang
+Galaxie
+Voie lactée
+Galaxie d'Andromède
+Étoile
+Soleil
+Système solaire
+Planète
+Mercure (planète)
+Vénus (planète)
+Terre
+Mars (planète)
+Jupiter (planète)
+Saturne (planète)
+Uranus (planète)
+Neptune (planète)
+Pluton (planète naine)
+Lune
+Satellite naturel
+Astéroïde
+Comète
+Météorite
+Ceinture d'astéroïdes
+Ceinture de Kuiper
+Nuage d'Oort
+Année-lumière
+Unité astronomique
+Gravitation
+Orbite
+Rotation de la Terre
+Éclipse solaire
+Éclipse lunaire
+Phase de la Lune
+Marée
+Constellation
+Grande Ourse
+Orion (constellation)
+Étoile polaire
+Supernova
+Trou noir
+Naine blanche
+Étoile à neutrons
+Nébuleuse
+Télescope
+Hubble (télescope spatial)
+James-Webb (télescope spatial)
+Station spatiale internationale
+Apollo 11
+# Géographie
+Géographie
+Continent
+Océan
+Afrique
+Europe
+Asie
+Amérique du Nord
+Amérique du Sud
+Antarctique
+Océanie
+Océan Atlantique
+Océan Pacifique
+Océan Indien
+Océan Arctique
+Océan Austral
+Mer Méditerranée
+Mer Rouge
+Mer Noire
+Mer du Nord
+Mer Baltique
+France
+Allemagne
+Italie
+Espagne
+Portugal
+Belgique
+Suisse
+Canada
+Brésil
+Japon
+Australie
+Madagascar
+Islande
+Nouvelle-Zélande
+Paris
+Londres
+Rome
+Tokyo
+Mont Everest
+Mont Blanc
+Alpes
+Himalaya
+Cordillère des Andes
+Sahara
+Amazonie
+Nil
+Amazone (fleuve)
+Loire
+Seine
+Danube

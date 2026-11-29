@@ -72,7 +72,7 @@ Attention : changer T change un peu la validation ; comparer aussi les textes g�
 
 ## Journal des résultats
 
-À remplir après chaque lancement : copier la sortie dans `logs/` et noter ici validation, durée et impression sur le texte.
+À remplir après chaque lancement : copier la sortie dans `logs/06_corpus/` et noter ici validation, durée et impression sur le texte.
 
 ## Architecture et réglages du réseau
 
@@ -120,19 +120,19 @@ Chaque expérience écrit ses propres fichiers (réglage `NOM` dans `07_entraine
 
 | Expérience | Checkpoint | CSV de la courbe |
 |---|---|---|
-| 0 référence | `models/checkpoints/livres_meilleur.pt` | `logs/entrainement_livres.csv` |
-| B T = 256 | `models/checkpoints/livres_T256_meilleur.pt` | `logs/entrainement_livres_T256.csv` |
+| 0 référence | `models/checkpoints/livres_meilleur.pt` | `logs/06_corpus/entrainement_livres.csv` |
+| B T = 256 | `models/checkpoints/livres_T256_meilleur.pt` | `logs/06_corpus/entrainement_livres_T256.csv` |
 
-| A d = 384 | `models/checkpoints/livres_A_d384_meilleur.pt` | `logs/entrainement_livres_A_d384.csv` |
-| D texte filtré | `models/checkpoints/livres_D_filtre_meilleur.pt` | `logs/entrainement_livres_D_filtre.csv` |
-| P1 6 blocs | `models/checkpoints/livres_P1_6blocs_meilleur.pt` | `logs/entrainement_livres_P1_6blocs.csv` |
-| P2 d = 384 | `models/checkpoints/livres_P2_d384_meilleur.pt` | `logs/entrainement_livres_P2_d384.csv` |
+| A d = 384 | `models/checkpoints/livres_A_d384_meilleur.pt` | `logs/06_corpus/entrainement_livres_A_d384.csv` |
+| D texte filtré | `models/checkpoints/livres_D_filtre_meilleur.pt` | `logs/06_corpus/entrainement_livres_D_filtre.csv` |
+| P1 6 blocs | `models/checkpoints/livres_P1_6blocs_meilleur.pt` | `logs/06_corpus/entrainement_livres_P1_6blocs.csv` |
+| P2 d = 384 | `models/checkpoints/livres_P2_d384_meilleur.pt` | `logs/06_corpus/entrainement_livres_P2_d384.csv` |
 
 Pour utiliser un modèle : changer `CHECKPOINT` dans `08_generation_corpus.py` ou `10_chat.py` ; pour sa courbe, `CSV` dans `09_courbe_perte.py`.
 
 ### Essai P1 : 6 blocs au lieu de 4, depuis B (11 novembre 2026)
 
-Sortie complète : `logs/entrainement_livres_P1_6blocs_sortie.txt` ; courbe : `logs/entrainement_livres_P1_6blocs.csv`.
+Sortie complète : `logs/06_corpus/entrainement_livres_P1_6blocs_sortie.txt` ; courbe : `logs/06_corpus/entrainement_livres_P1_6blocs.csv`.
 
 **Arrêté volontairement (Ctrl-C) à l'étape 15 500 sur 20 000** : l'écart avec B était stable depuis l'étape 3 500, la conclusion ne changeait plus. Ce n'est donc pas une mesure finale. Réglages : d 256, 4 têtes, 6 blocs, T 256, LR 1e-3 → 1e-4 (le LR n'avait pas fini de décroître : 2,1e-4 à l'arrêt), texte `train`, 7 165 952 paramètres, ~2 min pour 1 000 étapes (≈ 42 min prévues pour 20 000).
 
@@ -148,7 +148,7 @@ Sortie complète : `logs/entrainement_livres_P1_6blocs_sortie.txt` ; courbe : `l
 
 ### Essai P2 : d = 384 au lieu de 256, depuis B (11 novembre 2026)
 
-Sortie complète : `logs/entrainement_livres_P2_d384_sortie.txt` ; courbe : `logs/entrainement_livres_P2_d384.csv`.
+Sortie complète : `logs/06_corpus/entrainement_livres_P2_d384_sortie.txt` ; courbe : `logs/06_corpus/entrainement_livres_P2_d384.csv`.
 
 **Arrêté volontairement (Ctrl-C) à l'étape 5 500 sur 20 000** : non finalisé, aucune valeur finale mesurée. Réglages : d 384, 4 têtes, 4 blocs, T 256, LR 1e-3 → 1e-4, texte `train`, 10 738 944 paramètres, ~2,2 min pour 1 000 étapes (≈ 48 min prévues).
 
@@ -179,11 +179,11 @@ d 384, 6 têtes, **8 blocs**, T 256, LR 6e-4 → 6e-5, texte `train`, 17,8 M par
 | 18 000 | −0,039 |
 | 20 000 | −0,035 |
 
-L'avance s'est maintenue (contrairement à P2) : stable entre −0,03 et −0,04 depuis l'étape 4 000. Gain réel mais petit, au niveau du seuil de bruit retenu (~0,03), pour +25 % de temps. Deux blocs de plus donnent peu : la profondeur seule est un levier faible à ce stade (B vers P1 : −0,07 ; largeur : −0,13). P4 est le meilleur modèle à ce jour sur la mesure rapide ; il reste à le confirmer sur la mesure complète (leçon 15) et sur les textes. Sortie de la reprise archivée : `logs/entrainement_livres_P4_8blocs_sortie.txt` (elle commence à l'étape 2 000, reprise à 1 525 ; la partie 500-1 500 du premier lancement n'y figure pas, elle est dans le CSV). Durée totale de la reprise : 89 min pour 18 475 étapes, soit environ 92 min pour 20 000, comme mesuré.
+L'avance s'est maintenue (contrairement à P2) : stable entre −0,03 et −0,04 depuis l'étape 4 000. Gain réel mais petit, au niveau du seuil de bruit retenu (~0,03), pour +25 % de temps. Deux blocs de plus donnent peu : la profondeur seule est un levier faible à ce stade (B vers P1 : −0,07 ; largeur : −0,13). P4 est le meilleur modèle à ce jour sur la mesure rapide ; il reste à le confirmer sur la mesure complète (leçon 15) et sur les textes. Sortie de la reprise archivée : `logs/06_corpus/entrainement_livres_P4_8blocs_sortie.txt` (elle commence à l'étape 2 000, reprise à 1 525 ; la partie 500-1 500 du premier lancement n'y figure pas, elle est dans le CSV). Durée totale de la reprise : 89 min pour 18 475 étapes, soit environ 92 min pour 20 000, comme mesuré.
 
 ### Leçon 15 : mesure sur toute la validation (11 novembre 2026)
 
-`15_validation_complete.py`, sur CPU, fenêtre glissante, 3 046 367 tokens comptés une fois chacun. Sortie : `logs/validation_complete_sortie.txt`.
+`15_validation_complete.py`, sur CPU, fenêtre glissante, 3 046 367 tokens comptés une fois chacun. Sortie : `logs/06_corpus/validation_complete_sortie.txt`.
 
 | Modèle | Mesure rapide | Complète | Écart | Bits/octet | Durée CPU |
 |---|---|---|---|---|---|
@@ -192,7 +192,7 @@ L'avance s'est maintenue (contrairement à P2) : stable entre −0,03 et −0,04
 | D | 3,1061 | 3,0497 | −0,0563 | 1,343 | 855 s |
 | P4 | 3,0331 | 2,9792 | −0,0539 | 1,312 | 81 s (GPU) |
 
-P4 : sortie dans `logs/validation_complete_P4_sortie.txt`. **P4 − A = −0,0364** sur la mesure complète (−0,035 en rapide) : le gain est confirmé, de même taille. Le GPU a mesuré les 3 M de tokens en 81 s, contre 429 à 904 s sur CPU.
+P4 : sortie dans `logs/06_corpus/validation_complete_P4_sortie.txt`. **P4 − A = −0,0364** sur la mesure complète (−0,035 en rapide) : le gain est confirmé, de même taille. Le GPU a mesuré les 3 M de tokens en 81 s, contre 429 à 904 s sur CPU.
 
 - Le **classement est confirmé** : A < D < B. A − B : −0,166 (rapide −0,159) ; D − A : +0,034 (rapide +0,038).
 - L'écart « rapide − complète » varie de 0,010 entre modèles : petit, il ne change aucun classement mais montre que la mesure rapide a une incertitude de cet ordre.
@@ -201,7 +201,7 @@ P4 : sortie dans `logs/validation_complete_P4_sortie.txt`. **P4 − A = −0,036
 
 ### Théâtre (Claire, TheatreGratuit) : préparation (11 novembre 2026)
 
-**Référence sur les dialogues** (`--validation=theatre_validation`, 277 026 tokens, modèles entraînés sur les livres seuls ; sortie : `logs/validation_dialogues_reference_sortie.txt`) :
+**Référence sur les dialogues** (`--validation=theatre_validation`, 277 026 tokens, modèles entraînés sur les livres seuls ; sortie : `logs/06_corpus/validation_dialogues_reference_sortie.txt`) :
 
 | Modèle | Perte | Bits/octet |
 |---|---|---|
@@ -216,7 +216,7 @@ Leçons 16 et 17. Source `datasets/claire/train.txt` (CC BY-NC-SA, ignoré par g
 
 ### Essai P4 + théâtre : résultat (11 novembre 2026)
 
-Entraîné de zéro, 20 000 étapes, 98 min (P4 : 89 min ; la mesure supplémentaire sur les dialogues et mes tests CPU en parallèle expliquent probablement l'écart, non vérifié). Sortie : `logs/entrainement_livres_P4_theatre_sortie.txt`.
+Entraîné de zéro, 20 000 étapes, 98 min (P4 : 89 min ; la mesure supplémentaire sur les dialogues et mes tests CPU en parallèle expliquent probablement l'écart, non vérifié). Sortie : `logs/06_corpus/entrainement_livres_P4_theatre_sortie.txt`.
 
 | | P4 (livres seuls) | P4 + théâtre | Écart |
 |---|---|---|---|
@@ -229,8 +229,8 @@ Entraîné de zéro, 20 000 étapes, 98 min (P4 : 89 min ; la mesure supplément
 - La référence « 2,8726 » pour P4 n'a pas été mesurée pendant son entraînement : je l'ai calculée sur CPU avec les mêmes fenêtres (graine 123, 40 batchs de 32 × 256) à partir du checkpoint final. Sa mesure complète est 2,8361.
 - Réserve : la validation de dialogues est petite (277 026 tokens, quelques pièces). Elle mesure la prédiction du théâtre inconnu, pas la qualité d'une conversation. Seul le chat (`10_chat.py livres_P4_theatre_meilleur.pt`) tranche.
 - Textes générés (amorce « Il était une fois ») : plus de répliques courtes avec tirets (« - Attendez. - Ouais. »), quelques « Ah çà, mon Dieu ! » à 6 500 (couleur du théâtre ancien), mais toujours des phrases sans fil.
-- **Mesure complète sur les livres** (leçon 15, GPU, 81 s) : **2,9701** (1,308 bit/octet), contre 2,9792 pour P4 : −0,009, même écart que la mesure rapide, donc le théâtre ne dégrade pas les romans. Sortie : `logs/validation_complete_P4_theatre_sortie.txt`.
-- **Mesure complète sur les dialogues** (`--validation=theatre_validation`, GPU) : P4 2,8361 (1,415 bit/octet) → P4 + théâtre **2,6913** (1,343 bit/octet), soit **−0,145** (perplexité 17,0 → 14,8, −0,072 bit/octet). Même écart que la mesure rapide (−0,146), six fois P4 − A (−0,024). Sortie : `logs/validation_dialogues_P4_theatre_sortie.txt`.
+- **Mesure complète sur les livres** (leçon 15, GPU, 81 s) : **2,9701** (1,308 bit/octet), contre 2,9792 pour P4 : −0,009, même écart que la mesure rapide, donc le théâtre ne dégrade pas les romans. Sortie : `logs/06_corpus/validation_complete_P4_theatre_sortie.txt`.
+- **Mesure complète sur les dialogues** (`--validation=theatre_validation`, GPU) : P4 2,8361 (1,415 bit/octet) → P4 + théâtre **2,6913** (1,343 bit/octet), soit **−0,145** (perplexité 17,0 → 14,8, −0,072 bit/octet). Même écart que la mesure rapide (−0,146), six fois P4 − A (−0,024). Sortie : `logs/06_corpus/validation_dialogues_P4_theatre_sortie.txt`.
 - **Chat à la main** (`10_chat.py livres_P4_theatre_meilleur.pt`, test de Jérôme, 7 échanges) : réponses courtes sous forme de répliques (« - ... oui », « - ... quelle journée de travail »), un peu mieux que P4 sur les demandes brèves, mais **toujours peu de sens** : pas de lien net avec la question. Tics du théâtre : points de suspension « ... » en début de réplique, vouvoiement, tournures de scène (« je ne suis pas votre fils », « je ne peux pas vous laisser passer »). Sur l'entrée « je vous trouve beau », la réponse est « - . ». Ce test n'est pas systématique : mêmes messages non redonnés à P4.
 
 ### Essai P4 + théâtre : préparé (11 novembre 2026)
@@ -243,7 +243,7 @@ Mêmes réglages que P4 (d 384, 6 têtes, 8 blocs, T 256, LR 6e-4 → 6e-5, 20 0
 
 ### Expérience B : T = 256, batch 32 (11 novembre 2026)
 
-Sortie complète : `logs/entrainement_livres_T256_sortie.txt` ; courbe : `logs/entrainement_livres_T256.csv`.
+Sortie complète : `logs/06_corpus/entrainement_livres_T256_sortie.txt` ; courbe : `logs/06_corpus/entrainement_livres_T256.csv`.
 
 | Mesure | Référence (T = 128) | B (T = 256) |
 |---|---|---|
@@ -271,12 +271,12 @@ Sortie complète : `logs/entrainement_livres_T256_sortie.txt` ; courbe : `logs/e
 - **Réglage prêt** (11 novembre 2026) : `DONNEES_TRAIN = "train_v2"`, `NOM = "livres_D_filtre"` ; tout le reste identique à A (d 384, 6 blocs, 6 têtes, T 256, batch 32, 20 000 étapes, LR 6e-4 → 6e-5, graine 0). Base retenue : A.
 - **Une seule variable change** : les données d'entraînement (66 216 164 → 64 301 023 tokens, 1,93 % des caractères retirés). BPE et validation (3 046 367 tokens) inchangés : un gain prouve un meilleur apprentissage, pas un test plus facile. D voit un peu moins de tokens, donc un peu plus de passages (environ 2,55).
 - **Ce qui est retiré** : code web (`@font-face`, CSS), mentions d'édition et ISBN, codes isolés, lignes presque sans lettres, alphabets rares (136 caractères gardés sur 611).
-- **À comparer** : validation de A = 3,068 (perplexité 21), train 2,842, écart 0,226, durée 74 min. Commande : `.venv/bin/python src/06_corpus/scripts/07_entrainement_corpus.py`. Fichiers : `models/checkpoints/livres_D_filtre_{meilleur,dernier}.pt`, `logs/entrainement_livres_D_filtre.csv`.
+- **À comparer** : validation de A = 3,068 (perplexité 21), train 2,842, écart 0,226, durée 74 min. Commande : `.venv/bin/python src/06_corpus/scripts/07_entrainement_corpus.py`. Fichiers : `models/checkpoints/livres_D_filtre_{meilleur,dernier}.pt`, `logs/06_corpus/entrainement_livres_D_filtre.csv`.
 - Attente honnête : le bruit est faible (moins de 2 %), le gain sera petit ; l'effet visible devrait être l'absence de faux CSS et de faux ISBN dans les textes.
 
 ### Expérience D : résultats (11 novembre 2026)
 
-Sortie complète : `logs/entrainement_livres_D_filtre_sortie.txt` ; courbe : `logs/entrainement_livres_D_filtre.csv` (s'arrête à l'étape 19 500 : une manipulation git a détourné le fichier, la fin a été récupérée depuis le processus ; la ligne 20 000 figure dans la sortie).
+Sortie complète : `logs/06_corpus/entrainement_livres_D_filtre_sortie.txt` ; courbe : `logs/06_corpus/entrainement_livres_D_filtre.csv` (s'arrête à l'étape 19 500 : une manipulation git a détourné le fichier, la fin a été récupérée depuis le processus ; la ligne 20 000 figure dans la sortie).
 
 | Mesure | A (`train`) | D (`train_v2`) |
 |---|---|---|
@@ -298,11 +298,11 @@ Sortie complète : `logs/entrainement_livres_D_filtre_sortie.txt` ; courbe : `lo
 - Conclusion : le filtrage ne donne **pas de gain mesurable** (écart de −0,002, dans le bruit de mesure de 800 fenêtres). Il retire du bruit sans changer la qualité du français. Le train de D est plus haut que celui de A (2,871 contre 2,842) : le code web et les ISBN retirés étaient faciles à prédire.
 - Leçon de méthode : un changement sur les données d'entraînement doit s'évaluer sur une validation qui subit **le même changement**, sinon la comparaison est biaisée. La validation de référence (non filtrée) reste utile pour comparer à 0, B et A.
 - Base retenue pour la suite : **A** (D n'apporte rien et demande une validation de plus).
-- Sorties de la leçon 14 : `logs/validation_filtree_sortie.txt`.
+- Sorties de la leçon 14 : `logs/06_corpus/validation_filtree_sortie.txt`.
 
 ### Expérience A : d = 384, 6 blocs, 6 têtes, T = 256 (11 novembre 2026)
 
-Sortie : `logs/entrainement_livres_A_d384_sortie.txt` ; courbe : `logs/entrainement_livres_A_d384.csv` ; fichiers `livres_A_d384_*`.
+Sortie : `logs/06_corpus/entrainement_livres_A_d384_sortie.txt` ; courbe : `logs/06_corpus/entrainement_livres_A_d384.csv` ; fichiers `livres_A_d384_*`.
 
 | Mesure | Référence | B | A |
 |---|---|---|---|

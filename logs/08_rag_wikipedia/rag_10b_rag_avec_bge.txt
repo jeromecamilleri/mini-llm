@@ -1,0 +1,30 @@
+ÉTAPE 1 — questions, recherche bge et contextes
+  Questions comparables : 88 (attendu : 88).
+
+ÉTAPE 2 — llama3.2:3b : générer avec le contexte bge
+  20/88
+  40/88
+  60/88
+  80/88
+  Sorties : logs/08_rag_wikipedia/rag_10b_sorties_llama3.2_3b.json
+
+ÉTAPE 2 — qwen3:8b : générer avec le contexte bge
+  20/88
+  40/88
+  60/88
+  80/88
+  Sorties : logs/08_rag_wikipedia/rag_10b_sorties_qwen3_8b.json
+
+ÉTAPE 3 — résultats (mesure principale : première ligne)
+  Réponse présente dans la source bge : 80/88 (BM25 : voir leçon 10, 75/88)
+
+  llama3.2:3b
+          1re ligne : BM25 66/88 -> bge 72/88 (72%-88%) ; 13 gagnées, 7 perdues, p = 0.263
+   toute la réponse : BM25 66/88 -> bge 72/88 (72%-88%) ; 13 gagnées, 7 perdues, p = 0.263
+
+  qwen3:8b
+          1re ligne : BM25 72/88 -> bge 76/88 (78%-92%) ; 7 gagnées, 3 perdues, p = 0.344
+   toute la réponse : BM25 72/88 -> bge 76/88 (78%-92%) ; 7 gagnées, 3 perdues, p = 0.344
+
+ÉTAPE 4 — voir les règles d'interprétation du docstring ; relire les sorties à la main.
+  Le test fermé n'a pas été utilisé.

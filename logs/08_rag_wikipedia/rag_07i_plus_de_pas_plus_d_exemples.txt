@@ -1,0 +1,10 @@
+ÉTAPE 1 — réussites sur 88 questions
+       C plus de pas, phrase de preuve : référence 16/88 -> essai 18/88 (5 gagnées, 3 perdues, p = 0.727)
+       C plus de pas,              RAG : référence 6/88 -> essai 8/88 (2 gagnées, 0 perdues, p = 0.500)
+   D plus d'exemples, phrase de preuve : référence 6/88 -> essai 12/88 (7 gagnées, 1 perdues, p = 0.070)
+   D plus d'exemples,              RAG : référence 6/88 -> essai 7/88 (2 gagnées, 1 perdues, p = 1.000)
+
+ÉTAPE 2 — décision
+  C : ambigu (18/88 contre 16)
+  D : plus d'exemples aident (12/88 contre 6)
+  (oubli : lire rag_07b_fine_tuning_mixte_n5000_e6.txt et rag_07b_fine_tuning_v2_n7999_e1.128.txt)

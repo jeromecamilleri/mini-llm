@@ -1,0 +1,45 @@
+ÉTAPE 1 — questions et contextes (identiques à la leçon 06)
+  Questions comparables : 88/93 (attendu : 88).
+  Référence GPT ajusté (RAG, 24 tokens) : 6/88.
+
+ÉTAPE 2 — llama3.2:3b : générer (88 questions × 3 situations)
+  20/88
+  40/88
+  60/88
+  80/88
+  Sorties complètes : logs/08_rag_wikipedia/rag_10_sorties_llama3.2_3b.json
+
+  llama3.2:3b —                1re ligne (principale)   toute la réponse  « ne sais pas »   réponse dans la source
+                 sans document  14/88 (10%-25%)           14/88            2                    0
+              phrase de preuve  74/88 (75%-90%)           74/88            0                   88
+                           RAG  66/88 (65%-83%)           66/88            0                   75
+
+ÉTAPE 2 — qwen3:8b : générer (88 questions × 3 situations)
+  20/88
+  40/88
+  60/88
+  80/88
+  Sorties complètes : logs/08_rag_wikipedia/rag_10_sorties_qwen3_8b.json
+
+  qwen3:8b —                1re ligne (principale)   toute la réponse  « ne sais pas »   réponse dans la source
+                 sans document  28/88 (23%-42%)           28/88            0                    0
+              phrase de preuve  84/88 (89%-98%)           84/88            0                   88
+                           RAG  72/88 (72%-88%)           72/88            0                   75
+
+ÉTAPE 3 — tests des signes (mesure principale : première ligne)
+
+  llama3.2:3b
+  RAG vs GPT ajusté + RAG (réf. 24 tokens, indulgente) : 60 gagnées, 0 perdues, p = 0.000
+  RAG (toute la réponse) vs GPT ajusté + RAG : 60 gagnées, 0 perdues, p = 0.000
+  sans document -> RAG : 56 gagnées, 4 perdues, p = 0.000
+  RAG -> phrase de preuve : 18 gagnées, 10 perdues, p = 0.185
+
+  qwen3:8b
+  RAG vs GPT ajusté + RAG (réf. 24 tokens, indulgente) : 66 gagnées, 0 perdues, p = 0.000
+  RAG (toute la réponse) vs GPT ajusté + RAG : 66 gagnées, 0 perdues, p = 0.000
+  sans document -> RAG : 49 gagnées, 5 perdues, p = 0.000
+  RAG -> phrase de preuve : 12 gagnées, 0 perdues, p = 0.000
+
+ÉTAPE 4 — ce qu'on en déduit
+  Voir les règles d'interprétation du docstring ; lire aussi les sorties complètes (relecture à la main).
+  Le test fermé n'a pas été utilisé.

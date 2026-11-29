@@ -40,7 +40,7 @@ Dans les 5,55 millions de paramètres, 2,36 millions sont dans les embeddings (4
 
 `N_ETAPES = 20 000` (environ 1,2 passage sur le corpus), `TAILLE_BATCH = 32`, `LR_MAX = 1e-3`, mesure tous les 500 pas. `MAX_MINUTES` fixe un budget de temps ; Ctrl-C arrête proprement ; `REPRENDRE = True` repart du dernier état.
 
-Fichiers : `models/checkpoints/livres_meilleur.pt`, `livres_dernier.pt`, et `logs/entrainement_livres.csv`.
+Fichiers : `models/checkpoints/livres_meilleur.pt`, `livres_dernier.pt`, et `logs/06_corpus/entrainement_livres.csv`.
 
 ## À observer quand tu lances le script
 

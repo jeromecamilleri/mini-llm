@@ -3,7 +3,7 @@
 Script : [`../scripts/07_evaluation_B.py`](../scripts/07_evaluation_B.py)
 Outil : [`env_sans_oracle.py`](../tools/env_sans_oracle.py)
 Spécification : [`src/07_sudoku_rl/specifications/environnement_B.md`](../specifications/environnement_B.md)
-Sorties archivées : `logs/sudoku_reference_B_sortie.txt`, `logs/sudoku_reference_B_par_grille.csv`
+Sorties archivées : `logs/07_sudoku_rl/sudoku_reference_B_sortie.txt`, `logs/07_sudoku_rl/sudoku_reference_B_par_grille.csv`
 
 ## L'essentiel en 30 secondes
 
