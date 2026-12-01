@@ -1,9 +1,14 @@
 # Gestion dynamique des capacités — étude et prototype (EXPÉRIMENTAL, non intégré)
 
 Statut : prototype isolé, rien n'est branché sur l'agent ; 06.5, 06.6 et les outils Linux sont inchangés.
-T1/R0 mesuré (168 appels, `resultats_T1.md`) ; relu sans nouvel appel dans `reanalyse_T1.md`. Préparation de T2a
-(non lancée) : `conception_T2.md`, `triage_t2a.py` (brouillon), jeu de validation gelé `jeu_validation_V1.md`,
-`grille_fiches.md`. Aucun appel à Qwen depuis T1. Aucun commit.
+T1/R0 mesuré (168 appels, `resultats_T1.md`) ; relu sans nouvel appel dans `reanalyse_T1.md`. Essais fonctionnels de
+30 appels exécutés : T2a-v1 (`logs/10_diag_linux/capacites_triage_T2a_essai.jsonl`) et T2a-v2
+(`capacites_triage_T2a_v2_essai.jsonl`) ; notations : `notation_fiches_T2a_v1.md`, `notation_fiches_T2a_v2.md`. T2b :
+conception documentée et relue (revue n°8), consigne figée (empreinte dans `conception_T2.md` §12), essai de 30 appels
+exécuté : « réfutée (effet sur le verdict : C1) », bilan en §13 ; T2a-v2 reste la référence ; piste suivante en §14 (non
+lancée, sans nouvel appel). V1 (92 formulations,
+`jeu_validation_V1.md`) : jamais lancé, pas de feu vert. Grille humaine : `grille_fiches.md` (v1.1). Dernier appel à
+Qwen : essai T2a-v2. Résultats historiques et empreintes des consignes testées inchangés.
 Lancer les tests (sans modèle) : `.venv/bin/python src/10_diag_linux/capacites_experimental/capacites_tests.py`
 
 | Fichier | Rôle |
@@ -140,11 +145,11 @@ Les statuts décrivent l'état réel. **« Planifié » ou « à concevoir » ne
 | # | Étape | Statut |
 |---|---|---|
 | 1 | Finalisation de l'évaluation T1 et analyse des résultats (`resultats_T1.md`, `reanalyse_T1.md`) | **Terminé** (T1/R0 mesuré, résultats validés comme référence, relecture sans nouvel appel) |
-| 2 | Conception et évaluation de T2 (T2a : `conception_T2.md`, jeu `jeu_validation_V1.md`) | **En cours** pour la conception ; **évaluation en attente d'autorisation** (revue indépendante puis accord avant tout appel à Qwen) |
+| 2 | Conception et évaluation de T2 (`conception_T2.md`, jeu `jeu_validation_V1.md`) | **En cours** : essais T2a-v1 et v2 faits ; T2b en conception (revue n°8 faite, seuils et consigne non figés) ; **V1 en attente d'autorisation** (aucun appel sans accord) |
 | 3 | Validation du catalogue enrichi R1 (`chercher_fichiers` admis) | **En attente d'autorisation** (relecture humaine préalable de `chercher_fichiers.py`) |
 | 4 | Reprise et validation de l'intégration avec l'agent 06.5 | **Planifié** (suit les étapes 2 et 3 ; 06.5 et 06.6 restent inchangés d'ici là) |
-| 5 | Validation du cycle complet : proposition, implémentation, tests, revue de sécurité, admission humaine | **Planifié** |
-| 6 | Conception et implémentation de la mémoire persistante des capacités autorisées | **À concevoir** (non développée) |
+| 5 | Validation du cycle complet : proposition, implémentation, tests, revue de sécurité, admission humaine | **Planifié** ; chemin minimal proposé dans `scenario_acquisition_minimal.md` (non implémenté) ; bilan humain du détecteur : `detecteur_mesure_horsligne.md` §5 |
+| 6 | Conception et implémentation de la mémoire persistante des capacités autorisées | **Implémentée en `--simule`** : `registre_persistant.py`, `valider_dossier.py`, `demo_acquisition.py`, 26 tests (`registre_persistant_tests.py`). `--reel` exécuté une fois (`demo_acquisition_reel.py`, `fabriques.py`, 15 tests) : persistance et rechargement démontrés, mais fiches Qwen refusées 3/3 par Python et **aucun appel d'outil par 06.5 lors de la reprise** (réponse inventée) ; réutilisation NON démontrée par 06.5. **Second essai avec exécution directe par Python après triage : réutilisation démontrée une fois** (23 tests), voir `premiere_acquisition_reelle.md`. Revue de sécurité SIMULÉE en `--simule` ; `chercher_fichiers.py` NON validée ; corrections différées dans `chercher_fichiers_revue_a_appliquer.md` |
 | 7 | Tests multi-sessions, notamment après redémarrage de l'agent | **Planifié** (dépend de l'étape 6) |
 
 ### Étape 6 — mémoire persistante des capacités autorisées (à concevoir, non développée)

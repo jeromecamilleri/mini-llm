@@ -48,3 +48,13 @@ Each `src/NN_*/` folder keeps its code and documentation together:
 - Never modify source datasets in `datasets/originals`; extraction/cleaning must write new files.
 - For experiments, change only one variable at a time (corpus, architecture, or hyperparameters).
 - Keep GTX 1070 memory limits in mind (small models, modest batch sizes).
+
+## Independent review by Claude Opus 5.5
+
+Applies to: designing or changing an experimental protocol; hypotheses, metrics, decision criteria and statistical analyses; an experiment that may lead to an important conclusion for the project; a structuring architectural decision. Not required for small fixes, simple documentation tasks, or technical changes with no experimental stake.
+
+- Organize an independent review by an agent running **Claude Opus 5.5** with the **rubber-duck** role: call the `task` tool with `agent_type: "rubber-duck"` and `model: "claude-opus-5.5"` set explicitly.
+- The reviewer examines: biases and confounders; validity of hypotheses and measures; sample size and statistical limits; decision criteria and whether they were defined beforehand; risks of overreaching conclusions; forgotten controls and edge cases.
+- Give the reviewer the complete protocol and the useful context. Wait for its report before treating the protocol as validated (and before launching the measurement it covers).
+- Integrate or explicitly discuss each objection; present to the user any disagreements and the corrections made.
+- Never claim a review took place unless the agent actually ran. If the model or agent is unavailable, tell the user and wait for their approval instead of silently substituting another reviewer.

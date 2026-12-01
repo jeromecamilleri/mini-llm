@@ -22,7 +22,7 @@ La suite est [`08_rag_wikipedia`](src/08_rag_wikipedia/README.md) : apporter des
 | [`06_corpus`](src/06_corpus/README.md) | 17 leçons : 346 livres, préparation, entraînement et expériences, puis théâtre ; texte plausible, mais pas d'assistant fiable | [Bilan](src/06_corpus/bilan.md) |
 | [`07_sudoku_rl`](src/07_sudoku_rl/README.md) | Environnements, réseau et évaluations A/B réalisés ; progrès avec oracle, autonomie presque nulle, essais arrêtés | [Conclusion](src/07_sudoku_rl/conclusion.md) |
 | [`08_rag_wikipedia`](src/08_rag_wikipedia/README.md) | Leçons 01–11 réalisées : 196 articles, 28 377 passages, BM25 puis bge-m3, fine-tuning, test fermé, modèles ouverts ; le goulot passe de la lecture à la recherche | [Bilan](src/08_rag_wikipedia/bilan.md) |
-| [`09_agents`](src/09_agents/README.md) | Leçon 01 réalisée : boucle d'agent et harnais faits à la main, deux outils, quatre questions ; la suite n'est pas commencée | [Fiche 01](src/09_agents/fiches/01_boucle_minimale.md) |
+| [`09_agents`](src/09_agents/README.md) | Leçons 00 à 06 réalisées (boucle, outils, contrôles, planification, mémoire, vérification des réponses) ; 07 à 09 non commencées | [Fiche 06](src/09_agents/fiches/06_verification.md) |
 
 **Implémenté ne signifie pas objectif atteint.** Les bilans distinguent les mécanismes construits, les observations consignées et leurs limites. Les prolongements proposés ne sont pas des travaux engagés ; les chiffres viennent des fiches et suivis, pas de nouvelles mesures.
 
