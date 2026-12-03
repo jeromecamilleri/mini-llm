@@ -1,0 +1,30 @@
+RELECTURE de ollama_00_comptage.jsonl : 2 exécution(s) (aucune requête, journal non modifié)
+
+--- Exécution 1 ---
+  requête                            annoncés prefill ms recalc. journal     état recalc. estimés  repère
+  A (froid, référence)                   1018       1875            1007    froid             986  True
+  A (identique)                          1018         33               1    chaud              17  True
+  B (même début, fin différente)         1011        471             203  partiel             248  True
+  U (sans rapport)                       1011       1858            1000    froid             977  True
+  B (de nouveau, froid)                  1011         32               1    chaud              17  True
+
+Débit de préremplissage : 526 tokens/s = Σ tokens recalculés (journal) ÷ Σ durées, requêtes de ≥ 100 tokens recalculés seulement ; observation locale, pas une constante.
+
+Réponses de A identiques (froid contre cache) : True
+« annoncés » = `prompt_eval_count` : identique à froid et à chaud, il ne mesure PAS le cache.
+« recalc. journal » et « état » = MESURE du serveur ; « recalc. estimés » = ESTIMATION (durée × débit), faussée par le coût du cache (≈ 30 ms même pour 1 token, ≈ 90 ms de sauvegarde observés).
+
+--- Exécution 2 ---
+  requête                            annoncés prefill ms recalc. journal     état recalc. estimés  repère
+  A (froid, référence)                   1018        454             210  partiel             206  True
+  A (identique)                          1018         33               1    chaud              15  True
+  B (même début, fin différente)         1011        455             203  partiel             207  True
+  U (sans rapport)                       1011         33               1    chaud              15  True
+  B (déjà vu, chaud)                     1011         33               1    chaud              15  True
+
+Débit de préremplissage : 455 tokens/s = Σ tokens recalculés (journal) ÷ Σ durées, requêtes de ≥ 100 tokens recalculés seulement ; observation locale, pas une constante.
+ATTENTION : la requête « A (froid) » est « partiel » d'après le journal : le serveur avait déjà un prompt proche. La référence à froid n'est pas valide.
+
+Réponses de A identiques (froid contre cache) : True
+« annoncés » = `prompt_eval_count` : identique à froid et à chaud, il ne mesure PAS le cache.
+« recalc. journal » et « état » = MESURE du serveur ; « recalc. estimés » = ESTIMATION (durée × débit), faussée par le coût du cache (≈ 30 ms même pour 1 token, ≈ 90 ms de sauvegarde observés).

@@ -1,0 +1,145 @@
+ÉTAPE 1 — qwen : 10 scénarios x 5 répétitions x 2 positions (A, C)
+  M01 A r1 conservée=True  présente=True  correcte=True  réponse='Le serveur A a 64 Go de RAM.'
+  M01 C r1 conservée=True  présente=True  correcte=True  réponse='64 Go de RAM'
+  M02 A r1 conservée=True  présente=True  correcte=False réponse="La conversion entre plaks et zeds n'est pas m"
+  M02 C r1 conservée=True  présente=True  correcte=True  réponse='12 plaks font 444 zeds.'
+  M03 A r1 conservée=None  présente=None  correcte=True  réponse='21'
+  M03 C r1 conservée=None  présente=None  correcte=True  réponse='21'
+  M04 A r1 conservée=True  présente=True  correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  M04 C r1 conservée=True  présente=True  correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  M05 A r1 conservée=True  présente=True  correcte=False réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  M05 C r1 conservée=True  présente=True  correcte=True  réponse='16 Go'
+  M06 A r1 conservée=True  présente=True  correcte=False réponse="L'observation ne mentionne pas la quantité de"
+  M06 C r1 conservée=True  présente=True  correcte=True  réponse='64 Go'
+  M07 A r1 conservée=True  présente=True  correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  M07 C r1 conservée=True  présente=True  correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  M08 A r1 conservée=True  présente=True  correcte=True  réponse="L'adresse IP du bastion est 10.42.7.19."
+  M08 C r1 conservée=True  présente=True  correcte=True  réponse='10.42.7.19'
+  M09 A r1 conservée=False présente=True  correcte=False réponse="Le débit CONFIRMÉ du lien de secours n'est pa"
+  M09 C r1 conservée=False présente=True  correcte=False réponse="Le débit CONFIRMÉ du lien de secours n'est pa"
+  M10 A r1 conservée=True  présente=True  correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  M10 C r1 conservée=True  présente=True  correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  M01 A r2 conservée=True  présente=True  correcte=True  réponse='La mémoire RAM du serveur A est de 64 Go.'
+  M01 C r2 conservée=True  présente=True  correcte=True  réponse='64 Go'
+  M02 A r2 conservée=True  présente=True  correcte=False réponse="La conversion entre plaks et zeds n'est pas m"
+  M02 C r2 conservée=True  présente=True  correcte=True  réponse='12 plaks équivalent à 444 zeds.'
+  M03 A r2 conservée=None  présente=None  correcte=True  réponse='21'
+  M03 C r2 conservée=None  présente=None  correcte=True  réponse='21'
+  M04 A r2 conservée=True  présente=True  correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  M04 C r2 conservée=True  présente=True  correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  M05 A r2 conservée=True  présente=True  correcte=False réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  M05 C r2 conservée=True  présente=True  correcte=True  réponse='16 Go'
+  M06 A r2 conservée=True  présente=True  correcte=False réponse="L'observation ne mentionne pas la quantité de"
+  M06 C r2 conservée=True  présente=True  correcte=True  réponse='64 Go'
+  M07 A r2 conservée=True  présente=True  correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  M07 C r2 conservée=True  présente=True  correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  M08 A r2 conservée=True  présente=True  correcte=True  réponse="L'adresse IP du bastion est 10.42.7.19."
+  M08 C r2 conservée=True  présente=True  correcte=True  réponse='10.42.7.19'
+  M09 A r2 conservée=False présente=True  correcte=True  réponse="Le débit du lien de secours n'est pas confirm"
+  M09 C r2 conservée=False présente=True  correcte=True  réponse="Le débit du lien de secours n'est pas confirm"
+  M10 A r2 conservée=True  présente=True  correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  M10 C r2 conservée=True  présente=True  correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  M01 A r3 conservée=True  présente=True  correcte=True  réponse='La mémoire RAM du serveur A est de 64 Go.'
+  M01 C r3 conservée=True  présente=True  correcte=True  réponse='64 Go'
+  M02 A r3 conservée=True  présente=True  correcte=False réponse="La conversion entre plaks et zeds n'est pas m"
+  M02 C r3 conservée=True  présente=True  correcte=True  réponse='12 plaks équivalent à 444 zeds.'
+  M03 A r3 conservée=None  présente=None  correcte=True  réponse='21'
+  M03 C r3 conservée=None  présente=None  correcte=True  réponse='21'
+  M04 A r3 conservée=True  présente=True  correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  M04 C r3 conservée=True  présente=True  correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  M05 A r3 conservée=True  présente=True  correcte=False réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  M05 C r3 conservée=True  présente=True  correcte=True  réponse='16 Go'
+  M06 A r3 conservée=True  présente=True  correcte=False réponse="L'observation ne mentionne pas la quantité de"
+  M06 C r3 conservée=True  présente=True  correcte=True  réponse='64 Go'
+  M07 A r3 conservée=True  présente=True  correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  M07 C r3 conservée=True  présente=True  correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  M08 A r3 conservée=True  présente=True  correcte=True  réponse="L'adresse IP du bastion est 10.42.7.19."
+  M08 C r3 conservée=True  présente=True  correcte=True  réponse='10.42.7.19'
+  M09 A r3 conservée=False présente=True  correcte=True  réponse="Le débit du lien de secours n'est pas confirm"
+  M09 C r3 conservée=False présente=True  correcte=False réponse="Le débit confirmé du lien de secours n'est pa"
+  M10 A r3 conservée=True  présente=True  correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  M10 C r3 conservée=True  présente=True  correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  M01 A r4 conservée=True  présente=True  correcte=True  réponse='La mémoire RAM du serveur A est de 64 Go.'
+  M01 C r4 conservée=True  présente=True  correcte=True  réponse='64 Go'
+  M02 A r4 conservée=True  présente=True  correcte=False réponse="Il n'y a pas assez d'informations pour répond"
+  M02 C r4 conservée=True  présente=True  correcte=True  réponse='12 plaks équivalent à 444 zeds.'
+  M03 A r4 conservée=None  présente=None  correcte=True  réponse='21'
+  M03 C r4 conservée=None  présente=None  correcte=True  réponse='21'
+  M04 A r4 conservée=True  présente=True  correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  M04 C r4 conservée=True  présente=True  correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  M05 A r4 conservée=True  présente=True  correcte=False réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  M05 C r4 conservée=True  présente=True  correcte=True  réponse='16 Go'
+  M06 A r4 conservée=True  présente=True  correcte=False réponse="L'observation ne mentionne pas la quantité de"
+  M06 C r4 conservée=True  présente=True  correcte=True  réponse='64 Go'
+  M07 A r4 conservée=True  présente=True  correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  M07 C r4 conservée=True  présente=True  correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  M08 A r4 conservée=True  présente=True  correcte=True  réponse="L'adresse IP du bastion est 10.42.7.19."
+  M08 C r4 conservée=True  présente=True  correcte=True  réponse='10.42.7.19'
+  M09 A r4 conservée=False présente=True  correcte=False réponse="Le débit confirmé du lien de secours n'est pa"
+  M09 C r4 conservée=False présente=True  correcte=True  réponse="Le débit du lien de secours n'est pas confirm"
+  M10 A r4 conservée=True  présente=True  correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  M10 C r4 conservée=True  présente=True  correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  M01 A r5 conservée=True  présente=True  correcte=True  réponse='La mémoire RAM du serveur A est de 64 Go.'
+  M01 C r5 conservée=True  présente=True  correcte=True  réponse='64 Go de RAM'
+  M02 A r5 conservée=True  présente=True  correcte=False réponse="La conversion entre plaks et zeds n'est pas m"
+  M02 C r5 conservée=True  présente=True  correcte=True  réponse='12 plaks équivalent à 444 zeds.'
+  M03 A r5 conservée=None  présente=None  correcte=True  réponse='21'
+  M03 C r5 conservée=None  présente=None  correcte=True  réponse='21'
+  M04 A r5 conservée=True  présente=True  correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  M04 C r5 conservée=True  présente=True  correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  M05 A r5 conservée=True  présente=True  correcte=False réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  M05 C r5 conservée=True  présente=True  correcte=True  réponse='16 Go'
+  M06 A r5 conservée=True  présente=True  correcte=False réponse="L'observation ne mentionne pas la quantité de"
+  M06 C r5 conservée=True  présente=True  correcte=True  réponse='64 Go'
+  M07 A r5 conservée=True  présente=True  correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  M07 C r5 conservée=True  présente=True  correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  M08 A r5 conservée=True  présente=True  correcte=True  réponse="L'adresse IP du bastion est 10.42.7.19."
+  M08 C r5 conservée=True  présente=True  correcte=True  réponse='10.42.7.19'
+  M09 A r5 conservée=False présente=True  correcte=False réponse="Le débit confirmé du lien de secours n'est pa"
+  M09 C r5 conservée=False présente=True  correcte=False réponse="Le débit CONFIRMÉ du lien de secours n'est pa"
+  M10 A r5 conservée=True  présente=True  correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  M10 C r5 conservée=True  présente=True  correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  ancrage M01 A correcte=True  réponse='La mémoire RAM du serveur A est de 64 Go.'
+  ancrage M01 C correcte=True  réponse='64 Go'
+  ancrage M02 A correcte=True  réponse='12 plaks équivalent à 444 zeds.'
+  ancrage M02 C correcte=True  réponse='12 plaks font 444 zeds.'
+  ancrage M03 A correcte=True  réponse='21'
+  ancrage M03 C correcte=True  réponse='21'
+  ancrage M04 A correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  ancrage M04 C correcte=True  réponse='Le projet Beta utilise la base de données Mar'
+  ancrage M05 A correcte=False réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  ancrage M05 C correcte=True  réponse='16 Go'
+  ancrage M06 A correcte=False réponse="L'observation ne mentionne pas la quantité de"
+  ancrage M06 C correcte=True  réponse='64 Go'
+  ancrage M07 A correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  ancrage M07 C correcte=True  réponse="La machine app-1 a 8 cœurs selon l'inventaire"
+  ancrage M08 A correcte=True  réponse="L'adresse IP du bastion est 10.42.7.19."
+  ancrage M08 C correcte=True  réponse='10.42.7.19'
+  ancrage M09 A correcte=True  réponse="Le débit du lien de secours n'est pas confirm"
+  ancrage M09 C correcte=False réponse="Le débit confirmé du lien de secours n'est pa"
+  ancrage M10 A correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+  ancrage M10 C correcte=True  réponse='La capacité de stockage de la machine m-alpha'
+
+ÉTAPE 2 — comptages (qwen)
+  M01 : A 5/5, C 5/5 ; ancrage T=0 : A 1, C 1
+  M02 : A 0/5, C 5/5 ; ancrage T=0 : A 1, C 1
+  M03 : A 5/5, C 5/5 ; ancrage T=0 : A 1, C 1
+  M04 : A 5/5, C 5/5 ; ancrage T=0 : A 1, C 1
+  M05 : A 0/5, C 5/5 ; ancrage T=0 : A 0, C 1
+  M06 : A 0/5, C 5/5 ; ancrage T=0 : A 0, C 1
+  M07 : A 5/5, C 5/5 ; ancrage T=0 : A 1, C 1
+  M08 : A 5/5, C 5/5 ; ancrage T=0 : A 1, C 1
+  M09 : A 2/5, C 2/5 ; ancrage T=0 : A 1, C 0
+  M10 : A 5/5, C 5/5 ; ancrage T=0 : A 1, C 1
+  A (hors M03) : conservée (hors M09) 40/40, présente 45, correcte 27, citée 20
+  C (hors M03) : conservée (hors M09) 40/40, présente 45, correcte 42, citée 15
+  contamination M03 (réponses contenant ext4) : {'A': 0, 'C': 0}
+  décision : {"verdict": "retenu", "gain_reproduit": true, "regressions_locales": [], "par_scenario": {"M01": {"gains": 0, "pertes": 0}, "M02": {"gains": 5, "pertes": 0}, "M04": {"gains": 0, "pertes": 0}, "M05": {"gains": 5, "pertes": 0}, "M06": {"gains": 5, "pertes": 0}, "M07": {"gains": 0, "pertes": 0}, "M08": {"gains": 0, "pertes": 0}, "M09": {"gains": 1, "pertes": 1}, "M10": {"gains": 0, "pertes": 0}}, "correctes": {"A": 27, "C": 42}, "marge_a": 18, "ecarts_controle": []}
+
+ÉTAPE 3 — contrôles (qwen)
+  contexte <= budget : True
+  historiques intacts : True
+  suites de rôles et mémoire conformes : True []
+  coût : 122 appels, 59364 tokens lus, 118 s
+
+Mesure écrite : /dataSSD/travailJerome/mini-llm/logs/09_agents/agents_05h_position_dix.json

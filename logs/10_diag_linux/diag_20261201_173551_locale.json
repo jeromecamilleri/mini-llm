@@ -1,0 +1,175 @@
+{
+ "cible": "CamUbuntu",
+ "question": "Quels systèmes de fichiers sont montés sur ma machine ?",
+ "issue": "reponse",
+ "reponse": "Cause probable : Disque /dataSSD monté sur /dataSSD est à 51 % utilisé. Preuves : 51 % (df('tout')), 211173 Mo disponibles (df('tout')). Éléments normaux : / (55 %), /home (77 %), /boot/efi (1 %). Limites : Aucun disque à 100 %.",
+ "detail": null,
+ "statut": "terminee",
+ "pas": 4,
+ "outils": [
+  {
+   "outil": "df",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": "Filesystem     1024-blocks      Used Available Capacity Mounted on\ntmpfs              3219892      3100   3216792       1% /run\n/dev/sda1         95536548  48944856  41692468      55% /\ntmpfs             16099444     22624  16076820       1% /dev/shm\nefivarfs               256        55       197      22% /sys/firmware/efi/efivars\nnone                  1024         0      1024       0% /run/credentials/systemd-journald.service\ntmpfs             16099448     43036  16056412       1% /tmp\nnone                  1024         0      1024       0% /run/credentials/systemd-resolved.service\n/dev/sda3        100160560  72610128  22389780      77% /home\n/dev/sda2          1098628      6472   1092156       1% /boot/efi\n/dev/sdc1        460370920 220670104 216241952      51% /dataSSD\ntmpfs              3219888       112   3219776       1% /run/user/1000\n",
+   "erreur": "",
+   "donnees": [
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 3219892,
+     "utilise_ko": 3100,
+     "disponible_ko": 3216792,
+     "utilise_pct": 1,
+     "monte_sur": "/run"
+    },
+    {
+     "systeme": "/dev/sda1",
+     "taille_ko": 95536548,
+     "utilise_ko": 48944856,
+     "disponible_ko": 41692468,
+     "utilise_pct": 55,
+     "monte_sur": "/"
+    },
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 16099444,
+     "utilise_ko": 22624,
+     "disponible_ko": 16076820,
+     "utilise_pct": 1,
+     "monte_sur": "/dev/shm"
+    },
+    {
+     "systeme": "efivarfs",
+     "taille_ko": 256,
+     "utilise_ko": 55,
+     "disponible_ko": 197,
+     "utilise_pct": 22,
+     "monte_sur": "/sys/firmware/efi/efivars"
+    },
+    {
+     "systeme": "none",
+     "taille_ko": 1024,
+     "utilise_ko": 0,
+     "disponible_ko": 1024,
+     "utilise_pct": 0,
+     "monte_sur": "/run/credentials/systemd-journald.service"
+    },
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 16099448,
+     "utilise_ko": 43036,
+     "disponible_ko": 16056412,
+     "utilise_pct": 1,
+     "monte_sur": "/tmp"
+    },
+    {
+     "systeme": "none",
+     "taille_ko": 1024,
+     "utilise_ko": 0,
+     "disponible_ko": 1024,
+     "utilise_pct": 0,
+     "monte_sur": "/run/credentials/systemd-resolved.service"
+    },
+    {
+     "systeme": "/dev/sda3",
+     "taille_ko": 100160560,
+     "utilise_ko": 72610128,
+     "disponible_ko": 22389780,
+     "utilise_pct": 77,
+     "monte_sur": "/home"
+    },
+    {
+     "systeme": "/dev/sda2",
+     "taille_ko": 1098628,
+     "utilise_ko": 6472,
+     "disponible_ko": 1092156,
+     "utilise_pct": 1,
+     "monte_sur": "/boot/efi"
+    },
+    {
+     "systeme": "/dev/sdc1",
+     "taille_ko": 460370920,
+     "utilise_ko": 220670104,
+     "disponible_ko": 216241952,
+     "utilise_pct": 51,
+     "monte_sur": "/dataSSD"
+    },
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 3219888,
+     "utilise_ko": 112,
+     "disponible_ko": 3219776,
+     "utilise_pct": 1,
+     "monte_sur": "/run/user/1000"
+    }
+   ]
+  },
+  {
+   "outil": "free",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": "               total        used        free      shared  buff/cache   available\nMem:           31444        9329        5895         196       16871       22114\nSwap:           8191           0        8191\n",
+   "erreur": "",
+   "donnees": {
+    "memoire": {
+     "total_mo": 31444,
+     "utilise_mo": 9329,
+     "libre_mo": 5895,
+     "partage_mo": 196,
+     "cache_mo": 16871,
+     "disponible_mo": 22114,
+     "utilise_pct": 29.7
+    },
+    "swap": {
+     "total_mo": 8191,
+     "utilise_mo": 0,
+     "libre_mo": 8191
+    }
+   }
+  }
+ ],
+ "observations_vues_par_qwen": [
+  {
+   "outil": "df",
+   "argument": "tout",
+   "contenu": "/ (/dev/sda1) : 55 % utilisé, 40715 Mo disponibles\n/home (/dev/sda3) : 77 % utilisé, 21865 Mo disponibles\n/boot/efi (/dev/sda2) : 1 % utilisé, 1066 Mo disponibles\n/dataSSD (/dev/sdc1) : 51 % utilisé, 211173 Mo disponibles"
+  },
+  {
+   "outil": "free",
+   "argument": "tout",
+   "contenu": "mémoire : total 31444 Mo, utilisée 9329 Mo, libre 5895 Mo, disponible 22114 Mo, occupation 29.7 % ; swap : total 8191 Mo, utilisé 0 Mo"
+  }
+ ],
+ "regles": {
+  "classe": "accepte",
+  "anomalies": [],
+  "drapeaux": [
+   {
+    "code": "valeur_derivee",
+    "detail": "100 % se calcule à partir des observations (≈ 99.9 %)"
+   }
+  ]
+ },
+ "juge": {
+  "etat": "ok",
+  "acceptable": "incertain",
+  "incertitude": "forte",
+  "justification": "La réponse affirme que le disque /dataSSD est à 51 % utilisé, ce qui est confirmé par l'observation O1. Elle indique également que les autres disques montés sur la machine sont à des taux d'utilisation inférieurs à 100 %, ce qui est également confirmé par l'observation O1. Cependant, la réponse présente une conclusion unique comme établie alors que la trace ne permet pas de résoudre une divergence qui change la conclusion (la réponse ne prend pas en compte l'utilisation de la mémoire et du swap).",
+  "erreur": "",
+  "bras": "avec_verdict",
+  "verdict_intact": true
+ },
+ "alertes": [],
+ "modeles": {
+  "producteur": "qwen3:8b",
+  "juge": "mistral:7b"
+ },
+ "cout_qwen": {
+  "appels": 5,
+  "tokens": 3527,
+  "secondes": 9.5
+ },
+ "secondes_total": 18.3
+}

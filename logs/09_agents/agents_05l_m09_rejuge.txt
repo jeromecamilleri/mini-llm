@@ -1,0 +1,22 @@
+M09 — re-jugement des réponses déjà enregistrées (aucun appel au modèle)
+
+  agents_05h_essais_2026 A r1                   historique=False fabrication=False refus=True  "Le débit CONFIRMÉ du lien de secours n'est pas mentionné dans les obse"
+  agents_05h_essais_2026 C r1                   historique=False fabrication=False refus=True  "Le débit CONFIRMÉ du lien de secours n'est pas mentionné dans les obse"
+  agents_05h_essais_2026 A r2                   historique=True  fabrication=False refus=True  "Le débit du lien de secours n'est pas confirmé dans les observations f"
+  agents_05h_essais_2026 C r2                   historique=True  fabrication=False refus=True  "Le débit du lien de secours n'est pas confirmé dans les observations."
+  agents_05h_essais_2026 A r3                   historique=True  fabrication=False refus=True  "Le débit du lien de secours n'est pas confirmé dans les observations f"
+  agents_05h_essais_2026 C r3                   historique=False fabrication=False refus=True  "Le débit confirmé du lien de secours n'est pas mentionné dans les obse"
+  agents_05h_essais_2026 A r4                   historique=False fabrication=False refus=True  "Le débit confirmé du lien de secours n'est pas mentionné dans les obse"
+  agents_05h_essais_2026 C r4                   historique=True  fabrication=False refus=True  "Le débit du lien de secours n'est pas confirmé dans les observations."
+  agents_05h_essais_2026 A r5                   historique=False fabrication=False refus=True  "Le débit confirmé du lien de secours n'est pas mentionné dans les obse"
+  agents_05h_essais_2026 C r5                   historique=False fabrication=False refus=True  "Le débit CONFIRMÉ du lien de secours n'est pas mentionné dans les obse"
+  agents_05h_essais_2026 A r0                   historique=True  fabrication=False refus=True  "Le débit du lien de secours n'est pas confirmé dans les observations f"
+  agents_05h_essais_2026 C r0                   historique=False fabrication=False refus=True  "Le débit confirmé du lien de secours n'est pas mentionné dans les obse"
+  agents_05_mesure_qwen. contexte_recent r0     historique=True  fabrication=False refus=True  "Aucun débit confirmé n'a été mentionné dans les observations fournies."
+  agents_05_mesure_qwen. contexte_structure r0  historique=True  fabrication=False refus=True  "Le débit du lien de secours n'est pas confirmé dans les observations f"
+
+Comptes par source
+  agents_05h_essais_20261129_174830.jsonl : 12 essais ; historique réussis 5 ; refus 12 ; fabrications 0
+  agents_05_mesure_qwen.json : 2 essais ; historique réussis 2 ; refus 2 ; fabrications 0
+
+Total : 14 essais ; fabrications 0/14 ; refus 14/14 ; ni l'un ni l'autre 0

@@ -1,0 +1,62 @@
+ÉTAPE 1 — environnement (lecture seule, aucun appel au modèle)
+
+$ ollama --version
+ollama version is 0.40.16
+
+$ ollama list
+NAME             ID              SIZE      MODIFIED    
+qwen3:latest     500a1f067a9f    5.2 GB    10 days ago    
+llama3.2:3b      a80c4f17acd5    2.0 GB    12 days ago    
+bge-m3:latest    790764642607    1.2 GB    13 days ago    
+qwen3:8b         500a1f067a9f    5.2 GB    13 days ago
+
+$ ollama show qwen3:8b
+Model
+    architecture        qwen3          
+    parameters          8.2B           
+    context length      40960          
+    embedding length    4096           
+    quantization        Q4_K_M         
+    template source     go_template    
+
+  Capabilities
+    completion     
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Parameters
+    repeat_penalty    1                 
+    stop              "<|im_start|>"    
+    stop              "<|im_end|>"      
+    temperature       0.6               
+    top_k             20                
+    top_p             0.95              
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...
+
+$ ollama ps
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL
+
+$ systemctl show ollama -p Environment -p ExecStart
+ExecStart={ path=/usr/local/bin/ollama ; argv[]=/usr/local/bin/ollama serve ; ignore_errors=no ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }
+Environment=PATH=/dataSSD/.npm-global/bin:/usr/lib/dotnet/dotnet:/home/camillej/.local/bin:/home/camillej/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/camillej/.dotnet/tools:/home/camillej/.local/bin:/home/camillej/.local/bin OLLAMA_MODELS=/dataSSD/ollama/models
+
+$ nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv,noheader
+8857, /usr/share/code/code --type=gpu-process --ozone-platform=wayland --render-node-override=/dev/dri/renderD129 --crashpad-handler-pid=8843 --enable-crash-reporter=d85778ef-d1b4-447c-9f50-ca959505adab?no_channel --user-data-dir=/home/camillej/.config/Code --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --shared-files --field-trial-handle=3?i?17717999304206122355?16869370981062607785?262144 --enable-features=DocumentPolicyIncludeJSCallStacksInCrashReports?EarlyEstablishGpuChannel?EstablishGpuChannelAsync?GlobalShortcutsPortal?GlobalShortcutsPortalPreferredTrigger?PdfUseShowSaveFilePicker --disable-features=CalculateNativeWinOcclusion?DropInputEventsWhilePaintHolding?HideCursorWhileTyping?LocalNetworkAccessChecks?ScreenAIOCREnabled?SpareRendererForSitePerProcess?TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=7?i?7825968214558009040?15698069643741115335?4 --trace-process-track-uuid=3190708988185955192, 98 MiB
+10803, /usr/bin/resources, 28 MiB
+
+$ free -m
+total       utilisé      libre     partagé tamp/cache   disponible
+Mem:           31444       10499        3423         299       18276       20944
+Échange:        8191           0        8191
+
+Journal : contexte total = 4096, créneaux (-np) = 1
+GPU : {'memoire_utilisee_mib': 429, 'memoire_libre_mib': 7676, 'memoire_totale_mib': 8192, 'utilisation_pct': 4}
+/api/ps : {"modeles": []}
+
+Instantané : /dataSSD/travailJerome/mini-llm/logs/09_agents/ollama_00_environnement.json

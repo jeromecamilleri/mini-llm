@@ -1,0 +1,9 @@
+Décalage des graines : 4926453 (aucun prompt identique à ceux d'un lancement précédent)
+ÉTAPE 1 — num_ctx = 4096 : le repère de tête survit-il à des prompts de plus en plus longs ?
+   cible   annoncés  repère  done_reason
+    2000       2013    True       length
+    3500       3508    True         stop
+    4500       2050   False         stop
+    6000       2050   False       length
+
+Un repère perdu = début du contexte décalé en silence (--context-shift), quel que soit prompt_eval_count.

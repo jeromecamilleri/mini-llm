@@ -55,3 +55,38 @@ def bloc_decision():
 def consigne_t2a(catalogue_compact):
     debut, _, fin = decouper_t1(catalogue_compact)
     return debut + bloc_decision() + fin
+
+
+# ═══ T2a-v2 : même règle de décision, UNE phrase de format ajoutée ═════════════════════════════════════════════
+# Défaut constaté à l'essai de T2a-v1 : les 15 fiches étaient rejetées par Python (`mauvais_type`) car `risques` et
+# `tests_necessaires` étaient écrits en texte ou booléen : la consigne héritée de T1 ne disait pas que ce sont des listes.
+# Correction de format, pas de règle : le bloc de décision est identique à v1 (test). Le contrat JSON n'est pas modifié.
+VERSION_V2 = "T2a-v2"
+SHA256_CONSIGNE_V2 = "fdcae186bb08b75e64c6069cdc7d9dd5da6871a9ecc88fa7d04c20c6554e90c7"
+PHRASE_LISTES = ("actions, permissions, risques et tests_necessaires sont des LISTES de chaînes de caractères "
+                 '(par exemple ["texte"]) ; parametres est une liste d\'objets, éventuellement vide.\n')
+ANCRE_FICHE = "tests_necessaires.\n"
+
+
+def consigne_t2a_v2(catalogue_compact):
+    v1 = consigne_t2a(catalogue_compact)
+    assert v1.count(ANCRE_FICHE) == 1
+    return v1.replace(ANCRE_FICHE, ANCRE_FICHE + PHRASE_LISTES)
+
+
+# ═══ T2b : T2a-v2 + UN bloc sur la rédaction de la fiche (besoin ponctuel / capacité réutilisable) ════════════════
+# Texte issu de `conception_T2.md` §12 (revue n°8). Réservé à la fiche du verdict absente : il ne touche pas à la règle
+# de décision (test). Inséré juste après PHRASE_LISTES. Le contrat JSON n'est pas modifié.
+VERSION_T2B = "T2b"
+SHA256_CONSIGNE_T2B = "5f654e23bddaf400f9e8347284b6297eda821bec695615ccb2b670443b71e746"
+BLOC_T2B = ("Pour la fiche du verdict absente seulement (cette règle ne change pas le choix du verdict) : décris une "
+            "capacité réutilisable pour d'autres demandes. Les valeurs propres à cette demande (mot cherché, nom de "
+            "fichier, nombre demandé, nom d'objet) n'apparaissent ni dans nom, ni dans description, ni dans "
+            "resultat_attendu, ni dans parametres : déclare plutôt un paramètre qui recevra une telle valeur plus tard. "
+            "Ces valeurs restent dans la demande. Pour existant et generique, mets-les dans argument comme avant.\n")
+
+
+def consigne_t2b(catalogue_compact):
+    v2 = consigne_t2a_v2(catalogue_compact)
+    assert v2.count(PHRASE_LISTES) == 1
+    return v2.replace(PHRASE_LISTES, PHRASE_LISTES + BLOC_T2B)

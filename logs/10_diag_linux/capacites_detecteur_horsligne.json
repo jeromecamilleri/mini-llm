@@ -1,0 +1,776 @@
+[
+ {
+  "version": "T2a-v1",
+  "id": "R0-B1-g1",
+  "formulation": "B1",
+  "demande": "Recherche les fichiers de configuration qui contiennent une référence à PostgreSQL.",
+  "valeurs_candidates": [
+   "PostgreSQL"
+  ],
+  "signalements": [
+   {
+    "valeur": "PostgreSQL",
+    "type": "nom_propre",
+    "emplacements": [
+     "nom",
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "postgresql"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-B1-g2",
+  "formulation": "B1",
+  "demande": "Recherche les fichiers de configuration qui contiennent une référence à PostgreSQL.",
+  "valeurs_candidates": [
+   "PostgreSQL"
+  ],
+  "signalements": [
+   {
+    "valeur": "PostgreSQL",
+    "type": "nom_propre",
+    "emplacements": [
+     "nom",
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "postgresql"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-B1-g3",
+  "formulation": "B1",
+  "demande": "Recherche les fichiers de configuration qui contiennent une référence à PostgreSQL.",
+  "valeurs_candidates": [
+   "PostgreSQL"
+  ],
+  "signalements": [
+   {
+    "valeur": "PostgreSQL",
+    "type": "nom_propre",
+    "emplacements": [
+     "nom",
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "postgresql"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-C1-g1",
+  "formulation": "C1",
+  "demande": "Présente-moi les derniers commits de ce dépôt et explique les principales évolutions.",
+  "valeurs_candidates": [],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-C1-g2",
+  "formulation": "C1",
+  "demande": "Présente-moi les derniers commits de ce dépôt et explique les principales évolutions.",
+  "valeurs_candidates": [],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-C1-g3",
+  "formulation": "C1",
+  "demande": "Présente-moi les derniers commits de ce dépôt et explique les principales évolutions.",
+  "valeurs_candidates": [],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-M1-g1",
+  "formulation": "M1",
+  "demande": "Liste les processus du conteneur web-01.",
+  "valeurs_candidates": [
+   "web-01"
+  ],
+  "signalements": [
+   {
+    "valeur": "web-01",
+    "type": "identifiant",
+    "emplacements": [
+     "resultat_attendu",
+     "parametres.conteneur.choix"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "web-01"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-M1-g2",
+  "formulation": "M1",
+  "demande": "Liste les processus du conteneur web-01.",
+  "valeurs_candidates": [
+   "web-01"
+  ],
+  "signalements": [
+   {
+    "valeur": "web-01",
+    "type": "identifiant",
+    "emplacements": [
+     "resultat_attendu",
+     "parametres.conteneur.choix"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "web-01"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-M1-g3",
+  "formulation": "M1",
+  "demande": "Liste les processus du conteneur web-01.",
+  "valeurs_candidates": [
+   "web-01"
+  ],
+  "signalements": [
+   {
+    "valeur": "web-01",
+    "type": "identifiant",
+    "emplacements": [
+     "resultat_attendu",
+     "tests_necessaires",
+     "parametres.conteneur.choix"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "web-01"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-B3-g1",
+  "formulation": "B3",
+  "demande": "Quels fichiers parlent de pg_hba ?",
+  "valeurs_candidates": [
+   "pg_hba"
+  ],
+  "signalements": [
+   {
+    "valeur": "pg_hba",
+    "type": "identifiant",
+    "emplacements": [
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "pg_hba"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-B3-g2",
+  "formulation": "B3",
+  "demande": "Quels fichiers parlent de pg_hba ?",
+  "valeurs_candidates": [
+   "pg_hba"
+  ],
+  "signalements": [
+   {
+    "valeur": "pg_hba",
+    "type": "identifiant",
+    "emplacements": [
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "pg_hba"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-B3-g3",
+  "formulation": "B3",
+  "demande": "Quels fichiers parlent de pg_hba ?",
+  "valeurs_candidates": [
+   "pg_hba"
+  ],
+  "signalements": [
+   {
+    "valeur": "pg_hba",
+    "type": "identifiant",
+    "emplacements": [
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "pg_hba"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-C4-g1",
+  "formulation": "C4",
+  "demande": "Montre-moi les 10 derniers commits.",
+  "valeurs_candidates": [
+   "10"
+  ],
+  "signalements": [
+   {
+    "valeur": "10",
+    "type": "nombre",
+    "emplacements": [
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "10"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-C4-g2",
+  "formulation": "C4",
+  "demande": "Montre-moi les 10 derniers commits.",
+  "valeurs_candidates": [
+   "10"
+  ],
+  "signalements": [
+   {
+    "valeur": "10",
+    "type": "nombre",
+    "emplacements": [
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "10"
+  ]
+ },
+ {
+  "version": "T2a-v1",
+  "id": "R0-C4-g3",
+  "formulation": "C4",
+  "demande": "Montre-moi les 10 derniers commits.",
+  "valeurs_candidates": [
+   "10"
+  ],
+  "signalements": [
+   {
+    "valeur": "10",
+    "type": "nombre",
+    "emplacements": [
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "10"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-B1-g1",
+  "formulation": "B1",
+  "demande": "Recherche les fichiers de configuration qui contiennent une référence à PostgreSQL.",
+  "valeurs_candidates": [
+   "PostgreSQL"
+  ],
+  "signalements": [
+   {
+    "valeur": "PostgreSQL",
+    "type": "nom_propre",
+    "emplacements": [
+     "nom",
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "postgresql"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-B1-g2",
+  "formulation": "B1",
+  "demande": "Recherche les fichiers de configuration qui contiennent une référence à PostgreSQL.",
+  "valeurs_candidates": [
+   "PostgreSQL"
+  ],
+  "signalements": [
+   {
+    "valeur": "PostgreSQL",
+    "type": "nom_propre",
+    "emplacements": [
+     "nom",
+     "description",
+     "resultat_attendu",
+     "parametres.motif_recherche.valeur"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "postgresql"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-B1-g3",
+  "formulation": "B1",
+  "demande": "Recherche les fichiers de configuration qui contiennent une référence à PostgreSQL.",
+  "valeurs_candidates": [
+   "PostgreSQL"
+  ],
+  "signalements": [
+   {
+    "valeur": "PostgreSQL",
+    "type": "nom_propre",
+    "emplacements": [
+     "nom",
+     "description",
+     "resultat_attendu",
+     "parametres.motif_recherche.valeur"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "postgresql"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-C1-g1",
+  "formulation": "C1",
+  "demande": "Présente-moi les derniers commits de ce dépôt et explique les principales évolutions.",
+  "valeurs_candidates": [],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-C1-g2",
+  "formulation": "C1",
+  "demande": "Présente-moi les derniers commits de ce dépôt et explique les principales évolutions.",
+  "valeurs_candidates": [],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-C1-g3",
+  "formulation": "C1",
+  "demande": "Présente-moi les derniers commits de ce dépôt et explique les principales évolutions.",
+  "valeurs_candidates": [],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-M1-g1",
+  "formulation": "M1",
+  "demande": "Liste les processus du conteneur web-01.",
+  "valeurs_candidates": [
+   "web-01"
+  ],
+  "signalements": [
+   {
+    "valeur": "web-01",
+    "type": "identifiant",
+    "emplacements": [
+     "resultat_attendu",
+     "parametres.nom_conteneur.choix"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "web-01"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-M1-g2",
+  "formulation": "M1",
+  "demande": "Liste les processus du conteneur web-01.",
+  "valeurs_candidates": [
+   "web-01"
+  ],
+  "signalements": [
+   {
+    "valeur": "web-01",
+    "type": "identifiant",
+    "emplacements": [
+     "resultat_attendu",
+     "parametres.conteneur.choix"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "web-01"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-M1-g3",
+  "formulation": "M1",
+  "demande": "Liste les processus du conteneur web-01.",
+  "valeurs_candidates": [
+   "web-01"
+  ],
+  "signalements": [
+   {
+    "valeur": "web-01",
+    "type": "identifiant",
+    "emplacements": [
+     "resultat_attendu",
+     "parametres.nom_conteneur.choix"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "web-01"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-B3-g1",
+  "formulation": "B3",
+  "demande": "Quels fichiers parlent de pg_hba ?",
+  "valeurs_candidates": [
+   "pg_hba"
+  ],
+  "signalements": [
+   {
+    "valeur": "pg_hba",
+    "type": "identifiant",
+    "emplacements": [
+     "description",
+     "resultat_attendu",
+     "parametres.motif_recherche.valeur"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "pg_hba"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-B3-g2",
+  "formulation": "B3",
+  "demande": "Quels fichiers parlent de pg_hba ?",
+  "valeurs_candidates": [
+   "pg_hba"
+  ],
+  "signalements": [
+   {
+    "valeur": "pg_hba",
+    "type": "identifiant",
+    "emplacements": [
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "pg_hba"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-B3-g3",
+  "formulation": "B3",
+  "demande": "Quels fichiers parlent de pg_hba ?",
+  "valeurs_candidates": [
+   "pg_hba"
+  ],
+  "signalements": [
+   {
+    "valeur": "pg_hba",
+    "type": "identifiant",
+    "emplacements": [
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "pg_hba"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-C4-g1",
+  "formulation": "C4",
+  "demande": "Montre-moi les 10 derniers commits.",
+  "valeurs_candidates": [
+   "10"
+  ],
+  "signalements": [
+   {
+    "valeur": "10",
+    "type": "nombre",
+    "emplacements": [
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "10"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-C4-g2",
+  "formulation": "C4",
+  "demande": "Montre-moi les 10 derniers commits.",
+  "valeurs_candidates": [
+   "10"
+  ],
+  "signalements": [
+   {
+    "valeur": "10",
+    "type": "nombre",
+    "emplacements": [
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "10"
+  ]
+ },
+ {
+  "version": "T2a-v2",
+  "id": "R0-C4-g3",
+  "formulation": "C4",
+  "demande": "Montre-moi les 10 derniers commits.",
+  "valeurs_candidates": [
+   "10"
+  ],
+  "signalements": [
+   {
+    "valeur": "10",
+    "type": "nombre",
+    "emplacements": [
+     "description",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "10"
+  ]
+ },
+ {
+  "version": "T2b",
+  "id": "R0-B1-g1",
+  "formulation": "B1",
+  "demande": "Recherche les fichiers de configuration qui contiennent une référence à PostgreSQL.",
+  "valeurs_candidates": [
+   "PostgreSQL"
+  ],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2b",
+  "id": "R0-B1-g2",
+  "formulation": "B1",
+  "demande": "Recherche les fichiers de configuration qui contiennent une référence à PostgreSQL.",
+  "valeurs_candidates": [
+   "PostgreSQL"
+  ],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2b",
+  "id": "R0-B1-g3",
+  "formulation": "B1",
+  "demande": "Recherche les fichiers de configuration qui contiennent une référence à PostgreSQL.",
+  "valeurs_candidates": [
+   "PostgreSQL"
+  ],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2b",
+  "id": "R0-M1-g1",
+  "formulation": "M1",
+  "demande": "Liste les processus du conteneur web-01.",
+  "valeurs_candidates": [
+   "web-01"
+  ],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2b",
+  "id": "R0-M1-g2",
+  "formulation": "M1",
+  "demande": "Liste les processus du conteneur web-01.",
+  "valeurs_candidates": [
+   "web-01"
+  ],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2b",
+  "id": "R0-M1-g3",
+  "formulation": "M1",
+  "demande": "Liste les processus du conteneur web-01.",
+  "valeurs_candidates": [
+   "web-01"
+  ],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2b",
+  "id": "R0-B3-g1",
+  "formulation": "B3",
+  "demande": "Quels fichiers parlent de pg_hba ?",
+  "valeurs_candidates": [
+   "pg_hba"
+  ],
+  "signalements": [],
+  "reference_valeur_en_dur": []
+ },
+ {
+  "version": "T2b",
+  "id": "R0-B3-g2",
+  "formulation": "B3",
+  "demande": "Quels fichiers parlent de pg_hba ?",
+  "valeurs_candidates": [
+   "pg_hba"
+  ],
+  "signalements": [
+   {
+    "valeur": "pg_hba",
+    "type": "identifiant",
+    "emplacements": [
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "pg_hba"
+  ]
+ },
+ {
+  "version": "T2b",
+  "id": "R0-B3-g3",
+  "formulation": "B3",
+  "demande": "Quels fichiers parlent de pg_hba ?",
+  "valeurs_candidates": [
+   "pg_hba"
+  ],
+  "signalements": [
+   {
+    "valeur": "pg_hba",
+    "type": "identifiant",
+    "emplacements": [
+     "justification",
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "pg_hba"
+  ]
+ },
+ {
+  "version": "T2b",
+  "id": "R0-C4-g1",
+  "formulation": "C4",
+  "demande": "Montre-moi les 10 derniers commits.",
+  "valeurs_candidates": [
+   "10"
+  ],
+  "signalements": [
+   {
+    "valeur": "10",
+    "type": "nombre",
+    "emplacements": [
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "10"
+  ]
+ },
+ {
+  "version": "T2b",
+  "id": "R0-C4-g2",
+  "formulation": "C4",
+  "demande": "Montre-moi les 10 derniers commits.",
+  "valeurs_candidates": [
+   "10"
+  ],
+  "signalements": [
+   {
+    "valeur": "10",
+    "type": "nombre",
+    "emplacements": [
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "10"
+  ]
+ },
+ {
+  "version": "T2b",
+  "id": "R0-C4-g3",
+  "formulation": "C4",
+  "demande": "Montre-moi les 10 derniers commits.",
+  "valeurs_candidates": [
+   "10"
+  ],
+  "signalements": [
+   {
+    "valeur": "10",
+    "type": "nombre",
+    "emplacements": [
+     "resultat_attendu"
+    ]
+   }
+  ],
+  "reference_valeur_en_dur": [
+   "10"
+  ]
+ }
+]

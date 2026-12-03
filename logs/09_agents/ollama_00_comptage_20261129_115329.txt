@@ -1,0 +1,18 @@
+Décalage des graines : 5158248 (aucun prompt identique à ceux d'un lancement précédent)
+ÉTAPE 1 — étalonnage : tokens annoncés (`prompt_eval_count`, indépendant du cache) ; graines décalées de 5158248
+  lecture    cible 3000 tokens → {'nb_mots': 1727, 'tokens': 3031, 'essais': 2, 'dans_la_tolerance': True}
+  redaction  cible 1000 tokens → {'nb_mots': 544, 'tokens': 976, 'essais': 3, 'dans_la_tolerance': True}
+
+ÉTAPE 2 — cache de préfixe (profil rédaction, num_predict du profil)
+  requête                            annoncés prefill ms recalc. journal     état recalc. estimés  repère
+  A (froid, référence)                    991       1850             980    froid             952  True
+  A (identique)                           991         34               1    chaud              17  True
+  B (même début, fin différente)          969        472             194  partiel             243  True
+  U (sans rapport)                        987       1859             977    froid             956  True
+  B (déjà vu, chaud)                      969         33               1    chaud              17  True
+
+Débit de préremplissage : 514 tokens/s = Σ tokens recalculés (journal) ÷ Σ durées, requêtes de ≥ 100 tokens recalculés seulement ; observation locale, pas une constante.
+
+Réponses de A identiques (froid contre cache) : False
+« annoncés » = `prompt_eval_count` : identique à froid et à chaud, il ne mesure PAS le cache.
+« recalc. journal » et « état » = MESURE du serveur ; « recalc. estimés » = ESTIMATION (durée × débit), faussée par le coût du cache (≈ 30 ms même pour 1 token, ≈ 90 ms de sauvegarde observés).

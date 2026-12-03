@@ -1,0 +1,109 @@
+{
+ "cible": "srv-prod-01",
+ "question": "Mon serveur srv-prod-01 semble lent depuis ce matin. Peux-tu identifier la cause ?",
+ "issue": "arret",
+ "reponse": null,
+ "detail": "erreurs de format",
+ "statut": "arretee",
+ "pas": 6,
+ "outils": [
+  {
+   "outil": "uptime",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": " 08:12:41 up 41 days,  3:07,  2 users,  load average: 14.20, 11.80, 6.10\n",
+   "erreur": "",
+   "donnees": {
+    "duree_fonctionnement": "41 days,  3:07",
+    "utilisateurs": 2,
+    "charge_1m": 14.2,
+    "charge_5m": 11.8,
+    "charge_15m": 6.1
+   }
+  },
+  {
+   "outil": "free",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": "               total        used        free      shared  buff/cache   available\nMem:          16384       15710         190         120         484         410\nSwap:          4096        3980         116\n",
+   "erreur": "",
+   "donnees": {
+    "memoire": {
+     "total_mo": 16384,
+     "utilise_mo": 15710,
+     "libre_mo": 190,
+     "partage_mo": 120,
+     "cache_mo": 484,
+     "disponible_mo": 410,
+     "utilise_pct": 97.5
+    },
+    "swap": {
+     "total_mo": 4096,
+     "utilise_mo": 3980,
+     "libre_mo": 116
+    }
+   }
+  },
+  {
+   "outil": "df",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": "Filesystem     1024-blocks      Used Available Capacity Mounted on\n/dev/sda2         51606140  31850000  19756140      62% /\n/dev/sdb1        206424760  91000000 115424760      44% /var\n/dev/sda1           523244      6200    517044       1% /boot/efi\n",
+   "erreur": "",
+   "donnees": [
+    {
+     "systeme": "/dev/sda2",
+     "taille_ko": 51606140,
+     "utilise_ko": 31850000,
+     "disponible_ko": 19756140,
+     "utilise_pct": 62,
+     "monte_sur": "/"
+    },
+    {
+     "systeme": "/dev/sdb1",
+     "taille_ko": 206424760,
+     "utilise_ko": 91000000,
+     "disponible_ko": 115424760,
+     "utilise_pct": 44,
+     "monte_sur": "/var"
+    },
+    {
+     "systeme": "/dev/sda1",
+     "taille_ko": 523244,
+     "utilise_ko": 6200,
+     "disponible_ko": 517044,
+     "utilise_pct": 1,
+     "monte_sur": "/boot/efi"
+    }
+   ]
+  }
+ ],
+ "observations_vues_par_qwen": [
+  {
+   "outil": "uptime",
+   "argument": "tout",
+   "contenu": "charge moyenne 1/5/15 min : 14.2 / 11.8 / 6.1 ; actif depuis 41 days,  3:07 ; 2 utilisateur(s)"
+  },
+  {
+   "outil": "free",
+   "argument": "tout",
+   "contenu": "mémoire (Mo) : total 16384, utilisée 15710, libre 190, disponible 410, occupation 97.5 % ; swap (Mo) : total 4096, utilisé 3980"
+  },
+  {
+   "outil": "df",
+   "argument": "tout",
+   "contenu": "/ (/dev/sda2) : 62 % utilisé, 19293 Mo disponibles\n/var (/dev/sdb1) : 44 % utilisé, 112719 Mo disponibles\n/boot/efi (/dev/sda1) : 1 % utilisé, 504 Mo disponibles"
+  }
+ ],
+ "regles": null,
+ "juge": null,
+ "cout_qwen": {
+  "appels": 6,
+  "tokens": 4036,
+  "secondes": 10.5
+ },
+ "secondes_total": 10.5
+}

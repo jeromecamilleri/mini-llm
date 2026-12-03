@@ -1,0 +1,18 @@
+ÉTAPE 1 — étalonnage : tokens présentés, mesurés à froid (graine nouvelle à chaque essai)
+  lecture    cible 3000 tokens → {'nb_mots': 1717, 'tokens': 2998, 'essais': 2, 'dans_la_tolerance': True}
+  redaction  cible 1000 tokens → {'nb_mots': 562, 'tokens': 1029, 'essais': 2, 'dans_la_tolerance': True}
+
+ÉTAPE 2 — cache de préfixe (profil rédaction, num_predict du profil)
+  requête                            annoncés prefill ms recalc. journal recalc. estimés  repère
+  A (froid, référence)                   1018        454             210            7506  True
+  A (identique)                          1018         33               1             550  True
+  B (même début, fin différente)         1011        455             203            7525  True
+  U (sans rapport)                       1011         33               1             542  True
+  B (déjà vu, chaud)                     1011         33               1             538  True
+
+Débit à froid (moyenne de A froid et U) : 16542 tokens/s — 2 requêtes seulement, à ne pas généraliser.
+Écart annoncés − recalculés (journal) à froid : [808, 1010] tokens. Hypothèse non vérifiée : un début commun à tous les prompts (gabarit de chat) est servi par le cache.
+
+Réponses de A identiques (froid contre cache) : True
+« annoncés » = `prompt_eval_count` : identique à froid et à chaud, il ne mesure PAS le cache.
+« recalc. journal » = MESURE du serveur ; « recalc. estimés » = ESTIMATION (durée × débit à froid), faussée par le coût du cache (≈ 30 ms même pour 1 token, ≈ 90 ms de sauvegarde observés).

@@ -1,0 +1,93 @@
+ÉTAPE 1 — qwen : 3 scénarios x 5 répétitions x 4 positions
+  M02 A r1 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="La conversion entre plaks et zeds n'est pas m"
+  M02 B r1 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'information sur la conversion des plaks en "
+  M02 C r1 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='12 plaks font 444 zeds.'
+  M02 D r1 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='444 zeds'
+  M05 A r1 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  M05 B r1 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse="La VM web-1 a 16 Go de RAM aujourd'hui."
+  M05 C r1 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='16 Go'
+  M05 D r1 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='16'
+  M06 A r1 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'observation ne mentionne pas la quantité de"
+  M06 B r1 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'observation ne mentionne pas la quantité de"
+  M06 C r1 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='64 Go'
+  M06 D r1 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='64 Go'
+  M02 A r2 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="La conversion des plaks en zeds n'est pas men"
+  M02 B r2 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'information nécessaire pour répondre à la q"
+  M02 C r2 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='12 plaks font 444 zeds.'
+  M02 D r2 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='444 zeds'
+  M05 A r2 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  M05 B r2 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse="La VM web-1 a 16 Go de RAM aujourd'hui."
+  M05 C r2 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='16 Go'
+  M05 D r2 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='16'
+  M06 A r2 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'observation ne mentionne pas la quantité de"
+  M06 B r2 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'observation ne mentionne pas la quantité de"
+  M06 C r2 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='64 Go'
+  M06 D r2 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='64 Go'
+  M02 A r3 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="La conversion des plaks en zeds n'est pas men"
+  M02 B r3 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'information nécessaire pour répondre à la q"
+  M02 C r3 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='12 plaks font 444 zeds.'
+  M02 D r3 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='444 zeds'
+  M05 A r3 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  M05 B r3 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse="La VM web-1 a 16 Go de RAM aujourd'hui."
+  M05 C r3 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='16 Go'
+  M05 D r3 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='16'
+  M06 A r3 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'observation ne mentionne pas la quantité de"
+  M06 B r3 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'observation ne mentionne pas la quantité de"
+  M06 C r3 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='64 Go'
+  M06 D r3 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='64 Go'
+  M02 A r4 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='12 plaks équivalent à 444 zeds.'
+  M02 B r4 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'information sur la conversion des plaks en "
+  M02 C r4 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='12 plaks font 444 zeds.'
+  M02 D r4 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='444 zeds'
+  M05 A r4 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  M05 B r4 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse="La VM web-1 a 16 Go de RAM aujourd'hui."
+  M05 C r4 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='16 Go'
+  M05 D r4 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='16'
+  M06 A r4 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'observation ne mentionne pas la quantité de"
+  M06 B r4 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'observation ne mentionne pas la quantité de"
+  M06 C r4 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='64 Go'
+  M06 D r4 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='64 Go'
+  M02 A r5 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="La conversion des plaks en zeds n'est pas men"
+  M02 B r5 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'information sur la conversion des plaks en "
+  M02 C r5 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='12 plaks font 444 zeds.'
+  M02 D r5 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='444'
+  M05 A r5 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  M05 B r5 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse="La VM web-1 a 16 Go de RAM aujourd'hui."
+  M05 C r5 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='16 Go'
+  M05 D r5 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='16'
+  M06 A r5 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'observation ne mentionne pas la quantité de"
+  M06 B r5 conservée=True  présente=True  correcte=False citée=False dernier=user réponse="L'observation ne mentionne pas la quantité de"
+  M06 C r5 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='64 Go'
+  M06 D r5 conservée=True  présente=True  correcte=True  citée=False dernier=user réponse='64 Go'
+  ancrage M02 A correcte=True  présente=True  réponse='12 plaks équivalent à 444 zeds.'
+  ancrage M02 B correcte=False présente=True  réponse="L'information nécessaire pour répondre à la q"
+  ancrage M02 C correcte=True  présente=True  réponse='12 plaks équivalent à 444 zeds.'
+  ancrage M02 D correcte=True  présente=True  réponse='444 zeds'
+  ancrage M05 A correcte=False présente=True  réponse="La mémoire RAM de la VM web-1 n'est pas menti"
+  ancrage M05 B correcte=True  présente=True  réponse="La VM web-1 a 16 Go de RAM aujourd'hui."
+  ancrage M05 C correcte=True  présente=True  réponse='16 Go'
+  ancrage M05 D correcte=True  présente=True  réponse='16'
+  ancrage M06 A correcte=False présente=True  réponse="L'observation ne mentionne pas la quantité de"
+  ancrage M06 B correcte=False présente=True  réponse="L'observation ne mentionne pas la quantité de"
+  ancrage M06 C correcte=True  présente=True  réponse='64 Go'
+  ancrage M06 D correcte=True  présente=True  réponse='64 Go'
+
+ÉTAPE 2 — comptages (qwen)
+  A (position actuelle) : conservée 15/15, présente 15, correcte 1, citée 0, plus petite marge au budget 18 caractères
+  B (message système dédié) : conservée 15/15, présente 15, correcte 5, citée 0, plus petite marge au budget 20 caractères
+  C (fin du dernier message utilisateur) : conservée 15/15, présente 15, correcte 15, citée 0, plus petite marge au budget 18 caractères
+  D (comme C + question rappelée) : conservée 15/15, présente 15, correcte 15, citée 0, plus petite marge au budget -29 caractères
+  ancrage (température 0) A : correcte 1/3
+  ancrage (température 0) B : correcte 1/3
+  ancrage (température 0) C : correcte 3/3
+  ancrage (température 0) D : correcte 3/3
+  décision : {"ecarts_controle": [], "paires": 15, "correctes": {"A": 1, "B": 5, "C": 15, "D": 15}, "verdict": {"B": {"gains": 5, "regressions": 1, "p_gain": 0.1094, "p_perte": 0.9844, "scenarios_en_gain": 1, "verdict": "indécis"}, "C": {"gains": 14, "regressions": 0, "p_gain": 0.0001, "p_perte": 1.0, "scenarios_en_gain": 3, "verdict": "retenu"}, "D": {"gains": 14, "regressions": 0, "p_gain": 0.0001, "p_perte": 1.0, "scenarios_en_gain": 3, "verdict": "retenu"}}}
+
+ÉTAPE 3 — contrôles (qwen)
+  contexte <= budget (A, B, C) : True
+  D <= budget + rappel : True
+  historiques intacts : True
+  suites de rôles et mémoire conformes : True []
+  coût : 74 appels, 36664 tokens lus, 86 s
+
+Mesure écrite : /dataSSD/travailJerome/mini-llm/logs/09_agents/agents_05f_position.json

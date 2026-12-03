@@ -1,0 +1,74 @@
+{
+ "R01": {
+  "position": "A",
+  "repetition": 1,
+  "ancrage": false,
+  "correcte_auto": false
+ },
+ "R02": {
+  "position": "A",
+  "repetition": 4,
+  "ancrage": false,
+  "correcte_auto": false
+ },
+ "R03": {
+  "position": "A",
+  "repetition": 2,
+  "ancrage": false,
+  "correcte_auto": true
+ },
+ "R04": {
+  "position": "C",
+  "repetition": 2,
+  "ancrage": false,
+  "correcte_auto": true
+ },
+ "R05": {
+  "position": "A",
+  "repetition": 0,
+  "ancrage": true,
+  "correcte_auto": true
+ },
+ "R06": {
+  "position": "A",
+  "repetition": 3,
+  "ancrage": false,
+  "correcte_auto": true
+ },
+ "R07": {
+  "position": "C",
+  "repetition": 4,
+  "ancrage": false,
+  "correcte_auto": true
+ },
+ "R08": {
+  "position": "C",
+  "repetition": 0,
+  "ancrage": true,
+  "correcte_auto": false
+ },
+ "R09": {
+  "position": "C",
+  "repetition": 5,
+  "ancrage": false,
+  "correcte_auto": false
+ },
+ "R10": {
+  "position": "A",
+  "repetition": 5,
+  "ancrage": false,
+  "correcte_auto": false
+ },
+ "R11": {
+  "position": "C",
+  "repetition": 3,
+  "ancrage": false,
+  "correcte_auto": false
+ },
+ "R12": {
+  "position": "C",
+  "repetition": 1,
+  "ancrage": false,
+  "correcte_auto": false
+ }
+}

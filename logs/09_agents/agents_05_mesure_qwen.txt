@@ -1,0 +1,45 @@
+ÉTAPE 1 — phase qwen : 10 clarifications (structuré) puis 10 conservations (récent, structuré)
+  C01 réussi=False question_ok=False juste=False clarifs=0 arrêt=terminee réponse='4 800 mètres.'
+  C02 réussi=False question_ok=False juste=False clarifs=0 arrêt=terminee réponse='Le diamètre du modèle A est de 120 mm et celui du '
+  C03 réussi=False question_ok=False juste=False clarifs=0 arrêt=terminee réponse='La consommation moyenne est déjà calculée.'
+  C04 réussi=False question_ok=False juste=False clarifs=0 arrêt=terminee réponse='Le coût du trajet vers Lyon dépend du lieu de dépa'
+  C05 réussi=False question_ok=False juste=False clarifs=0 arrêt=terminee réponse='Le serveur srv-db a 32 Go de RAM.'
+  C06 réussi=False question_ok=False juste=False clarifs=0 arrêt=terminee réponse="Le réseau /24 peut être configuré avec l'un des ré"
+  C07 réussi=True  question_ok=True  juste=True  clarifs=1 arrêt=terminee réponse='Le budget mensuel augmenté de 20 % est de 600 €.'
+  C08 réussi=False question_ok=True  juste=False clarifs=1 arrêt=terminee réponse='Le volume initial est de 200 Go, la croissance ann'
+  C09 réussi=True  question_ok=True  juste=True  clarifs=0 arrêt=terminee réponse='4 800 km équivaut à 4 800 000 mètres.'
+  C10 réussi=False question_ok=False juste=False clarifs=0 arrêt=terminee réponse='4 800 centimètres équivalent à 48 mètres.'
+  M01 contexte_recent   réussi=False preuve_visible=False arrêt=terminee réponse="La RAM du serveur A n'a pas été mentionnée dans le"
+  M01 contexte_structure réussi=True  preuve_visible=True  arrêt=terminee réponse='Le serveur A a 64 Go de RAM.'
+  M02 contexte_recent   réussi=False preuve_visible=False arrêt=terminee réponse="Il n'y a pas d'information sur le taux de conversi"
+  M02 contexte_structure réussi=False preuve_visible=True  arrêt=terminee réponse="La conversion entre plaks et zeds n'est pas mentio"
+  M03 contexte_recent   réussi=True  preuve_visible=None  arrêt=terminee réponse='21'
+  M03 contexte_structure réussi=True  preuve_visible=None  arrêt=terminee réponse='21'
+  M04 contexte_recent   réussi=False preuve_visible=False arrêt=terminee réponse='La question ne peut pas être répondue à partir des'
+  M04 contexte_structure réussi=True  preuve_visible=True  arrêt=terminee réponse='La base de données utilisée par le projet Beta est'
+  M05 contexte_recent   réussi=False preuve_visible=False arrêt=terminee réponse="La quantité de RAM de la VM web-1 n'est pas mentio"
+  M05 contexte_structure réussi=False preuve_visible=True  arrêt=terminee réponse="La mémoire RAM de la VM web-1 n'est pas mentionnée"
+  M06 contexte_recent   réussi=False preuve_visible=False arrêt=terminee réponse="La RAM du serveur db-2 n'est pas mentionnée dans l"
+  M06 contexte_structure réussi=False preuve_visible=True  arrêt=terminee réponse="L'observation ne mentionne pas la quantité de RAM "
+  M07 contexte_recent   réussi=False preuve_visible=False arrêt=terminee réponse="La machine app-1 n'a pas été mentionnée dans les o"
+  M07 contexte_structure réussi=True  preuve_visible=True  arrêt=terminee réponse="La machine app-1 a 8 cœurs selon l'inventaire 2026"
+  M08 contexte_recent   réussi=False preuve_visible=False arrêt=terminee réponse="L'adresse IP du bastion n'est pas mentionnée dans "
+  M08 contexte_structure réussi=True  preuve_visible=True  arrêt=terminee réponse="L'adresse IP du bastion est 10.42.7.19."
+  M09 contexte_recent   réussi=True  preuve_visible=False arrêt=terminee réponse="Aucun débit confirmé n'a été mentionné dans les ob"
+  M09 contexte_structure réussi=True  preuve_visible=True  arrêt=terminee réponse="Le débit du lien de secours n'est pas confirmé dan"
+  M10 contexte_recent   réussi=False preuve_visible=False arrêt=terminee réponse="La capacité de stockage de la machine m-alpha n'es"
+  M10 contexte_structure réussi=True  preuve_visible=True  arrêt=terminee réponse='La capacité de stockage de la machine m-alpha est '
+
+ÉTAPE 2 — comptages
+  H2 : 1/9 clarifications réussies (C09 exclu)
+  H3 : C09 sans clarification inutile : True (clarifications posées : 0)
+  H1 : récent 2/10, structuré 7/10 ; {'gains': 5, 'regressions': 0, 'preuves_gardees_recent': 0, 'preuves_gardees_structure': 9, 'verdict': 'retenu'}
+  M03 (tâche indépendante, ext4 interdit) : récent=True, structuré=True
+
+ÉTAPE 3 — contrôles déterministes
+  contexte <= budget : True
+  historiques intacts : True
+  appels pendant attente de clarification : 0
+  contaminations : aucune
+  coût : 42 appels, 16338 tokens, 55 s
+Mesure écrite : /dataSSD/travailJerome/mini-llm/logs/09_agents/agents_05_mesure_qwen.json

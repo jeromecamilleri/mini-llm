@@ -1,0 +1,10 @@
+DIAGNOSTIC — cible : CamUbuntu
+Question : Ma machine semble lente. Identifie les causes possibles.
+
+Outils appelés : uptime [ok], free [ok], df [ok]
+Issue de l'agent : arret (statut arretee, 5 pas)
+
+PAS DE RÉPONSE :
+répétition
+
+Coût Qwen : 5 appels, 4516 tokens ; total 8.8 s

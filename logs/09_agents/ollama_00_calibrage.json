@@ -1,0 +1,14 @@
+{
+  "lecture": {
+    "nb_mots": 1727,
+    "tokens": 3031,
+    "essais": 2,
+    "dans_la_tolerance": true
+  },
+  "redaction": {
+    "nb_mots": 544,
+    "tokens": 976,
+    "essais": 3,
+    "dans_la_tolerance": true
+  }
+}

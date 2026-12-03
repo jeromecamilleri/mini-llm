@@ -1,0 +1,15 @@
+ÉTAPE 1 — la consigne générée depuis le registre
+  outils : ['chercher', 'calculer'] ; problèmes détectés : aucun
+  consigne générée == consigne de la leçon 01 : True
+
+ÉTAPE 2 — rejeu des 4 dialogues (ancienne boucle contre nouvelle)
+  « Quelle est la planète la plus proche du Soleil ? » : pas=2, arrêt=réponse, résultat identique=True, messages identiques=True, égal à l'enregistré=True
+  « Combien font 17 fois 23 ? » : pas=2, arrêt=réponse, résultat identique=True, messages identiques=True, égal à l'enregistré=True
+  « Quel est le diamètre de Mercure en mètres ? » : pas=3, arrêt=réponse, résultat identique=True, messages identiques=True, égal à l'enregistré=True
+  « Qui a inventé le téléphone ? » : pas=2, arrêt=réponse, résultat identique=True, messages identiques=True, égal à l'enregistré=True
+
+ÉTAPE 3 — ajouter un outil sans toucher la boucle
+  lignes de la consigne qui mentionnent le nouvel outil :
+                         ou {"outil": "localiser_chat", "argument": "le chat"}
+    - localiser_chat : dit où dort un animal.
+  réponse='dans la cuisine', arrêt=réponse, observation='Le chat dort dans la cuisine.'

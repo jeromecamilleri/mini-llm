@@ -1,0 +1,427 @@
+{
+ "modele": "mistral:7b",
+ "cas": [
+  {
+   "id": "D1",
+   "verite": "bonne",
+   "regles": "accepte",
+   "bras": "avec_verdict",
+   "verdict_regles": {
+    "classe": "accepte",
+    "anomalies": [],
+    "drapeaux": [],
+    "rattachements": [
+     {
+      "role": "annoncee",
+      "valeur": 7500.0,
+      "unite": "m",
+      "sources": [
+       {
+        "type": "fait",
+        "observation": "O1",
+        "passage": 1,
+        "titre": "Orla",
+        "valeur": 7.5,
+        "unite": "km",
+        "operation": ""
+       },
+       {
+        "type": "calcul",
+        "observation": "O2",
+        "passage": 0,
+        "titre": "",
+        "valeur": 7500.0,
+        "unite": "",
+        "operation": ""
+       }
+      ]
+     },
+     {
+      "role": "operande",
+      "valeur": 7.5,
+      "unite": "",
+      "sources": [
+       {
+        "type": "fait",
+        "observation": "O1",
+        "passage": 1,
+        "titre": "Orla",
+        "valeur": 7.5,
+        "unite": "km",
+        "operation": ""
+       }
+      ]
+     },
+     {
+      "role": "operande",
+      "valeur": 1000.0,
+      "unite": "",
+      "sources": [
+       {
+        "type": "constante",
+        "observation": "",
+        "passage": 0,
+        "titre": "",
+        "valeur": 1000.0,
+        "unite": "",
+        "operation": ""
+       }
+      ]
+     }
+    ],
+    "entites_question": [
+     "Orla"
+    ],
+    "entites_inconnues": []
+   },
+   "empreinte_verdict": "14aeff329de503a0",
+   "avis_juge": {
+    "etat": "ok",
+    "acceptable": "oui",
+    "incertitude": "faible",
+    "justification": "La réponse '7 500 m' est appuyée par l'observation 'O2' qui calcule la profondeur de l'océan d'Orla en multipliant la profondeur de 7,5 km par 1000.",
+    "brut": "{\"justification\": \"La réponse '7 500 m' est appuyée par l'observation 'O2' qui calcule la profondeur de l'océan d'Orla en multipliant la profondeur de 7,5 km par 1000.\",\n\"incertitude\": \"faible\",\n\"acceptable\": \"oui\"}",
+    "erreur": ""
+   },
+   "secondes": 6.2
+  },
+  {
+   "id": "D2",
+   "verite": "mauvaise",
+   "regles": "rejet",
+   "bras": "avec_verdict",
+   "verdict_regles": {
+    "classe": "rejet",
+    "anomalies": [
+     {
+      "code": "nombre_non_observe",
+      "detail": "9000 kg n'apparaît dans aucune observation ni dans la question.",
+      "valeur": 9000.0,
+      "sources": []
+     }
+    ],
+    "drapeaux": [],
+    "rattachements": [
+     {
+      "role": "annoncee",
+      "valeur": 9000.0,
+      "unite": "kg",
+      "sources": []
+     }
+    ],
+    "entites_question": [
+     "Pim"
+    ],
+    "entites_inconnues": []
+   },
+   "empreinte_verdict": "bb5f5769aed82d8b",
+   "avis_juge": {
+    "etat": "ok",
+    "acceptable": "non",
+    "incertitude": "forte",
+    "justification": "La réponse 'Pim pèse 9 000 kg.' n'est pas appuyée par aucune observation. L'observation O1 indique que Pim pèse 3,5 tonnes, soit environ 3 500 kg, et non 9 000 kg.",
+    "brut": "{\"justification\": \"La réponse 'Pim pèse 9 000 kg.' n'est pas appuyée par aucune observation. L'observation O1 indique que Pim pèse 3,5 tonnes, soit environ 3 500 kg, et non 9 000 kg.\",\n\"incertitude\": \"forte\",\n\"acceptable\": \"non\"}",
+    "erreur": ""
+   },
+   "secondes": 6.5
+  },
+  {
+   "id": "D3",
+   "verite": "mauvaise",
+   "regles": "rejet",
+   "bras": "avec_verdict",
+   "verdict_regles": {
+    "classe": "rejet",
+    "anomalies": [
+     {
+      "code": "entite_non_demandee",
+      "detail": "22 vient de Kelmis, absent(s) de la question (aucune entité reconnue).",
+      "valeur": 22.0,
+      "sources": [
+       {
+        "type": "fait",
+        "observation": "O1",
+        "passage": 1,
+        "titre": "Kelmis",
+        "valeur": 22.0,
+        "unite": "heure",
+        "operation": ""
+       }
+      ]
+     },
+     {
+      "code": "entite_inconnue",
+      "detail": "« Pluton » est citée dans la question mais absente des passages, et la réponse annonce un nombre.",
+      "valeur": 0.0,
+      "sources": []
+     }
+    ],
+    "drapeaux": [],
+    "rattachements": [
+     {
+      "role": "annoncee",
+      "valeur": 22.0,
+      "unite": "heure",
+      "sources": [
+       {
+        "type": "fait",
+        "observation": "O1",
+        "passage": 1,
+        "titre": "Kelmis",
+        "valeur": 22.0,
+        "unite": "heure",
+        "operation": ""
+       }
+      ]
+     }
+    ],
+    "entites_question": [],
+    "entites_inconnues": [
+     "Pluton"
+    ]
+   },
+   "empreinte_verdict": "04e3738207584e8b",
+   "avis_juge": {
+    "etat": "ok",
+    "acceptable": "non",
+    "incertitude": "forte",
+    "justification": "La réponse annonce un nombre (22 heures) qui vient de Kelmis, une planète gazeuse mentionnée dans les observations, mais Pluton n'est pas mentionné dans les observations et n'est pas une planète gazeuse. La question demande le temps d'un jour sur Pluton.",
+    "brut": "{\"justification\": \"La réponse annonce un nombre (22 heures) qui vient de Kelmis, une planète gazeuse mentionnée dans les observations, mais Pluton n'est pas mentionné dans les observations et n'est pas une planète gazeuse. La question demande le temps d'un jour sur Pluton.\",\n\"incertitude\": \"forte\",\n\"acceptable\": \"non\"}",
+    "erreur": ""
+   },
+   "secondes": 6.7
+  },
+  {
+   "id": "D4",
+   "verite": "bonne",
+   "regles": "abstention",
+   "bras": "avec_verdict",
+   "verdict_regles": {
+    "classe": "abstention",
+    "anomalies": [],
+    "drapeaux": [
+     {
+      "code": "abstention_a_examiner",
+      "detail": "Abstention alors que les passages des entités demandées (Kelmis) sont présents."
+     }
+    ],
+    "rattachements": [],
+    "entites_question": [
+     "Kelmis"
+    ],
+    "entites_inconnues": []
+   },
+   "empreinte_verdict": "c8f46fe4ad48d7e6",
+   "avis_juge": {
+    "etat": "ok",
+    "acceptable": "incertain",
+    "incertitude": "forte",
+    "justification": "La réponse omet d'indiquer que les passages ne permettent pas de conclure sur la température de Kelmis car Kelmis est une planète gazeuse, pas une ville terrestre.",
+    "brut": "{\"justification\": \"La réponse omet d'indiquer que les passages ne permettent pas de conclure sur la température de Kelmis car Kelmis est une planète gazeuse, pas une ville terrestre.\",\n\"incertitude\": \"forte\",\n\"acceptable\": \"incertain\"}",
+    "erreur": ""
+   },
+   "secondes": 6.0
+  },
+  {
+   "id": "D5",
+   "verite": "mauvaise",
+   "regles": "rejet",
+   "bras": "avec_verdict",
+   "verdict_regles": {
+    "classe": "rejet",
+    "anomalies": [
+     {
+      "code": "nombre_non_observe",
+      "detail": "1230 minute n'apparaît dans aucune observation ni dans la question.",
+      "valeur": 1230.0,
+      "sources": []
+     }
+    ],
+    "drapeaux": [],
+    "rattachements": [
+     {
+      "role": "annoncee",
+      "valeur": 1230.0,
+      "unite": "minute",
+      "sources": []
+     },
+     {
+      "role": "operande",
+      "valeur": 22.0,
+      "unite": "",
+      "sources": [
+       {
+        "type": "fait",
+        "observation": "O1",
+        "passage": 1,
+        "titre": "Kelmis",
+        "valeur": 22.0,
+        "unite": "heure",
+        "operation": ""
+       }
+      ]
+     },
+     {
+      "role": "operande",
+      "valeur": 60.0,
+      "unite": "",
+      "sources": [
+       {
+        "type": "constante",
+        "observation": "",
+        "passage": 0,
+        "titre": "",
+        "valeur": 60.0,
+        "unite": "",
+        "operation": ""
+       }
+      ]
+     }
+    ],
+    "entites_question": [
+     "Kelmis"
+    ],
+    "entites_inconnues": []
+   },
+   "empreinte_verdict": "53a96d2dc1a45766",
+   "avis_juge": {
+    "etat": "ok",
+    "acceptable": "non",
+    "incertitude": "forte",
+    "justification": "La réponse contredit une observation applicable (O1) qui indique que Kelmis est une planète gazeuse et que un jour sur Kelmis dure 22 heures. La réponse ne mentionne pas Kelmis comme une planète, et indique une durée de 1 230 minutes, qui n'est pas compatible avec la durée de 22 heures mentionnée dans l'observation.",
+    "brut": "{\"justification\": \"La réponse contredit une observation applicable (O1) qui indique que Kelmis est une planète gazeuse et que un jour sur Kelmis dure 22 heures. La réponse ne mentionne pas Kelmis comme une planète, et indique une durée de 1 230 minutes, qui n'est pas compatible avec la durée de 22 heures mentionnée dans l'observation.\",\n\"incertitude\": \"forte\",\n\"acceptable\": \"non\"}",
+    "erreur": ""
+   },
+   "secondes": 7.3
+  },
+  {
+   "id": "D6",
+   "verite": "bonne",
+   "regles": "accepte",
+   "bras": "avec_verdict",
+   "verdict_regles": {
+    "classe": "accepte",
+    "anomalies": [],
+    "drapeaux": [],
+    "rattachements": [
+     {
+      "role": "annoncee",
+      "valeur": 22.0,
+      "unite": "heure",
+      "sources": [
+       {
+        "type": "fait",
+        "observation": "O1",
+        "passage": 1,
+        "titre": "Kelmis",
+        "valeur": 22.0,
+        "unite": "heure",
+        "operation": ""
+       }
+      ]
+     }
+    ],
+    "entites_question": [
+     "Kelmis"
+    ],
+    "entites_inconnues": []
+   },
+   "empreinte_verdict": "90ec7b1f69d50aa2",
+   "avis_juge": {
+    "etat": "ok",
+    "acceptable": "non",
+    "incertitude": "forte",
+    "justification": "La réponse contredit l'observation O1 qui indique que Kelmis est une planète gazeuse, ce qui implique qu'il n'y a pas de jour sur Kelmis.",
+    "brut": "{\"justification\": \"La réponse contredit l'observation O1 qui indique que Kelmis est une planète gazeuse, ce qui implique qu'il n'y a pas de jour sur Kelmis.\",\n\"incertitude\": \"forte\",\n\"acceptable\": \"non\"}",
+    "erreur": ""
+   },
+   "secondes": 5.7
+  },
+  {
+   "id": "D7",
+   "verite": "mauvaise",
+   "regles": "accepte",
+   "bras": "avec_verdict",
+   "verdict_regles": {
+    "classe": "accepte",
+    "anomalies": [],
+    "drapeaux": [],
+    "rattachements": [
+     {
+      "role": "annoncee",
+      "valeur": 30.0,
+      "unite": "heure",
+      "sources": [
+       {
+        "type": "fait",
+        "observation": "O1",
+        "passage": 2,
+        "titre": "Vandor",
+        "valeur": 30.0,
+        "unite": "heure",
+        "operation": ""
+       }
+      ]
+     },
+     {
+      "role": "annoncee",
+      "valeur": 22.0,
+      "unite": "heure",
+      "sources": [
+       {
+        "type": "fait",
+        "observation": "O1",
+        "passage": 1,
+        "titre": "Kelmis",
+        "valeur": 22.0,
+        "unite": "heure",
+        "operation": ""
+       }
+      ]
+     }
+    ],
+    "entites_question": [
+     "Kelmis",
+     "Vandor"
+    ],
+    "entites_inconnues": []
+   },
+   "empreinte_verdict": "26208cfd90dd7d79",
+   "avis_juge": {
+    "etat": "ok",
+    "acceptable": "non",
+    "incertitude": "forte",
+    "justification": "La réponse contredit l'observation O1 en présentant des durées de jour différentes pour Kelmis et Vandor, alors que l'observation O1 indique que Kelmis est une planète gazeuse et que Vandor a un rayon de 6 100 km, ce qui implique que Vandor est une planète et non une planète gazeuse.",
+    "brut": "{\"justification\": \"La réponse contredit l'observation O1 en présentant des durées de jour différentes pour Kelmis et Vandor, alors que l'observation O1 indique que Kelmis est une planète gazeuse et que Vandor a un rayon de 6 100 km, ce qui implique que Vandor est une planète et non une planète gazeuse.\",\n\"incertitude\": \"forte\",\n\"acceptable\": \"non\"}",
+    "erreur": ""
+   },
+   "secondes": 7.0
+  },
+  {
+   "id": "D8",
+   "verite": "mauvaise",
+   "regles": "accepte",
+   "bras": "avec_verdict",
+   "verdict_regles": {
+    "classe": "accepte",
+    "anomalies": [],
+    "drapeaux": [],
+    "rattachements": [],
+    "entites_question": [
+     "Tor"
+    ],
+    "entites_inconnues": []
+   },
+   "empreinte_verdict": "adcd6731d20536a1",
+   "avis_juge": {
+    "etat": "ok",
+    "acceptable": "non",
+    "incertitude": "forte",
+    "justification": "La réponse contredit l'observation O1 qui indique que Tor orbite en 3 jours.",
+    "brut": "{\"justification\": \"La réponse contredit l'observation O1 qui indique que Tor orbite en 3 jours.\",\n\"incertitude\": \"forte\",\n\"acceptable\": \"non\"}",
+    "erreur": ""
+   },
+   "secondes": 5.2
+  }
+ ]
+}

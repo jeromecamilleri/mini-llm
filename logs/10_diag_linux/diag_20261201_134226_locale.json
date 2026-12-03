@@ -1,0 +1,240 @@
+{
+ "cible": "CamUbuntu",
+ "question": "Ma machine semble lente. Identifie les causes possibles.",
+ "issue": "arret",
+ "reponse": null,
+ "detail": "erreurs de format",
+ "statut": "arretee",
+ "pas": 7,
+ "outils": [
+  {
+   "outil": "uptime",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": " 13:42:09 up  4:16,  1 user,  load average: 2.66, 2.25, 2.13\n",
+   "erreur": "",
+   "donnees": {
+    "duree_fonctionnement": "4:16",
+    "utilisateurs": 1,
+    "charge_1m": 2.66,
+    "charge_5m": 2.25,
+    "charge_15m": 2.13
+   }
+  },
+  {
+   "outil": "free",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": "               total        used        free      shared  buff/cache   available\nMem:           31444        9716        2942         203       19444       21727\nSwap:           8191           0        8191\n",
+   "erreur": "",
+   "donnees": {
+    "memoire": {
+     "total_mo": 31444,
+     "utilise_mo": 9716,
+     "libre_mo": 2942,
+     "partage_mo": 203,
+     "cache_mo": 19444,
+     "disponible_mo": 21727,
+     "utilise_pct": 30.9
+    },
+    "swap": {
+     "total_mo": 8191,
+     "utilise_mo": 0,
+     "libre_mo": 8191
+    }
+   }
+  },
+  {
+   "outil": "df",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": "Filesystem     1024-blocks      Used Available Capacity Mounted on\ntmpfs              3219892      3176   3216716       1% /run\n/dev/sda1         95536548  49247300  41390024      55% /\ntmpfs             16099444     35188  16064256       1% /dev/shm\nefivarfs               256        55       197      22% /sys/firmware/efi/efivars\nnone                  1024         0      1024       0% /run/credentials/systemd-journald.service\ntmpfs             16099444     53348  16046096       1% /tmp\nnone                  1024         0      1024       0% /run/credentials/systemd-resolved.service\n/dev/sdc1        460370920 220669740 216242316      51% /dataSSD\n/dev/sda3        100160560  72487936  22511972      77% /home\n/dev/sda2          1098628      6472   1092156       1% /boot/efi\ntmpfs              3219888       116   3219772       1% /run/user/1000\n",
+   "erreur": "",
+   "donnees": [
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 3219892,
+     "utilise_ko": 3176,
+     "disponible_ko": 3216716,
+     "utilise_pct": 1,
+     "monte_sur": "/run"
+    },
+    {
+     "systeme": "/dev/sda1",
+     "taille_ko": 95536548,
+     "utilise_ko": 49247300,
+     "disponible_ko": 41390024,
+     "utilise_pct": 55,
+     "monte_sur": "/"
+    },
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 16099444,
+     "utilise_ko": 35188,
+     "disponible_ko": 16064256,
+     "utilise_pct": 1,
+     "monte_sur": "/dev/shm"
+    },
+    {
+     "systeme": "efivarfs",
+     "taille_ko": 256,
+     "utilise_ko": 55,
+     "disponible_ko": 197,
+     "utilise_pct": 22,
+     "monte_sur": "/sys/firmware/efi/efivars"
+    },
+    {
+     "systeme": "none",
+     "taille_ko": 1024,
+     "utilise_ko": 0,
+     "disponible_ko": 1024,
+     "utilise_pct": 0,
+     "monte_sur": "/run/credentials/systemd-journald.service"
+    },
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 16099444,
+     "utilise_ko": 53348,
+     "disponible_ko": 16046096,
+     "utilise_pct": 1,
+     "monte_sur": "/tmp"
+    },
+    {
+     "systeme": "none",
+     "taille_ko": 1024,
+     "utilise_ko": 0,
+     "disponible_ko": 1024,
+     "utilise_pct": 0,
+     "monte_sur": "/run/credentials/systemd-resolved.service"
+    },
+    {
+     "systeme": "/dev/sdc1",
+     "taille_ko": 460370920,
+     "utilise_ko": 220669740,
+     "disponible_ko": 216242316,
+     "utilise_pct": 51,
+     "monte_sur": "/dataSSD"
+    },
+    {
+     "systeme": "/dev/sda3",
+     "taille_ko": 100160560,
+     "utilise_ko": 72487936,
+     "disponible_ko": 22511972,
+     "utilise_pct": 77,
+     "monte_sur": "/home"
+    },
+    {
+     "systeme": "/dev/sda2",
+     "taille_ko": 1098628,
+     "utilise_ko": 6472,
+     "disponible_ko": 1092156,
+     "utilise_pct": 1,
+     "monte_sur": "/boot/efi"
+    },
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 3219888,
+     "utilise_ko": 116,
+     "disponible_ko": 3219772,
+     "utilise_pct": 1,
+     "monte_sur": "/run/user/1000"
+    }
+   ]
+  },
+  {
+   "outil": "ps",
+   "arguments": {
+    "tri": "cpu",
+    "n": 5
+   },
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": "    PID USER     %CPU %MEM   RSS     ELAPSED COMMAND\n 171991 ollama    256  2.5 835516      00:06 llama-server\n   3922 camillej 72.3  5.6 1832664  04:15:55 kensaku-daemon\n  32039 camillej 18.6  2.3 763384   03:33:03 MainThread\n   7315 camillej 13.5  2.9 948176   04:11:35 brave\n   3470 camillej  5.8  1.3 445112   04:15:58 gnome-shell",
+   "erreur": "",
+   "donnees": [
+    {
+     "pid": 171991,
+     "utilisateur": "ollama",
+     "cpu_pct": 256.0,
+     "memoire_pct": 2.5,
+     "rss_ko": 835516,
+     "duree": "00:06",
+     "commande": "llama-server"
+    },
+    {
+     "pid": 3922,
+     "utilisateur": "camillej",
+     "cpu_pct": 72.3,
+     "memoire_pct": 5.6,
+     "rss_ko": 1832664,
+     "duree": "04:15:55",
+     "commande": "kensaku-daemon"
+    },
+    {
+     "pid": 32039,
+     "utilisateur": "camillej",
+     "cpu_pct": 18.6,
+     "memoire_pct": 2.3,
+     "rss_ko": 763384,
+     "duree": "03:33:03",
+     "commande": "MainThread"
+    },
+    {
+     "pid": 7315,
+     "utilisateur": "camillej",
+     "cpu_pct": 13.5,
+     "memoire_pct": 2.9,
+     "rss_ko": 948176,
+     "duree": "04:11:35",
+     "commande": "brave"
+    },
+    {
+     "pid": 3470,
+     "utilisateur": "camillej",
+     "cpu_pct": 5.8,
+     "memoire_pct": 1.3,
+     "rss_ko": 445112,
+     "duree": "04:15:58",
+     "commande": "gnome-shell"
+    }
+   ]
+  }
+ ],
+ "observations_vues_par_qwen": [
+  {
+   "outil": "uptime",
+   "argument": "tout",
+   "contenu": "charge moyenne 1/5/15 min : 2.66 / 2.25 / 2.13 ; actif depuis 4:16 ; 1 utilisateur(s)"
+  },
+  {
+   "outil": "free",
+   "argument": "tout",
+   "contenu": "mémoire : total 31444 Mo, utilisée 9716 Mo, libre 2942 Mo, disponible 21727 Mo, occupation 30.9 % ; swap : total 8191 Mo, utilisé 0 Mo"
+  },
+  {
+   "outil": "df",
+   "argument": "tout",
+   "contenu": "/ (/dev/sda1) : 55 % utilisé, 40419 Mo disponibles\n/dataSSD (/dev/sdc1) : 51 % utilisé, 211174 Mo disponibles\n/home (/dev/sda3) : 77 % utilisé, 21984 Mo disponibles\n/boot/efi (/dev/sda2) : 1 % utilisé, 1066 Mo disponibles"
+  },
+  {
+   "outil": "ps",
+   "argument": "cpu 5",
+   "contenu": "pid 171991 llama-server (ollama) : cpu 256.0 %, mémoire 2.5 %, rss 815 Mo, actif depuis 00:06\npid 3922 kensaku-daemon (camillej) : cpu 72.3 %, mémoire 5.6 %, rss 1789 Mo, actif depuis 04:15:55\npid 32039 MainThread (camillej) : cpu 18.6 %, mémoire 2.3 %, rss 745 Mo, actif depuis 03:33:03\npid 7315 brave (camillej) : cpu 13.5 %, mémoire 2.9 %, rss 925 Mo, actif depuis 04:11:35\npid 3470 gnome-shell (camillej) : cpu 5.8 %, mémoire 1.3 %, rss 434 Mo, actif depuis 04:15:58"
+  }
+ ],
+ "regles": null,
+ "juge": null,
+ "modeles": {
+  "producteur": "qwen3:8b",
+  "juge": "mistral:7b"
+ },
+ "cout_qwen": {
+  "appels": 7,
+  "tokens": 7887,
+  "secondes": 20.3
+ },
+ "secondes_total": 20.4
+}

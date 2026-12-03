@@ -59,6 +59,16 @@ class ParametreSpec:
     minimum: int = None
     maximum: int = None
 
+    def resume(self):
+        """Nom suivi des valeurs permises lues sur la fiche elle-même (choix, bornes) : une seule source de vérité."""
+        if self.choix:
+            return f"{self.nom} ∈ {{{', '.join(map(str, self.choix))}}}"
+        if self.minimum is not None and self.maximum is not None:
+            return f"{self.nom} {self.minimum}..{self.maximum}"
+        if self.maximum is not None:
+            return f"{self.nom} ≤ {self.maximum} car."
+        return self.nom
+
 
 @dataclass(frozen=True)
 class Capacite:
@@ -76,7 +86,7 @@ class Capacite:
 
     def resume(self):
         """Ligne compacte pour le prompt : le modèle voit nom, ressource, actions, pas le code."""
-        params = ", ".join(p.nom for p in self.parametres) or "aucun"
+        params = ", ".join(p.resume() for p in self.parametres) or "aucun"
         marque = " GÉNÉRIQUE" if self.generique else ""
         argument = f" Argument : {self.syntaxe_argument}." if self.syntaxe_argument else ""
         return (f"{self.nom} [{self.ressource} : {'/'.join(self.actions)}{marque}] paramètres : {params}. "

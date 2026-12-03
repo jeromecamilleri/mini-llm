@@ -1,0 +1,31 @@
+ÉTAPE 1 — une anomalie à la fois, faux modèle (le motif d'arrêt est-il celui qu'on a prévu ?)
+  anomalie                         attendu            obtenu             pas  appels outil  statuts
+  JSON tronqué puis correct        réponse            réponse              2             0  json_invalide,reponse
+  réponse ET outil dans l'objet    réponse            réponse              2             0  reponse_et_outil,reponse
+  argument de mauvais type         réponse            réponse              2             0  mauvais_type,reponse
+  outil inconnu                    réponse            réponse              2             0  inconnu,reponse
+  panne transitoire (reprise)      réponse            réponse              2             2  ok,reponse
+  panne permanente                 réponse            réponse              2             1  panne,reponse
+  sortie d'outil vide              réponse            réponse              2             1  vide,reponse
+  sortie d'outil volumineuse       réponse            réponse              2             1  ok,reponse
+  appel identique répété           répétition         répétition           3             1  ok,répété,répété
+  cycle A-B-A-B                    répétition         répétition           4             2  ok,ok,répété,répété
+  trois erreurs de format          erreurs de format  erreurs de format    3             0  aucun_json,json_invalide,aucun_json
+  jamais de réponse                limite de pas      limite de pas        6             6  ok,ok,ok,ok,ok,ok
+  échéance dépassée                échéance           échéance             3             2  ok,ok,échéance
+  panne du modèle                  panne du modèle    panne du modèle      1             0  panne du modèle
+  motifs conformes : 14/14
+
+ÉTAPE 2 — le calcul borné refuse AVANT de calculer
+  17*23                = 391
+  9**9**9              refusé (ValueError : exposant trop grand (plus de 100))
+  2**101               refusé (ValueError : exposant trop grand (plus de 100))
+  1/0                  refusé (ZeroDivisionError : division by zero)
+  (-8)**0.5            refusé (ValueError : résultat hors limites)
+  11111111111111111111 refusé (ValueError : expression trop longue (plus de 60 caractères))
+
+ÉTAPE 3 — ce que ces contrôles ne font pas
+  - Une observation non vide peut être hors sujet : seule la leçon 06 (vérification) s'en occupe.
+  - Un JSON correct n'est pas une réponse juste : le format est vérifié, pas les faits.
+  - L'échéance n'interrompt pas une fonction bloquée : seules les opérations locales sont bornées.
+  - Un appel identique répété est toujours refusé : valable ici car les outils n'ont pas d'état.

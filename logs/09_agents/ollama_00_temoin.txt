@@ -1,0 +1,6 @@
+Décalage des graines : 3379589 (aucun prompt identique à ceux d'un lancement précédent)
+ÉTAPE 1 — témoin à num_ctx = 8192, seul. Déchargement, puis vérification de la mémoire libre.
+  mémoire libre : 7672 MiB (minimum 7168)
+  prompt 6 000 tokens : annoncés 5936, repère retrouvé True, chargement 2.2 s
+  /api/ps : {"modeles": [{"name": "qwen3:8b", "size": 6194766806, "size_vram": 6194766806, "residence_complete": true, "context_length": 8192, "expires_at": "2026-11-29T12:07:56.883024539+01:00"}]}
+  rechargement à num_ctx = 4096 (mesuré à part) : 2.5 s

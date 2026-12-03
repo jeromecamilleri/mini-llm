@@ -1,0 +1,40 @@
+ÉTAPE 1 — les 8 tâches (corpus inventé : Qwen ne peut pas répondre de mémoire)
+  A1 [conversion] attendu    4800000 ; recherches min. 1 ; Quel est le diamètre de la planète Zorax en mètres ?
+  A2 [conversion] attendu       1800 ; recherches min. 1 ; Combien de minutes dure un jour sur Vandor ?
+  A3 [conversion] attendu      12000 ; recherches min. 1 ; Quelle est la profondeur maximale de l'océan de Nimra en mètres ?
+  A4 [conversion] attendu     3500.0 ; recherches min. 1 ; Combien pèse la lune Pim en kilogrammes ?
+  B1 [écart     ] attendu       3700 ; recherches min. 2 ; De combien de kilomètres le rayon de Vandor dépasse-t-il celui de Zorax ?
+  B2 [écart     ] attendu          8 ; recherches min. 2 ; Combien d'heures de plus dure un jour sur Vandor que sur Kelmis ?
+  B3 [écart     ] attendu        4.5 ; recherches min. 2 ; De combien de kilomètres l'océan de Nimra est-il plus profond que celui d'Orla ?
+  B4 [écart     ] attendu        4.5 ; recherches min. 2 ; De combien de tonnes la lune Tor est-elle plus lourde que la lune Pim ?
+
+ÉTAPE 2 — la recherche simulée et la lecture d'un plan (démonstration, sans modèle)
+  recherche « rayon Zorax » :
+    [1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km.
+    [2] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes.
+    [3] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures.
+  lire_plan('{"plan": ["chercher le rayon", "doubler puis '...) -> ('plan', ['chercher le rayon', 'doubler puis convertir en mètres'])
+  lire_plan('{"plan": ["une seule étape"]}'...) -> ('erreur', 'nombre_d_etapes')
+
+ÉTAPE 3 — mesure avec Qwen : chaque tâche sans plan, puis avec plan
+  A1 sans plan : réussi=True  arrêt=réponse         appels outils=1 tokens=  590   4.7 s  (sans plan)
+  A1 avec plan : réussi=False arrêt=réponse         appels outils=1 tokens=  831   3.2 s  (plan valide)
+  A2 sans plan : réussi=False arrêt=réponse         appels outils=1 tokens=  542   1.3 s  (sans plan)
+  A2 avec plan : réussi=False arrêt=réponse         appels outils=1 tokens=  774   2.5 s  (plan valide)
+  A3 sans plan : réussi=True  arrêt=réponse         appels outils=1 tokens=  591   2.1 s  (sans plan)
+  A3 avec plan : réussi=True  arrêt=réponse         appels outils=1 tokens=  847   2.9 s  (plan valide)
+  A4 sans plan : réussi=False arrêt=réponse         appels outils=1 tokens=  523   1.5 s  (sans plan)
+  A4 avec plan : réussi=False arrêt=réponse         appels outils=1 tokens=  809   2.7 s  (plan valide)
+  B1 sans plan : réussi=True  arrêt=réponse         appels outils=1 tokens=  589   2.0 s  (sans plan)
+  B1 avec plan : réussi=True  arrêt=réponse         appels outils=3 tokens= 1952   4.8 s  (plan valide)
+  B2 sans plan : réussi=True  arrêt=réponse         appels outils=1 tokens=  585   2.1 s  (sans plan)
+  B2 avec plan : réussi=True  arrêt=réponse         appels outils=3 tokens= 1910   4.6 s  (plan valide)
+  B3 sans plan : réussi=True  arrêt=réponse         appels outils=1 tokens=  601   2.1 s  (sans plan)
+  B3 avec plan : réussi=True  arrêt=réponse         appels outils=3 tokens= 2003   5.5 s  (plan valide)
+  B4 sans plan : réussi=True  arrêt=réponse         appels outils=1 tokens=  553   1.8 s  (sans plan)
+  B4 avec plan : réussi=True  arrêt=réponse         appels outils=2 tokens= 1244   3.9 s  (plan valide)
+
+ÉTAPE 4 — comparaison et règle de décision
+  sans plan: réussis 6/8, appels inutiles 0, dépendances respectées 0, tokens médians 587, secondes médianes 2.0
+  avec plan: réussis 5/8, appels inutiles 0, dépendances respectées 4, tokens médians 1046, secondes médianes 3.6
+  gains 0, régressions 1, surcoût médian 90% -> VERDICT : négatif

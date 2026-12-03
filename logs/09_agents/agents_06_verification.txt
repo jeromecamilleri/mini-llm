@@ -1,0 +1,42 @@
+ÉTAPE 1 — 06.1 : candidats écrits à la main, contrôlés par des règles (aucun modèle, aucun GPU)
+  cas                                          réponse                        vraiment juste verdict
+  correcte                                     'Le diamètre de Zorax est de ' True           accepté
+  correcte, source [1]                         '4 800 000 m [1]'              True           accepté
+  correcte, source par titre                   '4 800 000 m (source : Zorax)' True           accepté
+  unité incorrecte                             '4 800 000 km'                 False          REFUSÉ unite_absente
+  nombre contradictoire                        '4 800 m'                      False          REFUSÉ nombre_contradictoire
+  source inexistante                           '4 800 000 m [7]'              True           REFUSÉ source_inexistante
+  source reçue mais non justificative          '4 800 000 m [3]'              True           REFUSÉ source_non_justificative
+  réponse vide                                 ''                             False          REFUSÉ reponse_vide
+  juste mais conversion de tête (faux rejet)   '3 500 kg'                     True           REFUSÉ nombre_non_observe
+  fausse mais cohérente (erreur manquée)       '12 200 000 m'                 False          accepté
+  verdicts conformes à ce qui était écrit avant : 10/10
+  À lire : la conversion « de tête » est juste mais refusée (faux rejet) ; la planète erronée est fausse mais
+  acceptée (erreur manquée) : le vérificateur contrôle la cohérence avec les observations, pas le sens.
+
+ÉTAPE 2 — 06.2 : rejet puis correction, faux modèle (A1 : « diamètre de Zorax en mètres »)
+  sans correction, unité fausse      -> arrêt rejet    réponse None             appels modèle 3
+  une correction, réussie            -> arrêt réponse  réponse '4 800 000 m'    appels modèle 4
+      message envoyé pour corriger : Réponse refusée par le contrôle : La question demande une réponse en mètres ; la tienne n'en contient pas. Corrige-la, en utilisant les outils si nécessaire, puis réponds par une seule ligne JSON.
+  une correction, mais même erreur   -> arrêt rejet    réponse None             appels modèle 4
+      message envoyé pour corriger : Réponse refusée par le contrôle : La question demande une réponse en mètres ; la tienne n'en contient pas. Corrige-la, en utilisant les outils si nécessaire, puis réponds par une seule ligne JSON.
+
+ÉTAPE 3 — 06.3 : mesure avec Qwen, mêmes 8 tâches ; `sans` puis `correction`, `rejet` hors ligne
+  A1 sans : juste  'Le diamètre de la planète Zorax es'   | rejet : aucune nombre_non_observe         | correction : aucune (1er candidat juste, refus nombre_non_observe) tokens 590/1593
+  A2 sans : fausse '30 heures'                            | rejet : aucune unite_absente              | correction : aucune (1er candidat fausse, refus unite_absente) tokens 542/1479
+  A3 sans : juste  "La profondeur maximale de l'océan "   | rejet : aucune nombre_non_observe         | correction : aucune (1er candidat juste, refus nombre_non_observe) tokens 591/1676
+  A4 sans : fausse 'La lune Pim pèse 3,5 tonnes.'         | rejet : aucune unite_absente              | correction : aucune (1er candidat fausse, refus unite_absente) tokens 523/918
+  B1 sans : juste  'Le rayon de Vandor dépasse celui d'   | rejet : aucune nombre_non_observe         | correction : juste  (1er candidat juste, refus nombre_non_observe) tokens 589/1571
+  B2 sans : juste  'Un jour sur Vandor dure 30 heures,'   | rejet : aucune nombre_non_observe         | correction : juste  (1er candidat juste, refus nombre_non_observe) tokens 585/1546
+  B3 sans : juste  "L'océan de Nimra est plus profond "   | rejet : aucune nombre_non_observe         | correction : juste  (1er candidat juste, refus nombre_non_observe) tokens 601/1566
+  B4 sans : juste  'La lune Tor est plus lourde que la'   | rejet : aucune nombre_non_observe         | correction : juste  (1er candidat juste, refus nombre_non_observe) tokens 553/1452
+
+ÉTAPE 4 — comparaison et règle de décision
+  sans      : justes 6, fausses 2, aucune 0
+  rejet     : justes 0, fausses 0, aucune 8
+  correction: justes 4, fausses 0, aucune 4
+  vérificateur sur les candidats de `sans` : erreurs détectées 2, manquées 0, faux rejets 6
+  correction : réussies 0, réponses dégradées 2 ; premier candidat identique à `sans` : 8/8
+  coût : tokens sans 4574, correction 11801 (surcoût 158%) ; secondes sans 18.0, correction 29.1
+  VERDICT rejet : négatif (fausses évitées 2, justes perdues 6)
+  VERDICT correction : négatif

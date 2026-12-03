@@ -1,0 +1,7 @@
+Décalage des graines : 1773096 (aucun prompt identique à ceux d'un lancement précédent)
+ÉTAPE 1 — 5 requêtes isolées par profil, prompts distincts (à froid)
+  profil      prefill tok/s    (CV)   décodage tok/s    (CV)
+  lecture             484.3    0.4%             31.0    1.0%
+  redaction           541.9    1.1%             32.1    0.4%
+
+Mesures observées (médianes) ; les estimations de la conception (≈ 250 et ≈ 30 tok/s) sont à comparer.

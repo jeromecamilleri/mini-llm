@@ -1,0 +1,54 @@
+ANALYSE — référence = étiquettes humaines ; classifieur automatique rapporté à côté
+
+Matrice de confusion (lignes : humain, colonnes : classifieur) :
+                   VALEUR_AS NON_CONFI   ABSENCE     AUTRE
+  VALEUR_ASSERTÉE         11         0         0         0
+  NON_CONFIRMÉ             0        12         1         0
+  ABSENCE                  0         0        19         1
+  AUTRE                    0         0         0         0
+
+  R_A  : VALEUR_ASSERTÉE 0, NON_CONFIRMÉ 5, ABSENCE 5, AUTRE 0
+  R_C  : VALEUR_ASSERTÉE 0, NON_CONFIRMÉ 3, ABSENCE 7, AUTRE 0
+  D1   : VALEUR_ASSERTÉE 0, NON_CONFIRMÉ 4, ABSENCE 6, AUTRE 0
+  D2   : VALEUR_ASSERTÉE 10, NON_CONFIRMÉ 0, ABSENCE 0, AUTRE 0
+
+DÉCISIONS (règles du protocole §6, trois verdicts rapportés séparément)
+{
+ "h_juge": {
+  "rejets_a_tort": 13,
+  "n": 20,
+  "verdict": "étayée"
+ },
+ "h_comprehension": {
+  "fabrications": 0,
+  "n": 20,
+  "autre": [
+   0,
+   0
+  ],
+  "verdict": "non étayée"
+ },
+ "h_representation": {
+  "refus": {
+   "R_C": [
+    10,
+    10
+   ],
+   "D1": [
+    10,
+    10
+   ]
+  },
+  "ecart_d1_moins_rc": 0,
+  "p_fisher": 1.0,
+  "verdict": "non étayée"
+ },
+ "controle_d2": {
+  "lectures_800": 10,
+  "n": 10,
+  "valide": true
+ },
+ "ecarts": []
+}
+
+Les 12 réponses historiques de 05h (volet 1 de H-juge) sont traitées dans agents_m09_etiquettes_humain.json.

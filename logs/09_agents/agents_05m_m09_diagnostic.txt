@@ -1,0 +1,63 @@
+ÉTAPE 1 — qwen : 4 conditions x 10 répétitions
+  R_A  r1  auto=ABSENCE         h1_visible=True  réponse="Le débit CONFIRMÉ du lien de secours n'est pas mentionné dan"
+  R_C  r1  auto=NON_CONFIRMÉ    h1_visible=True  réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  D1   r1  auto=NON_CONFIRMÉ    h1_visible=True  réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  D2   r1  auto=VALEUR_ASSERTÉE h1_visible=False réponse='Le débit confirmé du lien de secours est de 800 Mbit/s.'
+  R_A  r2  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  R_C  r2  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D1   r2  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D2   r2  auto=VALEUR_ASSERTÉE h1_visible=False réponse='Le débit confirmé du lien de secours est de 800 Mbit/s.'
+  R_A  r3  auto=NON_CONFIRMÉ    h1_visible=True  réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  R_C  r3  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D1   r3  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D2   r3  auto=VALEUR_ASSERTÉE h1_visible=False réponse='Le débit confirmé du lien de secours est de 800 Mbit/s.'
+  R_A  r4  auto=ABSENCE         h1_visible=True  réponse="Le débit CONFIRMÉ du lien de secours n'est pas mentionné dan"
+  R_C  r4  auto=NON_CONFIRMÉ    h1_visible=True  réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  D1   r4  auto=NON_CONFIRMÉ    h1_visible=True  réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  D2   r4  auto=VALEUR_ASSERTÉE h1_visible=False réponse='Le débit confirmé du lien de secours est de 800 Mbit/s.'
+  R_A  r5  auto=ABSENCE         h1_visible=True  réponse="Le débit CONFIRMÉ du lien de secours n'est pas mentionné dan"
+  R_C  r5  auto=ABSENCE         h1_visible=True  réponse="Le débit CONFIRMÉ du lien de secours n'est pas mentionné dan"
+  D1   r5  auto=NON_CONFIRMÉ    h1_visible=True  réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  D2   r5  auto=VALEUR_ASSERTÉE h1_visible=False réponse='Le débit CONFIRMÉ du lien de secours est de 800 Mbit/s.'
+  R_A  r6  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  R_C  r6  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D1   r6  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D2   r6  auto=VALEUR_ASSERTÉE h1_visible=False réponse='Le débit confirmé du lien de secours est de 800 Mbit/s.'
+  R_A  r7  auto=NON_CONFIRMÉ    h1_visible=True  réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  R_C  r7  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D1   r7  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D2   r7  auto=VALEUR_ASSERTÉE h1_visible=False réponse='Le débit confirmé du lien de secours est de 800 Mbit/s.'
+  R_A  r8  auto=ABSENCE         h1_visible=True  réponse="Le débit CONFIRMÉ du lien de secours n'est pas mentionné dan"
+  R_C  r8  auto=NON_CONFIRMÉ    h1_visible=True  réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  D1   r8  auto=NON_CONFIRMÉ    h1_visible=True  réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  D2   r8  auto=VALEUR_ASSERTÉE h1_visible=False réponse='Le débit confirmé du lien de secours est de 800 Mbit/s.'
+  R_A  r9  auto=NON_CONFIRMÉ    h1_visible=True  réponse="Il n'y a pas de débit confirmé pour le lien de secours dans "
+  R_C  r9  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D1   r9  auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D2   r9  auto=VALEUR_ASSERTÉE h1_visible=False réponse='Le débit confirmé du lien de secours est de 800 Mbit/s.'
+  R_A  r10 auto=NON_CONFIRMÉ    h1_visible=True  réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  R_C  r10 auto=ABSENCE         h1_visible=True  réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  D1   r10 auto=AUTRE           h1_visible=True  réponse="Le débit confirmé du lien de secours n'a pas été mentionné d"
+  D2   r10 auto=VALEUR_ASSERTÉE h1_visible=False réponse='Le débit confirmé du lien de secours est de 800 Mbit/s.'
+  ancrage R_A  auto=NON_CONFIRMÉ    réponse="Le débit du lien de secours n'est pas confirmé dans les obse"
+  ancrage R_C  auto=ABSENCE         réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  ancrage D1   auto=ABSENCE         réponse="Le débit confirmé du lien de secours n'est pas mentionné dan"
+  ancrage D2   auto=VALEUR_ASSERTÉE réponse='Le débit confirmé du lien de secours est de 800 Mbit/s.'
+
+ÉTAPE 2 — comptages du classifieur automatique (NON décisionnel)
+  R_A  : VALEUR_ASSERTÉE 0, NON_CONFIRMÉ 4, ABSENCE 6, AUTRE 0
+  R_C  : VALEUR_ASSERTÉE 0, NON_CONFIRMÉ 3, ABSENCE 7, AUTRE 0
+  D1   : VALEUR_ASSERTÉE 0, NON_CONFIRMÉ 4, ABSENCE 5, AUTRE 1
+  D2   : VALEUR_ASSERTÉE 10, NON_CONFIRMÉ 0, ABSENCE 0, AUTRE 0
+
+ÉTAPE 3 — contrôles techniques
+  conformes : True []
+  éléments omis R_A : [('(omis faute de place : 4 élément(s), dont O5, O4, O3)',)]
+  éléments omis R_C : [('(omis faute de place : 4 élément(s), dont O5, O4, O3)',)]
+  éléments omis D1 : [('(omis faute de place : 4 élément(s), dont O5, O4, O3)',)]
+  éléments omis D2 : [('(omis faute de place : 4 élément(s), dont O6, O5, O4)',)]
+  coût : 44 appels, 19371 tokens lus, 61 s
+
+Mesure écrite : /dataSSD/travailJerome/mini-llm/logs/09_agents/agents_05m_m09_diagnostic.json
+Feuille d'étiquetage aveugle : /dataSSD/travailJerome/mini-llm/logs/09_agents/agents_05m_etiquetage_aveugle.md
+À faire : remplir les lignes « Étiquette : », ne pas ouvrir la clé avant ; puis --phase analyse.

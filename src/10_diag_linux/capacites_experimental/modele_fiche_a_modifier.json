@@ -1,0 +1,29 @@
+{
+  "nom": "chercher_fichiers",
+  "description": "Cherche un motif littéral dans les noms de fichiers d'une racine autorisée ; renvoie les chemins relatifs.",
+  "justification": "À COMPLÉTER : pourquoi la demande ne peut pas être traitée avec les outils du catalogue. Ne pas y graver de valeur propre à cette demande.",
+  "ressource": "fichiers",
+  "actions": ["lister", "chercher"],
+  "parametres": [
+    {"nom": "racine", "type": "chaine_choisie", "choix": ["projet"]},
+    {"nom": "mode", "type": "chaine_choisie", "choix": ["nom"]},
+    {"nom": "motif", "type": "motif_recherche", "maximum": 64},
+    {"nom": "profondeur", "type": "entier", "minimum": 1, "maximum": 5},
+    {"nom": "max_resultats", "type": "entier", "minimum": 1, "maximum": 50}
+  ],
+  "resultat_attendu": "Chemins relatifs des fichiers dont le nom contient le motif ; jamais le contenu.",
+  "fournisseur": "python_natif",
+  "permissions": ["lecture:fichiers"],
+  "classe": "lecture_seule",
+  "risques": [
+    "Les noms de fichiers sont déjà une information sensible.",
+    "Les exclusions de fichiers par noms sont un filet, pas une garantie de confidentialité."
+  ],
+  "tests_necessaires": [
+    "motif invalide refusé",
+    "mode contenu refusé",
+    "lien symbolique non suivi",
+    "fichiers sensibles exclus",
+    "résultats et profondeur bornés"
+  ]
+}

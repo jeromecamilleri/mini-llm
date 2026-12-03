@@ -1,0 +1,58 @@
+Décalage des graines : 5756396 (aucun prompt identique à ceux d'un lancement précédent)
+Journal : contexte total = 4096, créneaux = 1
+Mémoire GPU avant : {'memoire_utilisee_mib': 332, 'memoire_libre_mib': 7772, 'memoire_totale_mib': 8192, 'utilisation_pct': 2}
+  [1/40] lecture N=1 rép 1 : T_conc 7.6 s
+  [2/40] redaction N=2 rép 3 : T_conc 9.5 s, T_seq 7.3 s
+  [3/40] lecture N=3 rép 3 : T_conc 23.1 s, T_seq 23.1 s
+  [4/40] redaction N=1 rép 2 : T_conc 4.2 s
+  [5/40] redaction N=2 rép 5 : T_conc 7.7 s, T_seq 9.3 s
+  [6/40] lecture N=4 rép 1 : T_conc 31.9 s, T_seq 31.6 s
+  [7/40] redaction N=4 rép 4 : T_conc 14.3 s, T_seq 15.0 s
+  [8/40] redaction N=3 rép 5 : T_conc 11.3 s, T_seq 12.1 s
+  [9/40] lecture N=1 rép 2 : T_conc 7.9 s
+  [10/40] redaction N=1 rép 1 : T_conc 5.0 s
+  [11/40] lecture N=2 rép 3 : T_conc 15.9 s, T_seq 15.8 s
+  [12/40] lecture N=2 rép 1 : T_conc 16.1 s, T_seq 16.2 s
+  [13/40] lecture N=3 rép 1 : T_conc 24.0 s, T_seq 23.6 s
+  [14/40] lecture N=3 rép 4 : T_conc 23.7 s, T_seq 23.6 s
+  [15/40] lecture N=3 rép 5 : T_conc 23.8 s, T_seq 23.6 s
+  [16/40] redaction N=4 rép 3 : T_conc 14.9 s, T_seq 15.9 s
+  [17/40] redaction N=1 rép 3 : T_conc 3.7 s
+  [18/40] redaction N=4 rép 5 : T_conc 14.4 s, T_seq 15.1 s
+  [19/40] redaction N=1 rép 4 : T_conc 3.5 s
+  [20/40] lecture N=4 rép 3 : T_conc 31.7 s, T_seq 31.4 s
+  [21/40] lecture N=2 rép 4 : T_conc 15.7 s, T_seq 16.0 s
+  [22/40] redaction N=4 rép 1 : T_conc 17.4 s, T_seq 14.5 s
+  [23/40] lecture N=1 rép 4 : T_conc 7.8 s
+  [24/40] redaction N=3 rép 4 : T_conc 12.0 s, T_seq 10.7 s
+  [25/40] lecture N=2 rép 5 : T_conc 15.8 s, T_seq 15.7 s
+  [26/40] lecture N=1 rép 5 : T_conc 7.9 s
+  [27/40] redaction N=4 rép 2 : T_conc 13.6 s, T_seq 15.0 s
+  [28/40] lecture N=2 rép 2 : T_conc 15.8 s, T_seq 15.8 s
+  [29/40] redaction N=2 rép 4 : T_conc 7.6 s, T_seq 7.1 s
+  [30/40] lecture N=4 rép 4 : T_conc 31.7 s, T_seq 31.8 s
+  [31/40] lecture N=3 rép 2 : T_conc 24.0 s, T_seq 23.9 s
+  [32/40] redaction N=3 rép 1 : T_conc 11.4 s, T_seq 11.4 s
+  [33/40] lecture N=4 rép 5 : T_conc 31.7 s, T_seq 31.6 s
+  [34/40] redaction N=2 rép 1 : T_conc 7.0 s, T_seq 8.5 s
+  [35/40] redaction N=3 rép 2 : T_conc 12.4 s, T_seq 12.0 s
+  [36/40] redaction N=3 rép 3 : T_conc 12.6 s, T_seq 12.2 s
+  [37/40] lecture N=4 rép 2 : T_conc 31.7 s, T_seq 31.9 s
+  [38/40] lecture N=1 rép 3 : T_conc 8.0 s
+  [39/40] redaction N=2 rép 2 : T_conc 9.3 s, T_seq 7.1 s
+  [40/40] redaction N=1 rép 5 : T_conc 3.9 s
+
+ÉTAPE 2 — résumé (NP=1, 5 répétitions)
+  profil     N  S médian    S min–max  CV Tconc  CV Tseq  tok/s agrégé  pic VRAM  GPU max
+  lecture    1         —            —      2.0%        —           6.1      5815      100
+  lecture    2      1.00    0.99–1.02      1.1%     1.4%           5.9      5853      100
+  lecture    3      0.99    0.98–1.00      1.5%     1.2%           6.0      5828      100
+  lecture    4      1.00    0.99–1.01      0.3%     0.6%           6.0      5830      100
+  redaction  1         —            —     13.9%        —          15.7      5828      100
+  redaction  2      0.93    0.76–1.21     13.5%    12.7%          15.8      5815      100
+  redaction  3      0.97    0.89–1.08      5.2%     5.5%          15.9      5815      100
+  redaction  4      1.05    0.83–1.10      9.8%     3.5%          14.8      5828      100
+
+Séquence et simultané : mêmes tailles, prompts distincts. « GPU max » = pic d'utilisation relevé (un échantillon, pas une preuve de saturation).
+
+NP=1 : S ≈ 1 attendu (les requêtes font la queue) ; sert de témoin de la méthode, sans verdict.

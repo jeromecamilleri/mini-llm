@@ -1,0 +1,12 @@
+DIAGNOSTIC — cible : CamUbuntu
+Question : Ma machine semble lente. Identifie les causes possibles.
+
+Outils appelés : uptime [ok], free [ok], df [ok], ps {'tri': 'cpu', 'n': 5} [ok]
+Issue de l'agent : reponse (statut terminee, 6 pas)
+
+RÉPONSE DE QWEN (inchangée) :
+Cause probable : Charge CPU élevée due à des processus gourmands. Preuves : pid 155955 (ollama) : cpu 138.0 % (ps), pid 3922 (kensaku-daemon) : cpu 72.6 % (ps). Éléments normaux : mémoire disponible 21230 Mo (free), swap non utilisé (free). Limites : charge moyenne élevée 2.42/2.3 (uptime).
+
+Contrôle Python (annotation) : aucune anomalie
+
+Coût Qwen : 6 appels, 6463 tokens ; total 16.3 s

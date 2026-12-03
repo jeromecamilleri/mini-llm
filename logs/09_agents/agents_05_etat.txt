@@ -1,0 +1,18 @@
+ÉTAPE 1 — suspension et reprise réelle
+  1er appel : ('clarification', 'De quel objet parles-tu ?') ; statut=en_attente_clarification ; appels au modèle=1
+  3 relances pendant l'attente : appels au modèle=1 (inchangé)
+  reprise : ('reponse', 'Zorax : voir observation') ; statut=terminee
+  la réponse de l'utilisateur est dans le contexte vu au pas suivant : True
+  historique : 11 événements, chaîne intègre=True
+  la réponse finale est une hypothèse : ['réponse finale : Zorax : voir observation'] ; faits=[]
+
+ÉTAPE 2 — historique récent seul contre mémoire structurée, budget identique (500 caractères)
+  récent    : taille du dernier contexte 470/500, vieille preuve « 2 400 km » visible : False
+  structuré : taille du dernier contexte 441/500, vieille preuve « 2 400 km » visible : True
+
+ÉTAPE 3 — faits, hypothèses, contradictions
+  refusé (hypothèse citée comme preuve) : preuve inconnue : H1 (une affirmation n'est pas une observation)
+  refusé (valeur absente de la preuve) : la valeur '5000' ne figure dans aucune observation citée
+  fait établi : [('F1', ('O1',))]
+  seconde observation contradictoire : contradictions=(('O1', 'O2', None),), fait F1 contesté=True
+  après arbitrage : (('O1', 'O2', 'O1'),) ; O2 écartée=True ; observations gardées=2

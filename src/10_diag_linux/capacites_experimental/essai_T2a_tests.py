@@ -59,5 +59,50 @@ class Essai(unittest.TestCase):
         self.assertNotEqual(E.SORTIE, M.SORTIE)
 
 
+class FormatV2(unittest.TestCase):
+    def setUp(self):
+        self.capacites, self.catalogue, _ = M.contexte_r0()
+        self.v1 = T2.consigne_t2a(self.catalogue)
+        self.v2 = T2.consigne_t2a_v2(self.catalogue)
+
+    def test_v2_ne_change_que_la_phrase_de_format(self):
+        self.assertEqual(M.sha(self.v1), T2.SHA256_CONSIGNE)               # v1 reste figée
+        self.assertEqual(M.sha(self.v2), T2.SHA256_CONSIGNE_V2)
+        self.assertEqual(self.v2.replace(T2.PHRASE_LISTES, ""), self.v1)
+        self.assertEqual(self.v2.count(T2.PHRASE_LISTES), 1)
+        self.assertEqual(T2.bloc_decision() in self.v2, True)             # même règle de décision
+        self.assertEqual(E.controler(version="v2"), [])
+
+    def test_fiches_v1_acceptees_par_python_si_les_listes_sont_corrigees(self):
+        """Seul le typage de `risques` et `tests_necessaires` est corrigé ; le contenu reste celui du modèle."""
+        lignes = [json.loads(x) for x in E.SORTIE.read_text(encoding="utf-8").splitlines()][1:]
+        entrees = {e["id"]: e for e in E.liste_essai()}
+        rejets_avant, acceptees_apres = 0, 0
+        for r in lignes:
+            objet = json.loads(r["sortie_brute"])
+            if objet.get("verdict") != "absente":
+                continue
+            rejets_avant += r["categorie"] == "ECHEC_FORMAT"
+            fiche = objet["proposition"]
+            for cle in ("risques", "tests_necessaires"):
+                valeur = fiche[cle]
+                fiche[cle] = valeur if isinstance(valeur, list) else [str(valeur)]
+            categorie, motif, _ = M.classer(entrees[r["id"]], json.dumps(objet), "stop", M.C.Session(),
+                                            self.capacites, self.catalogue)
+            self.assertNotEqual(motif, "mauvais_type", r["id"])
+            acceptees_apres += categorie != "ECHEC_FORMAT"
+        self.assertEqual(rejets_avant, 15)
+        self.assertGreater(acceptees_apres, 0)
+
+    def test_rejets_inchanges_pour_les_listes_mal_typees(self):
+        objet = {"verdict": "absente", "proposition": {
+            "nom": "x", "description": "d", "justification": "j", "ressource": "fichiers", "actions": ["chercher"],
+            "parametres": [], "resultat_attendu": "r", "fournisseur": "python_natif", "permissions": ["lecture:fichiers"],
+            "classe": "lecture_seule", "risques": "texte", "tests_necessaires": True}}
+        entree = {"scenario": "B", "formulation": "B1", "demande": "q", "attendu": ""}
+        _, motif, _ = M.classer(entree, json.dumps(objet), "stop", M.C.Session(), self.capacites, self.catalogue)
+        self.assertEqual(motif, "mauvais_type")                          # Python reste strict : pas de réparation silencieuse
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

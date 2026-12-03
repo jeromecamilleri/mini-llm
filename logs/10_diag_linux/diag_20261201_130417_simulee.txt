@@ -1,0 +1,10 @@
+DIAGNOSTIC — cible : srv-prod-01
+Question : Mon serveur srv-prod-01 semble lent depuis ce matin. Peux-tu identifier la cause ?
+
+Outils appelés : uptime [ok], free [ok], df [ok]
+Issue de l'agent : arret (statut arretee, 6 pas)
+
+PAS DE RÉPONSE :
+erreurs de format
+
+Coût Qwen : 6 appels, 4036 tokens ; total 10.5 s

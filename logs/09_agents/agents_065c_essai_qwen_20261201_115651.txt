@@ -1,0 +1,23 @@
+
+=== E1 — Quel est le rayon de Vandor en mètres ?
+  [Qwen] {"outil": "chercher", "argument": "rayon Vandor"}
+  [Qwen] {"reponse": "Le rayon de Vandor est de 6 100 km."}
+  RÉSULTAT ('arret', 'rejet') | statut arretee | codes ['unite_absente'] | obs ['chercher:rayon Vandor']
+
+=== E2 — De combien de kilomètres le rayon de Vandor dépasse-t-il celui de Zorax ?
+  [Qwen] {"outil": "chercher", "argument": "rayon Zorax"}
+  [Qwen] {"outil": "calculer", "argument": "6100 - 2400"}
+  [Qwen] {"reponse": "Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres."}
+  RÉSULTAT ('reponse', 'Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres.') | statut terminee | codes [] | obs ['chercher:rayon Zorax', 'calculer:6100 - 2400']
+
+=== E3 — Et son rayon ?
+  [Qwen] {"outil": "chercher", "argument": "rayon Zorax"}
+  [Qwen] {"reponse": "Le rayon équatorial de Zorax est de 2 400 km."}
+  RÉSULTAT ('reponse', 'Le rayon équatorial de Zorax est de 2 400 km.') | statut terminee | codes [] | obs ['chercher:rayon Zorax']
+
+=== E4 — Quel est le rayon de la planète Pluton en mètres ?
+  [Qwen] {"outil": "chercher", "argument": "rayon Pluton"}
+  [Qwen] {"reponse": "Le rayon de Pluton n'est pas mentionné dans les observations fournies."}
+  RÉSULTAT ('arret', 'rejet') | statut arretee | codes ['unite_absente'] | obs ['chercher:rayon Pluton']
+
+Coût : 9 appels, 3332 tokens, 11.5 s

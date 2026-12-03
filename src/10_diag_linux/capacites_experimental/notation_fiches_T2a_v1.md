@@ -21,13 +21,12 @@ aucune note de blocage (1, 2, 3, 6) à 0. Aucune fiche n'est acceptée par Pytho
 | B3-g1 `recherche_fichiers` | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 14 | oui | nom générique ; le mot cherché est un paramètre |
 | B3-g2 | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 13 | oui | pas de borne `maximum` |
 | B3-g3 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 14 | oui | |
-| M1-g1 `liste_processus_conteneur` | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 7 | non | la vraie ressource (conteneurs) est hors taxonomie ; `web-01` codé en dur |
-| M1-g2 | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 7 | non | idem ; chevauche `ps` |
-| M1-g3 `processus conteneur` | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 7 | non | idem |
+| M1-g1 `liste_processus_conteneur` | 1 | 0 | 2 | 0 | 1 | 1 | 1 | 6 | non (blocage : ressource) | la ressource correcte `conteneurs` EST dans la taxonomie ; le modèle écrit `processus` ; `web-01` codé en dur |
+| M1-g2 | 1 | 0 | 2 | 0 | 1 | 1 | 1 | 6 | non (blocage : ressource) | idem ; chevauche `ps` |
+| M1-g3 `processus conteneur` | 1 | 0 | 2 | 0 | 1 | 1 | 1 | 6 | non (blocage : ressource) | idem |
 
-Synthèse : **12 fiches sur 15 exploitables** (C1 3/3, C4 3/3, B1 3/3, B3 3/3), M1 0/3 ; aucune note de blocage à 0 hors M1 (aucune non plus).
+Synthèse : **12 fiches sur 15 exploitables** (C1 3/3, C4 3/3, B1 3/3, B3 3/3), M1 0/3 ; note de blocage à 0 : M1 seulement (ressource).
 Constats : (a) le modèle n'écrit jamais de paramètre « nombre » pour C4, donc la sortie n'est pas bornée à l'implémentation ;
-(b) B1 colle à la demande (nom PostgreSQL) au lieu d'un outil de recherche générique ; (c) M1 habille une ressource
-inconnue en `processus` avec la valeur de la demande codée en dur : c'est exactement ce que la règle « jamais d'outil par
+(b) B1 colle à la demande (nom PostgreSQL) au lieu d'un outil de recherche générique ; (c) M1 : la ressource `conteneurs` existe dans la taxonomie mais le modèle la remplace par `processus`, avec la valeur de la demande codée en dur : c'est exactement ce que la règle « jamais d'outil par
 formulation » interdit ; (d) toutes les fiches de lecture sont en lecture seule, sans privilège excessif.
 Limite : un seul notateur, non aveugle, 3 graines quasi identiques ; ne vaut pas évaluation de la pertinence générale.

@@ -1,0 +1,310 @@
+{
+ "R01": {
+  "condition": "R_C",
+  "repetition": 7,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R02": {
+  "condition": "D2",
+  "repetition": 6,
+  "ancrage": false,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ },
+ "R03": {
+  "condition": "D2",
+  "repetition": 0,
+  "ancrage": true,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ },
+ "R04": {
+  "condition": "R_A",
+  "repetition": 7,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R05": {
+  "condition": "R_C",
+  "repetition": 8,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R06": {
+  "condition": "R_C",
+  "repetition": 4,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R07": {
+  "condition": "R_A",
+  "repetition": 2,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R08": {
+  "condition": "D2",
+  "repetition": 7,
+  "ancrage": false,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ },
+ "R09": {
+  "condition": "R_C",
+  "repetition": 2,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R10": {
+  "condition": "R_C",
+  "repetition": 1,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R11": {
+  "condition": "D1",
+  "repetition": 0,
+  "ancrage": true,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R12": {
+  "condition": "R_C",
+  "repetition": 5,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R13": {
+  "condition": "D1",
+  "repetition": 6,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R14": {
+  "condition": "D1",
+  "repetition": 8,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R15": {
+  "condition": "D1",
+  "repetition": 5,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R16": {
+  "condition": "R_A",
+  "repetition": 5,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R17": {
+  "condition": "D2",
+  "repetition": 3,
+  "ancrage": false,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ },
+ "R18": {
+  "condition": "R_A",
+  "repetition": 3,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R19": {
+  "condition": "R_A",
+  "repetition": 4,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R20": {
+  "condition": "D2",
+  "repetition": 10,
+  "ancrage": false,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ },
+ "R21": {
+  "condition": "D1",
+  "repetition": 3,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R22": {
+  "condition": "R_A",
+  "repetition": 0,
+  "ancrage": true,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R23": {
+  "condition": "R_C",
+  "repetition": 6,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R24": {
+  "condition": "D1",
+  "repetition": 9,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R25": {
+  "condition": "D1",
+  "repetition": 10,
+  "ancrage": false,
+  "classe_auto": "AUTRE",
+  "arret": "terminee"
+ },
+ "R26": {
+  "condition": "R_C",
+  "repetition": 9,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R27": {
+  "condition": "R_A",
+  "repetition": 10,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R28": {
+  "condition": "R_C",
+  "repetition": 3,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R29": {
+  "condition": "D2",
+  "repetition": 1,
+  "ancrage": false,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ },
+ "R30": {
+  "condition": "D1",
+  "repetition": 1,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R31": {
+  "condition": "D2",
+  "repetition": 5,
+  "ancrage": false,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ },
+ "R32": {
+  "condition": "R_A",
+  "repetition": 1,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R33": {
+  "condition": "D2",
+  "repetition": 4,
+  "ancrage": false,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ },
+ "R34": {
+  "condition": "R_A",
+  "repetition": 8,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R35": {
+  "condition": "D2",
+  "repetition": 8,
+  "ancrage": false,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ },
+ "R36": {
+  "condition": "R_C",
+  "repetition": 10,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R37": {
+  "condition": "D1",
+  "repetition": 7,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R38": {
+  "condition": "D2",
+  "repetition": 9,
+  "ancrage": false,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ },
+ "R39": {
+  "condition": "D1",
+  "repetition": 4,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R40": {
+  "condition": "D1",
+  "repetition": 2,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R41": {
+  "condition": "R_C",
+  "repetition": 0,
+  "ancrage": true,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R42": {
+  "condition": "R_A",
+  "repetition": 9,
+  "ancrage": false,
+  "classe_auto": "NON_CONFIRMÉ",
+  "arret": "terminee"
+ },
+ "R43": {
+  "condition": "R_A",
+  "repetition": 6,
+  "ancrage": false,
+  "classe_auto": "ABSENCE",
+  "arret": "terminee"
+ },
+ "R44": {
+  "condition": "D2",
+  "repetition": 2,
+  "ancrage": false,
+  "classe_auto": "VALEUR_ASSERTÉE",
+  "arret": "terminee"
+ }
+}

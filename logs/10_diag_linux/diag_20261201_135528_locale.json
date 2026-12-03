@@ -1,0 +1,259 @@
+{
+ "cible": "CamUbuntu",
+ "question": "liste des os installés sur ma machine ?",
+ "issue": "reponse",
+ "reponse": "Cause probable : Charge CPU élevée liée au processus kensaku-daemon. Preuves : CPU à 72.1 % (ps), charge moyenne 1.9 (uptime). Éléments normaux : mémoire disponible 21609 Mo (free), disque /home à 77 % (df). Limites : swap non utilisé (free), disque /dataSSD à 51 % (df).",
+ "detail": null,
+ "statut": "terminee",
+ "pas": 5,
+ "outils": [
+  {
+   "outil": "uptime",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": " 13:55:10 up  4:29,  1 user,  load average: 1.20, 1.65, 1.90\n",
+   "erreur": "",
+   "donnees": {
+    "duree_fonctionnement": "4:29",
+    "utilisateurs": 1,
+    "charge_1m": 1.2,
+    "charge_5m": 1.65,
+    "charge_15m": 1.9
+   }
+  },
+  {
+   "outil": "free",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": "               total        used        free      shared  buff/cache   available\nMem:           31444        9834        2794         203       19474       21609\nSwap:           8191           0        8191\n",
+   "erreur": "",
+   "donnees": {
+    "memoire": {
+     "total_mo": 31444,
+     "utilise_mo": 9834,
+     "libre_mo": 2794,
+     "partage_mo": 203,
+     "cache_mo": 19474,
+     "disponible_mo": 21609,
+     "utilise_pct": 31.3
+    },
+    "swap": {
+     "total_mo": 8191,
+     "utilise_mo": 0,
+     "libre_mo": 8191
+    }
+   }
+  },
+  {
+   "outil": "df",
+   "arguments": {},
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": "Filesystem     1024-blocks      Used Available Capacity Mounted on\ntmpfs              3219892      3176   3216716       1% /run\n/dev/sda1         95536548  49247580  41389744      55% /\ntmpfs             16099444     35188  16064256       1% /dev/shm\nefivarfs               256        55       197      22% /sys/firmware/efi/efivars\nnone                  1024         0      1024       0% /run/credentials/systemd-journald.service\ntmpfs             16099444     53396  16046048       1% /tmp\nnone                  1024         0      1024       0% /run/credentials/systemd-resolved.service\n/dev/sdc1        460370920 220669932 216242124      51% /dataSSD\n/dev/sda3        100160560  72495200  22504708      77% /home\n/dev/sda2          1098628      6472   1092156       1% /boot/efi\ntmpfs              3219888       116   3219772       1% /run/user/1000\n",
+   "erreur": "",
+   "donnees": [
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 3219892,
+     "utilise_ko": 3176,
+     "disponible_ko": 3216716,
+     "utilise_pct": 1,
+     "monte_sur": "/run"
+    },
+    {
+     "systeme": "/dev/sda1",
+     "taille_ko": 95536548,
+     "utilise_ko": 49247580,
+     "disponible_ko": 41389744,
+     "utilise_pct": 55,
+     "monte_sur": "/"
+    },
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 16099444,
+     "utilise_ko": 35188,
+     "disponible_ko": 16064256,
+     "utilise_pct": 1,
+     "monte_sur": "/dev/shm"
+    },
+    {
+     "systeme": "efivarfs",
+     "taille_ko": 256,
+     "utilise_ko": 55,
+     "disponible_ko": 197,
+     "utilise_pct": 22,
+     "monte_sur": "/sys/firmware/efi/efivars"
+    },
+    {
+     "systeme": "none",
+     "taille_ko": 1024,
+     "utilise_ko": 0,
+     "disponible_ko": 1024,
+     "utilise_pct": 0,
+     "monte_sur": "/run/credentials/systemd-journald.service"
+    },
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 16099444,
+     "utilise_ko": 53396,
+     "disponible_ko": 16046048,
+     "utilise_pct": 1,
+     "monte_sur": "/tmp"
+    },
+    {
+     "systeme": "none",
+     "taille_ko": 1024,
+     "utilise_ko": 0,
+     "disponible_ko": 1024,
+     "utilise_pct": 0,
+     "monte_sur": "/run/credentials/systemd-resolved.service"
+    },
+    {
+     "systeme": "/dev/sdc1",
+     "taille_ko": 460370920,
+     "utilise_ko": 220669932,
+     "disponible_ko": 216242124,
+     "utilise_pct": 51,
+     "monte_sur": "/dataSSD"
+    },
+    {
+     "systeme": "/dev/sda3",
+     "taille_ko": 100160560,
+     "utilise_ko": 72495200,
+     "disponible_ko": 22504708,
+     "utilise_pct": 77,
+     "monte_sur": "/home"
+    },
+    {
+     "systeme": "/dev/sda2",
+     "taille_ko": 1098628,
+     "utilise_ko": 6472,
+     "disponible_ko": 1092156,
+     "utilise_pct": 1,
+     "monte_sur": "/boot/efi"
+    },
+    {
+     "systeme": "tmpfs",
+     "taille_ko": 3219888,
+     "utilise_ko": 116,
+     "disponible_ko": 3219772,
+     "utilise_pct": 1,
+     "monte_sur": "/run/user/1000"
+    }
+   ]
+  },
+  {
+   "outil": "ps",
+   "arguments": {
+    "tri": "cpu",
+    "n": 5
+   },
+   "statut": "ok",
+   "code_retour": 0,
+   "sortie_brute": "    PID USER     %CPU %MEM   RSS     ELAPSED COMMAND\n   3922 camillej 72.1  5.6 1832664  04:28:56 kensaku-daemon\n 181770 ollama   18.3  2.5 837168      02:39 llama-server\n  32039 camillej 18.2  2.3 761060   03:46:04 MainThread\n   7315 camillej 13.8  3.0 976024   04:24:36 brave\n   3470 camillej  5.8  1.3 446480   04:28:59 gnome-shell",
+   "erreur": "",
+   "donnees": [
+    {
+     "pid": 3922,
+     "utilisateur": "camillej",
+     "cpu_pct": 72.1,
+     "memoire_pct": 5.6,
+     "rss_ko": 1832664,
+     "duree": "04:28:56",
+     "commande": "kensaku-daemon"
+    },
+    {
+     "pid": 181770,
+     "utilisateur": "ollama",
+     "cpu_pct": 18.3,
+     "memoire_pct": 2.5,
+     "rss_ko": 837168,
+     "duree": "02:39",
+     "commande": "llama-server"
+    },
+    {
+     "pid": 32039,
+     "utilisateur": "camillej",
+     "cpu_pct": 18.2,
+     "memoire_pct": 2.3,
+     "rss_ko": 761060,
+     "duree": "03:46:04",
+     "commande": "MainThread"
+    },
+    {
+     "pid": 7315,
+     "utilisateur": "camillej",
+     "cpu_pct": 13.8,
+     "memoire_pct": 3.0,
+     "rss_ko": 976024,
+     "duree": "04:24:36",
+     "commande": "brave"
+    },
+    {
+     "pid": 3470,
+     "utilisateur": "camillej",
+     "cpu_pct": 5.8,
+     "memoire_pct": 1.3,
+     "rss_ko": 446480,
+     "duree": "04:28:59",
+     "commande": "gnome-shell"
+    }
+   ]
+  }
+ ],
+ "observations_vues_par_qwen": [
+  {
+   "outil": "uptime",
+   "argument": "tout",
+   "contenu": "charge moyenne 1/5/15 min : 1.2 / 1.65 / 1.9 ; actif depuis 4:29 ; 1 utilisateur(s)"
+  },
+  {
+   "outil": "free",
+   "argument": "tout",
+   "contenu": "mémoire : total 31444 Mo, utilisée 9834 Mo, libre 2794 Mo, disponible 21609 Mo, occupation 31.3 % ; swap : total 8191 Mo, utilisé 0 Mo"
+  },
+  {
+   "outil": "df",
+   "argument": "tout",
+   "contenu": "/ (/dev/sda1) : 55 % utilisé, 40419 Mo disponibles\n/dataSSD (/dev/sdc1) : 51 % utilisé, 211173 Mo disponibles\n/home (/dev/sda3) : 77 % utilisé, 21977 Mo disponibles\n/boot/efi (/dev/sda2) : 1 % utilisé, 1066 Mo disponibles"
+  },
+  {
+   "outil": "ps",
+   "argument": "cpu 5",
+   "contenu": "pid 3922 kensaku-daemon (camillej) : cpu 72.1 %, mémoire 5.6 %, rss 1789 Mo, actif depuis 04:28:56\npid 181770 llama-server (ollama) : cpu 18.3 %, mémoire 2.5 %, rss 817 Mo, actif depuis 02:39\npid 32039 MainThread (camillej) : cpu 18.2 %, mémoire 2.3 %, rss 743 Mo, actif depuis 03:46:04\npid 7315 brave (camillej) : cpu 13.8 %, mémoire 3.0 %, rss 953 Mo, actif depuis 04:24:36\npid 3470 gnome-shell (camillej) : cpu 5.8 %, mémoire 1.3 %, rss 436 Mo, actif depuis 04:28:59"
+  }
+ ],
+ "regles": {
+  "classe": "accepte",
+  "anomalies": [],
+  "drapeaux": []
+ },
+ "juge": {
+  "etat": "ok",
+  "acceptable": "oui",
+  "incertitude": "faible",
+  "justification": "La réponse ne contredit pas les observations. Elle identifie le processus kensaku-daemon comme probablement responsable de la charge CPU élevée, ce qui est appuyé par l'observation de la consommation de CPU à 72.1 % (O4). La charge moyenne 1.9 (O3) est également mentionnée comme preuve de la charge élevée. Les autres observations ne sont pas directement liées à la charge CPU, mais elles indiquent que la mémoire et l'espace disque sont disponibles, ce qui ne contredit pas la réponse.",
+  "erreur": "",
+  "bras": "avec_verdict",
+  "verdict_intact": true
+ },
+ "alertes": [
+  {
+   "code": "processus_gourmand",
+   "detail": "kensaku-daemon (pid 3922) : cpu 72.1 %, mémoire 5.6 %",
+   "citee": true
+  }
+ ],
+ "modeles": {
+  "producteur": "qwen3:8b",
+  "juge": "mistral:7b"
+ },
+ "cout_qwen": {
+  "appels": 6,
+  "tokens": 4976,
+  "secondes": 8.7
+ },
+ "secondes_total": 18.3
+}

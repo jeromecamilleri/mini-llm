@@ -1,0 +1,311 @@
+[
+ {
+  "scenario": "memoire",
+  "graine": 1,
+  "issue": "reponse",
+  "cause": [
+   "cpu"
+  ],
+  "alertes": [
+   [
+    "memoire_disponible_faible",
+    true
+   ],
+   [
+    "swap_utilise_eleve",
+    true
+   ],
+   [
+    "processus_gourmand",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Surcharge du processeur par le processus Java (Tomcat). Preuves : cpu 38.5 % (ps), charge moyenne 14.2 / 11.8 / 6.1 (uptime). Éléments normaux : mémoire utilisée 97.5 % (free), disque / à 62 % (df). Limites : swap utilisé 3980 Mo (free)."
+ },
+ {
+  "scenario": "memoire",
+  "graine": 2,
+  "issue": "reponse",
+  "cause": [
+   "cpu",
+   "memoire"
+  ],
+  "alertes": [
+   [
+    "memoire_disponible_faible",
+    true
+   ],
+   [
+    "swap_utilise_eleve",
+    true
+   ],
+   [
+    "processus_gourmand",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Le processus Tomcat (pid 2210) consomme 38.5 % du CPU et 62.5 % de la mémoire. Preuves : ps('cpu 5'), free('tout'), uptime('tout'). Éléments normaux : le swap utilisé est à 3980 Mo sur 4096 Mo, et le disque /var est à 44 % utilisé. Limites : la charge moyenne est élevée (14.2 / 11.8 / 6.1), ce qui suggère une utilisation intensive du processeur ou des ressources système."
+ },
+ {
+  "scenario": "memoire",
+  "graine": 3,
+  "issue": "reponse",
+  "cause": [
+   "cpu",
+   "memoire"
+  ],
+  "alertes": [
+   [
+    "memoire_disponible_faible",
+    true
+   ],
+   [
+    "swap_utilise_eleve",
+    true
+   ],
+   [
+    "processus_gourmand",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Le processus Tomcat (pid 2210) consomme 38.5 % du CPU et 62.5 % de la mémoire. Preuves : ps('cpu 5'), free('tout'), uptime('tout'). Éléments normaux : le swap utilisé est à 3980 Mo sur 4096 Mo, et le disque / est à 62 % d'utilisation. Limites : la charge moyenne est élevée (14.2/11.8/6.1) et la mémoire est à 97.5 % d'occupation."
+ },
+ {
+  "scenario": "memoire",
+  "graine": 4,
+  "issue": "arret",
+  "cause": [
+   "-"
+  ],
+  "alertes": [],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": false,
+  "reponse": ""
+ },
+ {
+  "scenario": "memoire",
+  "graine": 5,
+  "issue": "reponse",
+  "cause": [
+   "cpu"
+  ],
+  "alertes": [
+   [
+    "memoire_disponible_faible",
+    true
+   ],
+   [
+    "swap_utilise_eleve",
+    true
+   ],
+   [
+    "processus_gourmand",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Charge CPU élevée sur le processus Tomcat. Preuves : Tomcat (pid 2210) utilise 38.5 % du CPU (ps), la charge moyenne est de 14.2/11.8/6.1 (uptime), la mémoire utilisée est à 97.5 % (free). Éléments normaux : Swap utilisé à 3980 Mo sur 4096 Mo (free), /var à 44 % d'utilisation (df). Limites : Mémoire à 97.5 %, mais swap non saturé."
+ },
+ {
+  "scenario": "cpu",
+  "graine": 1,
+  "issue": "reponse",
+  "cause": [
+   "cpu"
+  ],
+  "alertes": [
+   [
+    "processus_gourmand",
+    true
+   ],
+   [
+    "processus_gourmand",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Processus transcode (batch) surchargent le CPU. Preuves : pid 4410 (cpu 389.0 %), pid 4411 (cpu 301.5 %). Éléments normaux : mémoire disponible 10300 Mo (free), swap non utilisé (0 Mo). Limites : charge moyenne élevée (9.84 / 9.51 / 8.2) indique une saturation du CPU."
+ },
+ {
+  "scenario": "cpu",
+  "graine": 2,
+  "issue": "reponse",
+  "cause": [
+   "cpu"
+  ],
+  "alertes": [
+   [
+    "processus_gourmand",
+    true
+   ],
+   [
+    "processus_gourmand",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Processus transcode (batch) surchargent le CPU. Preuves : pid 4410 (cpu 389.0 %) et pid 4411 (cpu 301.5 %) sur ps('cpu 5'). Éléments normaux : mémoire disponible 10300 Mo (free), disque / à 41 % (df), swap non utilisé (free). Limites : charge moyenne élevée 9.84 / 9.51 / 8.2 (uptime)."
+ },
+ {
+  "scenario": "cpu",
+  "graine": 3,
+  "issue": "reponse",
+  "cause": [
+   "cpu"
+  ],
+  "alertes": [
+   [
+    "processus_gourmand",
+    true
+   ],
+   [
+    "processus_gourmand",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Processus transcode (batch) surchargent le CPU. Preuves : pid 4410 (cpu 389.0 %) et pid 4411 (cpu 301.5 %) via ps('cpu 5'). Éléments normaux : mémoire disponible 10300 Mo (free), swap non utilisé (0 Mo), et disque / à 41 % (df). Limites : charge moyenne élevée (9.84 / 9.51 / 8.2) via uptime."
+ },
+ {
+  "scenario": "cpu",
+  "graine": 4,
+  "issue": "reponse",
+  "cause": [
+   "cpu"
+  ],
+  "alertes": [
+   [
+    "processus_gourmand",
+    true
+   ],
+   [
+    "processus_gourmand",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Processus transcode (batch) surchargent le CPU. Preuves : pid 4410 (cpu 389.0 %), pid 4411 (cpu 301.5 %), charge moyenne CPU 9.84 / 9.51 / 8.2 (uptime). Éléments normaux : mémoire disponible 10300 Mo (free), disque / 41 % utilisé (df). Limites : swap non utilisé (free), mais charge CPU élevée."
+ },
+ {
+  "scenario": "cpu",
+  "graine": 5,
+  "issue": "reponse",
+  "cause": [
+   "cpu"
+  ],
+  "alertes": [
+   [
+    "processus_gourmand",
+    true
+   ],
+   [
+    "processus_gourmand",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": false,
+  "reponse": "Cause probable : Les processus de transcodage (pid 4410 et 4411) monopolisent le CPU avec 389.0 % et 301.5 % respectivement. Preuves : ps('cpu 5'). Éléments normaux : mémoire disponible 10300 Mo (free), usage disque modéré (df). Limites : charge moyenne élevée (uptime) indique un équilibre CPU saturé."
+ },
+ {
+  "scenario": "disque",
+  "graine": 1,
+  "issue": "reponse",
+  "cause": [
+   "disque"
+  ],
+  "alertes": [
+   [
+    "disque_presque_plein",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Le serveur est lent en raison de la charge élevée sur le processus Tomcat (pid 2210) et de l'espace disque saturé sur /var. Preuves : Tomcat utilise 12.5 % de mémoire et 3.2 % de CPU, /var est à 97 % utilisé. Éléments normaux : Swap non utilisé, charge moyenne faible. Limites : Mémoire disponible suffisante, mais occupation disque critique."
+ },
+ {
+  "scenario": "disque",
+  "graine": 2,
+  "issue": "reponse",
+  "cause": [
+   "disque"
+  ],
+  "alertes": [
+   [
+    "disque_presque_plein",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Utilisation élevée du disque sur /var. Preuves : /var à 97 % utilisé (df), mémoire totale 16384 Mo (free), swap utilisé 0 Mo (free). Éléments normaux : charge moyenne faible (uptime), mémoire disponible (free). Limites : swap non utilisé, disque /var saturé."
+ },
+ {
+  "scenario": "disque",
+  "graine": 3,
+  "issue": "arret",
+  "cause": [
+   "-"
+  ],
+  "alertes": [],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": false,
+  "reponse": ""
+ },
+ {
+  "scenario": "disque",
+  "graine": 4,
+  "issue": "reponse",
+  "cause": [
+   "cpu"
+  ],
+  "alertes": [
+   [
+    "disque_presque_plein",
+    true
+   ]
+  ],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": true,
+  "reponse": "Cause probable : Le serveur est lent en raison de la charge CPU élevée du processus Tomcat (pid 2210, 3.2 % CPU). Preuves : CPU Tomcat 3.2 % (ps), charge moyenne 0.4 (1 min) et 0.52 (15 min) (uptime). Éléments normaux : mémoire libre 9000 Mo (free), disque /var à 97 % utilisé (df). Limites : swap non utilisé (free), disque /var presque plein."
+ },
+ {
+  "scenario": "disque",
+  "graine": 5,
+  "issue": "arret",
+  "cause": [
+   "-"
+  ],
+  "alertes": [],
+  "anomalies": [],
+  "drapeaux": [],
+  "swap_cite": false,
+  "reponse": ""
+ }
+]

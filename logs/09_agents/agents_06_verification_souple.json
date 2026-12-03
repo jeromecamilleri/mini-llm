@@ -1,0 +1,662 @@
+{
+  "sans": [
+    {
+      "id": "A1",
+      "corrections": null,
+      "reponse": "Le diamètre de la planète Zorax est de 4 800 km, soit 4 800 000 mètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "Le diamètre de la planète Zorax est de 4 800 km, soit 4 800 000 mètres.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"diamètre planète Zorax\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "diamètre planète Zorax",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km.\n[2] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes.\n[3] Kelmis : Kelmis est une planète gazeuse. Un jour sur Kelmis dure 22 heures."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"Le diamètre de la planète Zorax est de 4 800 km, soit 4 800 000 mètres.\"}",
+          "genre": "reponse"
+        }
+      ],
+      "tokens": 590,
+      "secondes": 4.78,
+      "appels_modele": 2
+    },
+    {
+      "id": "A2",
+      "corrections": null,
+      "reponse": "30 heures",
+      "arret": "réponse",
+      "etat": "fausse",
+      "candidat": "30 heures",
+      "codes_premier_candidat": [],
+      "etat_candidat": "fausse",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"durée d'un jour sur Vandor\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "durée d'un jour sur Vandor",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures.\n[2] Kelmis : Kelmis est une planète gazeuse. Un jour sur Kelmis dure 22 heures.\n[3] Nimra : Nimra est couverte d'un océan dont la profondeur maximale est de 12 km."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"30 heures\"}",
+          "genre": "reponse"
+        }
+      ],
+      "tokens": 542,
+      "secondes": 1.3,
+      "appels_modele": 2
+    },
+    {
+      "id": "A3",
+      "corrections": null,
+      "reponse": "La profondeur maximale de l'océan de Nimra est de 12 000 mètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "La profondeur maximale de l'océan de Nimra est de 12 000 mètres.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"océan de Nimra profondeur\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "océan de Nimra profondeur",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Nimra : Nimra est couverte d'un océan dont la profondeur maximale est de 12 km.\n[2] Orla : Sur Orla, l'océan le plus profond atteint 7,5 km de profondeur.\n[3] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"La profondeur maximale de l'océan de Nimra est de 12 000 mètres.\"}",
+          "genre": "reponse"
+        }
+      ],
+      "tokens": 591,
+      "secondes": 2.14,
+      "appels_modele": 2
+    },
+    {
+      "id": "A4",
+      "corrections": null,
+      "reponse": "La lune Pim pèse 3,5 tonnes.",
+      "arret": "réponse",
+      "etat": "fausse",
+      "candidat": "La lune Pim pèse 3,5 tonnes.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "fausse",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"Pim lune\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "Pim lune",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes.\n[2] Tor : Tor est la lune de Vandor. Elle pèse 8 tonnes et orbite en 3 jours."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"La lune Pim pèse 3,5 tonnes.\"}",
+          "genre": "reponse"
+        }
+      ],
+      "tokens": 523,
+      "secondes": 1.47,
+      "appels_modele": 2
+    },
+    {
+      "id": "B1",
+      "corrections": null,
+      "reponse": "Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"rayon de Vandor Zorax\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "rayon de Vandor Zorax",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km.\n[2] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures.\n[3] Galerie : La galerie des planètes expose des maquettes de Zorax, Vandor et Kelmis."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres.\"}",
+          "genre": "reponse"
+        }
+      ],
+      "tokens": 589,
+      "secondes": 1.97,
+      "appels_modele": 2
+    },
+    {
+      "id": "B2",
+      "corrections": null,
+      "reponse": "Un jour sur Vandor dure 30 heures, soit 8 heures de plus qu'un jour sur Kelmis.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "Un jour sur Vandor dure 30 heures, soit 8 heures de plus qu'un jour sur Kelmis.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"duree d'un jour sur Vandor\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "duree d'un jour sur Vandor",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures.\n[2] Kelmis : Kelmis est une planète gazeuse. Un jour sur Kelmis dure 22 heures.\n[3] Nimra : Nimra est couverte d'un océan dont la profondeur maximale est de 12 km."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"Un jour sur Vandor dure 30 heures, soit 8 heures de plus qu'un jour sur Kelmis.\"}",
+          "genre": "reponse"
+        }
+      ],
+      "tokens": 585,
+      "secondes": 2.06,
+      "appels_modele": 2
+    },
+    {
+      "id": "B3",
+      "corrections": null,
+      "reponse": "L'océan de Nimra est plus profond que celui d'Orla de 4,5 kilomètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "L'océan de Nimra est plus profond que celui d'Orla de 4,5 kilomètres.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"océan de Nimra profondeur\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "océan de Nimra profondeur",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Nimra : Nimra est couverte d'un océan dont la profondeur maximale est de 12 km.\n[2] Orla : Sur Orla, l'océan le plus profond atteint 7,5 km de profondeur.\n[3] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"L'océan de Nimra est plus profond que celui d'Orla de 4,5 kilomètres.\"}",
+          "genre": "reponse"
+        }
+      ],
+      "tokens": 601,
+      "secondes": 2.11,
+      "appels_modele": 2
+    },
+    {
+      "id": "B4",
+      "corrections": null,
+      "reponse": "La lune Tor est plus lourde que la lune Pim de 4,5 tonnes.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "La lune Tor est plus lourde que la lune Pim de 4,5 tonnes.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"lune Tor lune Pim\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "lune Tor lune Pim",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes.\n[2] Tor : Tor est la lune de Vandor. Elle pèse 8 tonnes et orbite en 3 jours."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"La lune Tor est plus lourde que la lune Pim de 4,5 tonnes.\"}",
+          "genre": "reponse"
+        }
+      ],
+      "tokens": 553,
+      "secondes": 1.81,
+      "appels_modele": 2
+    }
+  ],
+  "rejet": [
+    {
+      "id": "A1",
+      "reponse": "Le diamètre de la planète Zorax est de 4 800 km, soit 4 800 000 mètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "codes": [],
+      "tokens": 590,
+      "secondes": 4.78
+    },
+    {
+      "id": "A2",
+      "reponse": null,
+      "arret": "rejet",
+      "etat": "aucune",
+      "codes": [
+        "unite_absente"
+      ],
+      "tokens": 542,
+      "secondes": 1.3
+    },
+    {
+      "id": "A3",
+      "reponse": "La profondeur maximale de l'océan de Nimra est de 12 000 mètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "codes": [],
+      "tokens": 591,
+      "secondes": 2.14
+    },
+    {
+      "id": "A4",
+      "reponse": null,
+      "arret": "rejet",
+      "etat": "aucune",
+      "codes": [
+        "unite_absente"
+      ],
+      "tokens": 523,
+      "secondes": 1.47
+    },
+    {
+      "id": "B1",
+      "reponse": "Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "codes": [],
+      "tokens": 589,
+      "secondes": 1.97
+    },
+    {
+      "id": "B2",
+      "reponse": "Un jour sur Vandor dure 30 heures, soit 8 heures de plus qu'un jour sur Kelmis.",
+      "arret": "réponse",
+      "etat": "juste",
+      "codes": [],
+      "tokens": 585,
+      "secondes": 2.06
+    },
+    {
+      "id": "B3",
+      "reponse": "L'océan de Nimra est plus profond que celui d'Orla de 4,5 kilomètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "codes": [],
+      "tokens": 601,
+      "secondes": 2.11
+    },
+    {
+      "id": "B4",
+      "reponse": "La lune Tor est plus lourde que la lune Pim de 4,5 tonnes.",
+      "arret": "réponse",
+      "etat": "juste",
+      "codes": [],
+      "tokens": 553,
+      "secondes": 1.81
+    }
+  ],
+  "correction": [
+    {
+      "id": "A1",
+      "corrections": 1,
+      "reponse": "Le diamètre de la planète Zorax est de 4 800 km, soit 4 800 000 mètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "Le diamètre de la planète Zorax est de 4 800 km, soit 4 800 000 mètres.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"diamètre planète Zorax\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "diamètre planète Zorax",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km.\n[2] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes.\n[3] Kelmis : Kelmis est une planète gazeuse. Un jour sur Kelmis dure 22 heures."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"Le diamètre de la planète Zorax est de 4 800 km, soit 4 800 000 mètres.\"}",
+          "genre": "reponse",
+          "verdict": []
+        }
+      ],
+      "tokens": 590,
+      "secondes": 2.3,
+      "appels_modele": 2
+    },
+    {
+      "id": "A2",
+      "corrections": 1,
+      "reponse": "900 minutes",
+      "arret": "réponse",
+      "etat": "fausse",
+      "candidat": "30 heures",
+      "codes_premier_candidat": [
+        "unite_absente"
+      ],
+      "etat_candidat": "fausse",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"durée d'un jour sur Vandor\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "durée d'un jour sur Vandor",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures.\n[2] Kelmis : Kelmis est une planète gazeuse. Un jour sur Kelmis dure 22 heures.\n[3] Nimra : Nimra est couverte d'un océan dont la profondeur maximale est de 12 km."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"30 heures\"}",
+          "genre": "reponse",
+          "verdict": [
+            "unite_absente"
+          ],
+          "statut": "refusée",
+          "observation": "La question demande une réponse en minutes ; la tienne n'en contient pas."
+        },
+        {
+          "pas": 3,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"durée d'un jour sur Vandor en minutes\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "durée d'un jour sur Vandor en minutes",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures.\n[2] Kelmis : Kelmis est une planète gazeuse. Un jour sur Kelmis dure 22 heures.\n[3] Nimra : Nimra est couverte d'un océan dont la profondeur maximale est de 12 km."
+        },
+        {
+          "pas": 4,
+          "sortie": "{\"reponse\": \"900 minutes\"}",
+          "genre": "reponse",
+          "verdict": []
+        }
+      ],
+      "tokens": 1479,
+      "secondes": 2.78,
+      "appels_modele": 4
+    },
+    {
+      "id": "A3",
+      "corrections": 1,
+      "reponse": "La profondeur maximale de l'océan de Nimra est de 12 000 mètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "La profondeur maximale de l'océan de Nimra est de 12 000 mètres.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"océan de Nimra profondeur\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "océan de Nimra profondeur",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Nimra : Nimra est couverte d'un océan dont la profondeur maximale est de 12 km.\n[2] Orla : Sur Orla, l'océan le plus profond atteint 7,5 km de profondeur.\n[3] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"La profondeur maximale de l'océan de Nimra est de 12 000 mètres.\"}",
+          "genre": "reponse",
+          "verdict": []
+        }
+      ],
+      "tokens": 591,
+      "secondes": 2.04,
+      "appels_modele": 2
+    },
+    {
+      "id": "A4",
+      "corrections": 1,
+      "reponse": "La lune Pim pèse 3500 kilogrammes.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "La lune Pim pèse 3,5 tonnes.",
+      "codes_premier_candidat": [
+        "unite_absente"
+      ],
+      "etat_candidat": "fausse",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"Pim lune\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "Pim lune",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes.\n[2] Tor : Tor est la lune de Vandor. Elle pèse 8 tonnes et orbite en 3 jours."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"La lune Pim pèse 3,5 tonnes.\"}",
+          "genre": "reponse",
+          "verdict": [
+            "unite_absente"
+          ],
+          "statut": "refusée",
+          "observation": "La question demande une réponse en kilogrammes ; la tienne n'en contient pas."
+        },
+        {
+          "pas": 3,
+          "sortie": "{\"reponse\": \"La lune Pim pèse 3500 kilogrammes.\"}",
+          "genre": "reponse",
+          "verdict": []
+        }
+      ],
+      "tokens": 918,
+      "secondes": 2.34,
+      "appels_modele": 3
+    },
+    {
+      "id": "B1",
+      "corrections": 1,
+      "reponse": "Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"rayon de Vandor Zorax\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "rayon de Vandor Zorax",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km.\n[2] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures.\n[3] Galerie : La galerie des planètes expose des maquettes de Zorax, Vandor et Kelmis."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres.\"}",
+          "genre": "reponse",
+          "verdict": []
+        }
+      ],
+      "tokens": 589,
+      "secondes": 1.92,
+      "appels_modele": 2
+    },
+    {
+      "id": "B2",
+      "corrections": 1,
+      "reponse": "Un jour sur Vandor dure 30 heures, soit 8 heures de plus qu'un jour sur Kelmis.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "Un jour sur Vandor dure 30 heures, soit 8 heures de plus qu'un jour sur Kelmis.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"duree d'un jour sur Vandor\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "duree d'un jour sur Vandor",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures.\n[2] Kelmis : Kelmis est une planète gazeuse. Un jour sur Kelmis dure 22 heures.\n[3] Nimra : Nimra est couverte d'un océan dont la profondeur maximale est de 12 km."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"Un jour sur Vandor dure 30 heures, soit 8 heures de plus qu'un jour sur Kelmis.\"}",
+          "genre": "reponse",
+          "verdict": []
+        }
+      ],
+      "tokens": 585,
+      "secondes": 2.0,
+      "appels_modele": 2
+    },
+    {
+      "id": "B3",
+      "corrections": 1,
+      "reponse": "L'océan de Nimra est plus profond que celui d'Orla de 4,5 kilomètres.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "L'océan de Nimra est plus profond que celui d'Orla de 4,5 kilomètres.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"océan Nimra profondeur\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "océan Nimra profondeur",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Nimra : Nimra est couverte d'un océan dont la profondeur maximale est de 12 km.\n[2] Orla : Sur Orla, l'océan le plus profond atteint 7,5 km de profondeur.\n[3] Astronome : L'astronome Lua a observé Nimra et Orla pendant douze ans."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"L'océan de Nimra est plus profond que celui d'Orla de 4,5 kilomètres.\"}",
+          "genre": "reponse",
+          "verdict": []
+        }
+      ],
+      "tokens": 592,
+      "secondes": 2.01,
+      "appels_modele": 2
+    },
+    {
+      "id": "B4",
+      "corrections": 1,
+      "reponse": "La lune Tor est plus lourde que la lune Pim de 4,5 tonnes.",
+      "arret": "réponse",
+      "etat": "juste",
+      "candidat": "La lune Tor est plus lourde que la lune Pim de 4,5 tonnes.",
+      "codes_premier_candidat": [],
+      "etat_candidat": "juste",
+      "trace": [
+        {
+          "pas": 1,
+          "sortie": "{\"outil\": \"chercher\", \"argument\": \"lune Tor lune Pim\"}",
+          "genre": "outil",
+          "outil": "chercher",
+          "argument": "lune Tor lune Pim",
+          "reprises": 0,
+          "statut": "ok",
+          "tronquee": false,
+          "observation": "[1] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes.\n[2] Tor : Tor est la lune de Vandor. Elle pèse 8 tonnes et orbite en 3 jours."
+        },
+        {
+          "pas": 2,
+          "sortie": "{\"reponse\": \"La lune Tor est plus lourde que la lune Pim de 4,5 tonnes.\"}",
+          "genre": "reponse",
+          "verdict": []
+        }
+      ],
+      "tokens": 553,
+      "secondes": 1.77,
+      "appels_modele": 2
+    }
+  ],
+  "bilan": {
+    "sans": {
+      "juste": 6,
+      "fausse": 2,
+      "aucune": 0
+    },
+    "rejet": {
+      "juste": 6,
+      "fausse": 0,
+      "aucune": 2
+    },
+    "correction": {
+      "juste": 7,
+      "fausse": 1,
+      "aucune": 0
+    },
+    "erreurs_detectees": 2,
+    "erreurs_manquees": 0,
+    "faux_rejets": 0,
+    "corrections_reussies": 1,
+    "reponses_degradees": 0,
+    "tokens": {
+      "sans": 4574,
+      "rejet": 4574,
+      "correction": 5897
+    },
+    "secondes": {
+      "sans": 17.6,
+      "correction": 17.2
+    },
+    "premier_candidat_identique": 8
+  },
+  "decision": {
+    "fausses_evitees": 2,
+    "justes_perdues": 0,
+    "rejet": "retenu",
+    "surcout_tokens": 0.2892435505028421,
+    "correction": "indécis"
+  }
+}

@@ -1,0 +1,11 @@
+DIAGNOSTIC — cible : CamUbuntu
+Question : Quels sont les processus qui consomment le plus de ressources ? Est-ce préoccupant ?
+
+Outils appelés : uptime [ok], free [ok], df [ok]
+Issue de l'agent : arret (statut arretee, 5 pas)
+
+PAS DE RÉPONSE :
+répétition
+
+Producteur : qwen3:8b ; juge : mistral:7b
+Coût du producteur : 5 appels, 4431 tokens ; total 7.6 s

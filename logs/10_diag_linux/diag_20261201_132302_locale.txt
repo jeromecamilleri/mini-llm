@@ -1,0 +1,13 @@
+DIAGNOSTIC — cible : CamUbuntu
+Question : Ma machine semble lente. Identifie les causes possibles.
+
+Outils appelés : uptime [ok], free [ok], df [ok], ps {'tri': 'cpu', 'n': 5} [ok]
+Issue de l'agent : reponse (statut terminee, 6 pas)
+
+RÉPONSE DE QWEN (inchangée) :
+Cause probable : Charge CPU élevée due aux processus kensaku-daemon (72.6 % CPU) et llama-server (60.5 % CPU). Preuves : cpu 72.6 % (ps), cpu 60.5 % (ps). Éléments normaux : mémoire disponible 21713 Mo (free), disque /home à 77 % (df). Limites : charge moyenne 2.14 (uptime), disque /dataSSD à 51 % (df).
+
+Contrôle Python (annotation) : 1 anomalie(s)
+  - valeur_autre_entite : 72.6 % est une valeur de ['kensaku-daemon'], pas de « llama-server »
+
+Coût Qwen : 6 appels, 6480 tokens ; total 16.6 s

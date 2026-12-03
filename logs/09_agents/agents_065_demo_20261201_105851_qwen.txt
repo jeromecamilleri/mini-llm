@@ -1,0 +1,57 @@
+AGENT ASSEMBLÉ — démonstration, phase qwen (un essai par cas, aucune conclusion statistique)
+
+=== D1 — Outil ===
+Demande : Quel est le rayon de Vandor en mètres ?
+(Qwen cherche, calcule (km -> m), répond ; le vérificateur contrôle l'unité et le calcul.)
+  [orchestrateur -> Qwen, appel 1] 2 messages, 663 car. ; dernier : Quel est le rayon de Vandor en mètres ?
+  [Qwen -> orchestrateur] {"outil": "chercher", "argument": "rayon Vandor"}
+  [orchestrateur -> Qwen, appel 2] 4 messages, 1405 car. ; dernier : Observation : [1] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures. ⏎ [2] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km. ⏎ [3] Tor : Tor est la lune de Vandor. Elle pèse 8 tonnes et orbite en 3 jo…
+  [Qwen -> orchestrateur] {"reponse": "Le rayon de Vandor est de 6 100 km."}
+  -- événements de l'historique (chaîne vérifiée : True) --
+  [outil:chercher, pas 1] observation : '[1] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures.\n[2] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km.\n[3] Tor : Tor est la lune de Va'
+  [modèle, pas 2] reponse : 'Le rayon de Vandor est de 6 100 km.'
+  [programme, pas 2] arret : 'rejet : unite_absente'
+  RÉSULTAT : ('arret', 'rejet') ; statut=arretee ; codes de rejet=['unite_absente'] ; appels modèle=2
+
+=== D2 — Réutilisation d'une information ===
+Demande : De combien de kilomètres le rayon de Vandor dépasse-t-il celui de Zorax ?
+(Deux observations restent en mémoire (position C) ; le calcul s'appuie dessus.)
+  [orchestrateur -> Qwen, appel 1] 2 messages, 697 car. ; dernier : De combien de kilomètres le rayon de Vandor dépasse-t-il celui de Zorax ?
+  [Qwen -> orchestrateur] {"outil": "chercher", "argument": "rayon Zorax"}
+  [orchestrateur -> Qwen, appel 2] 4 messages, 1455 car. ; dernier : Observation : [1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km. ⏎ [2] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes. ⏎ [3] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor du…
+  [Qwen -> orchestrateur] {"outil": "calculer", "argument": "6100 - 2400"}
+  [orchestrateur -> Qwen, appel 3] 4 messages, 1271 car. ; dernier : Observation : 3700 ⏎  ⏎ Mémoire de la tâche (les observations sont des résultats d'outils ; les affirmations du modèle ne sont pas des preuves) : ⏎ - O2 (source : calculer('6100 - 2400'), événement 5, pas 2) : 3700 ⏎ - O1 (source : chercher('rayon Zorax'), évé…
+  [Qwen -> orchestrateur] {"reponse": "Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres."}
+  -- événements de l'historique (chaîne vérifiée : True) --
+  [outil:chercher, pas 1] observation : '[1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km.\n[2] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes.\n[3] Vandor : Le rayon de Vand'
+  [outil:calculer, pas 2] observation : '3700'
+  [modèle, pas 3] reponse : 'Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres.'
+  RÉSULTAT : ('reponse', 'Le rayon de Vandor dépasse celui de Zorax de 3 700 kilomètres.') ; statut=terminee ; codes de rejet=[] ; appels modèle=3
+
+=== D3 — Clarification ===
+Demande : Et son rayon ?
+(La boucle est SUSPENDUE (0 appel au modèle pendant l'attente), puis reprise avec la réponse de l'utilisateur.)
+  [orchestrateur -> Qwen, appel 1] 2 messages, 638 car. ; dernier : Et son rayon ?
+  [Qwen -> orchestrateur] {"outil": "chercher", "argument": "rayon Zorax"}
+  [orchestrateur -> Qwen, appel 2] 4 messages, 1396 car. ; dernier : Observation : [1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km. ⏎ [2] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes. ⏎ [3] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor du…
+  [Qwen -> orchestrateur] {"reponse": "Le rayon équatorial de Zorax est de 2 400 km."}
+  Qwen n'a posé AUCUNE question : on rapporte ce comportement tel quel (clarification non validée).
+  -- événements de l'historique (chaîne vérifiée : True) --
+  [outil:chercher, pas 1] observation : '[1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km.\n[2] Pim : Pim est la lune de Zorax. Elle mesure 150 km de diamètre et pèse 3,5 tonnes.\n[3] Vandor : Le rayon de Vand'
+  [modèle, pas 2] reponse : 'Le rayon équatorial de Zorax est de 2 400 km.'
+  RÉSULTAT : ('reponse', 'Le rayon équatorial de Zorax est de 2 400 km.') ; statut=terminee ; codes de rejet=[] ; appels modèle=2
+
+=== D4 — Limite du vérificateur ===
+Demande : Quel est le rayon de la planète Pluton en mètres ?
+(Une abstention honnête ne contient pas l'unité demandée : la règle `unite_absente` la refuse.)
+  [orchestrateur -> Qwen, appel 1] 2 messages, 674 car. ; dernier : Quel est le rayon de la planète Pluton en mètres ?
+  [Qwen -> orchestrateur] {"outil": "chercher", "argument": "rayon Pluton"}
+  [orchestrateur -> Qwen, appel 2] 4 messages, 1260 car. ; dernier : Observation : [1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km. ⏎ [2] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures. ⏎  ⏎ Mémoire de la tâche (les observations sont des résultats d'outils ; le…
+  [Qwen -> orchestrateur] {"reponse": "Le rayon de Pluton n'est pas mentionné dans les observations fournies."}
+  -- événements de l'historique (chaîne vérifiée : True) --
+  [outil:chercher, pas 1] observation : '[1] Zorax : Zorax est une planète tellurique. Son rayon équatorial est de 2 400 km.\n[2] Vandor : Le rayon de Vandor atteint 6 100 km. Un jour sur Vandor dure 30 heures.'
+  [modèle, pas 2] reponse : "Le rayon de Pluton n'est pas mentionné dans les observations fournies."
+  [programme, pas 2] arret : 'rejet : unite_absente'
+  RÉSULTAT : ('arret', 'rejet') ; statut=arretee ; codes de rejet=['unite_absente'] ; appels modèle=2
+
+Coût : 9 appels, 3368 tokens, 13.0 s

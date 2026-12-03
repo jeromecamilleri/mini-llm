@@ -1,0 +1,11 @@
+DIAGNOSTIC — cible : CamUbuntu
+Question : Ma machine semble lente. Identifie les causes possibles.
+
+Outils appelés : uptime [ok], free [ok], df [ok], ps {'tri': 'cpu', 'n': 5} [ok]
+Issue de l'agent : arret (statut arretee, 7 pas)
+
+PAS DE RÉPONSE :
+erreurs de format
+
+Producteur : qwen3:8b ; juge : mistral:7b
+Coût du producteur : 7 appels, 7902 tokens ; total 20.6 s
